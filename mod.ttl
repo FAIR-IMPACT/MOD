@@ -2511,8 +2511,7 @@ mod:metrics rdf:type owl:DatatypeProperty ;
                                         mod:SemanticArtefactDistribution
                                       )
                         ] ;
-            rdfs:range xsd:decimal ,
-                       xsd:nonNegativeInteger ;
+            rdfs:range xsd:decimal ;
             dcterms:description "MOD: A generic property to store any metrics (number) related to the ontology."@en ;
             dcterms:issued "2018-08-02"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.4> ;
