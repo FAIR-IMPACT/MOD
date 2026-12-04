@@ -3139,10 +3139,9 @@ mod:hasDisjunctionsWith
 ###  https://schema.org/workTranslation
 schema:workTranslation
                     rdf:type                owl:ObjectProperty ;
+                    rdfs:subPropertyOf      mod:semanticArtefactRelation ;
                     rdfs:label              "work translation"@en ,
                                             "a pour traduction"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefact ;
-                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "MOD: A pointer to the translated ontology(ies) for an existing ontology. SCHEMA: A work that is a translation of the content of this work. ADMS: Links Assets that are translations of each other."@en ;
                     rdfs:isDefinedBy        schema: ;
                     dcterms:issued          "2012-04-21"^^xsd:date ;
@@ -3161,10 +3160,9 @@ schema:workTranslation
 ###  https://schema.org/translationOfWork
 schema:translationOfWork
                     rdf:type                owl:ObjectProperty ;
+                    rdfs:subPropertyOf      mod:semanticArtefactRelation ;
                     rdfs:label              "translation of"@en ,
                                             "traduction de"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefact ;
-                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "SCHEMA: The work that this work has been translated from. ADMS: Links Assets that are translations of each other."@en ;
                     rdfs:isDefinedBy        schema: ;
                     dcterms:issued          "2012-04-21"^^xsd:date ;
