@@ -121,6 +121,9 @@
                                     "DOAP (MOD réutilise des propriétés de des objets doap:Project et foaf:Document qui sont disjointes.)"@fr ,
                                     "Este proyecto está relacionado con el trabajo realizado en AgroPortal (desde MOD1.4). MOD 3.0 es un trabajo en curso en el marco del proyecto Horizonte Europa FAIR-IMPACT."@es ,
                                     "Funding: Indian Statistical Institute, University of Montpellier, French National Research Agency, European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie and Horizon Europe INFRAEOSC program."@en ,
+                                    "Las propiedades MOD se 'reutilizan' a partir de las propiedades de cada uno de estos vocabularios: ADMS, CC, DCAT, DC, DCT, DOAP, FOAF, IDOT, OBOINOWL, OWL, NKOS, PAV, PROV, RDFS, SCHEMA, SD, SKOS, VANN, VOID. Las reutilizaciones se formalizan mediante una relación dcterms:. MOD2 redefine las propiedades de DOOR, OMV, VOAF."@es ,
+                                    "Les propriétés de MOD sont 'importées' à partir des vocabulaires suivants : ADMS,CC,DCAT,DC,DCT,DOAP,FOAF,IDOT,OBOINOWL,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOID. Les réutilisations soont formalisées par une propriété dcterms:relation. MOD2 re-définie les propriétés dans DOOR, OMV, VOAF."@fr ,
+                                    "MOD properties are 'reused' from properties in each these vocabularies: ADMS,CC,DCAT,DC,DCT,DOAP,FOAF,IDOT,OBOINOWL,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOID. Reuses are formalized by a dcterms:relation. MOD2 redefines properties from DOOR, OMV, VOAF."@en ,
                                     "This project is connected to the work done within AgroPortal (since MOD1.4). MOD 3.0 is work in progress now within the FAIR-IMPACT Horizon Europe project."@en ;
                        owl:backwardCompatibleWith <http://omv.ontoware.org/2005/05/ontology> ;
                        owl:deprecated "false"^^xsd:boolean ;
@@ -186,9 +189,25 @@
                                        voaf: ;
                        mod:group "Semantic Web metadata vocabularies"@en ;
                        mod:hasDisparateModelling doap: ;
-                       mod:hasEquivalencesWith "Las propiedades MOD se 'reutilizan' a partir de las propiedades de cada uno de estos vocabularios: ADMS, CC, DCAT, DC, DCT, DOAP, FOAF, IDOT, OBOINOWL, OWL, NKOS, PAV, PROV, RDFS, SCHEMA, SD, SKOS, VANN, VOID. Las reutilizaciones se formalizan mediante una relación dcterms:. MOD2 redefine las propiedades de DOOR, OMV, VOAF."@es ,
-                                               "Les propriétés de MOD sont 'importées' à partir des vocabulaires suivants : ADMS,CC,DCAT,DC,DCT,DOAP,FOAF,IDOT,OBOINOWL,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOID. Les réutilisations soont formalisées par une propriété dcterms:relation. MOD2 re-définie les propriétés dans DOOR, OMV, VOAF."@fr ,
-                                               "MOD properties are 'reused' from properties in each these vocabularies: ADMS,CC,DCAT,DC,DCT,DOAP,FOAF,IDOT,OBOINOWL,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOID. Reuses are formalized by a dcterms:relation. MOD2 redefines properties from DOOR, OMV, VOAF."@en ;
+                       mod:hasEquivalencesWith <http://creativecommons.org/ns> ,
+                                               idot: ,
+                                               dc: ,
+                                               dcterms: ,
+                                               pav: ,
+                                               vann: ,
+                                               doap: ,
+                                               <http://vocab.deri.ie/void> ,
+                                               <http://w3id.org/nkos> ,
+                                               <http://www.geneontology.org/formats/oboInOwl> ,
+                                               <http://www.w3.org/2000/01/rdf-schema> ,
+                                               <http://www.w3.org/2002/07/owl> ,
+                                               <http://www.w3.org/2004/02/skos/core> ,
+                                               <http://www.w3.org/ns/adms> ,
+                                               <http://www.w3.org/ns/dcat> ,
+                                               <http://www.w3.org/ns/prov-o#> ,
+                                               <http://www.w3.org/ns/sparql-service-description> ,
+                                               foaf: ,
+                                               schema: ;
                        mod:hasFormalityLevel omv:Vocabulary ;
                        mod:hasRepresentationLanguage omv:OWL ;
                        mod:hasSyntax <http://www.w3.org/ns/formats/Turtle> ;
@@ -3544,6 +3563,14 @@ mod:Thesaurus rdf:type owl:Class ;
 #    Individuals
 #################################################################
 
+###  http://creativecommons.org/ns
+<http://creativecommons.org/ns> rdf:type owl:NamedIndividual .
+
+
+###  http://identifiers.org/idot/
+idot: rdf:type owl:NamedIndividual .
+
+
 ###  http://kannel.open.ac.uk/ontology#
 door: rdf:type owl:NamedIndividual .
 
@@ -3554,6 +3581,18 @@ door: rdf:type owl:NamedIndividual .
 
 ###  http://omv.ontoware.org/2005/05/ontology#ConfigurationTask
 omv:ConfigurationTask rdf:type owl:NamedIndividual .
+
+
+###  http://purl.org/dc/elements/1.1/
+dc: rdf:type owl:NamedIndividual .
+
+
+###  http://purl.org/dc/terms/
+dcterms: rdf:type owl:NamedIndividual .
+
+
+###  http://purl.org/pav/
+pav: rdf:type owl:NamedIndividual .
 
 
 ###  http://purl.org/vocab/vann/
@@ -3596,12 +3635,28 @@ doap: rdf:type owl:NamedIndividual .
 <http://www.w3.org/2004/02/skos/core> rdf:type owl:NamedIndividual .
 
 
+###  http://www.w3.org/ns/adms
+<http://www.w3.org/ns/adms> rdf:type owl:NamedIndividual .
+
+
 ###  http://www.w3.org/ns/dcat
 <http://www.w3.org/ns/dcat> rdf:type owl:NamedIndividual .
 
 
 ###  http://www.w3.org/ns/dcat#
 dcat: rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/prov-o#
+<http://www.w3.org/ns/prov-o#> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/sparql-service-description
+<http://www.w3.org/ns/sparql-service-description> rdf:type owl:NamedIndividual .
+
+
+###  http://xmlns.com/foaf/0.1/
+foaf: rdf:type owl:NamedIndividual .
 
 
 ###  https://github.com/FAIR-IMPACT/MOD
@@ -3685,6 +3740,10 @@ dcat: rdf:type owl:NamedIndividual .
 <https://ror.org/051escj72> rdf:type owl:NamedIndividual ,
                                      foaf:Organization ;
                             foaf:name "University of Montpellier" .
+
+
+###  https://schema.org/
+schema: rdf:type owl:NamedIndividual .
 
 
 ###  https://w3id.org/fair/principles/terms/A1
