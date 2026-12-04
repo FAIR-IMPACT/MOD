@@ -878,7 +878,7 @@ owl:deprecated      rdf:type                owl:AnnotationProperty ;
 mod:hasRepresentationLanguage
                     rdf:type                owl:DatatypeProperty ;
                     rdfs:label              "has representation language"@en ,
-                                            "language de représentation"@fr ;
+                                            "langage de représentation"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
                     rdfs:range              mod:RepresentationLanguage ;
                     dcterms:description     "MOD: A language that is used to create an ontology. OMV: The ontology language."@en ;
