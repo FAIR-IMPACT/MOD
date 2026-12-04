@@ -1403,7 +1403,6 @@ dcat:dataset rdf:type owl:ObjectProperty ;
 
 ###  http://www.w3.org/ns/dcat#distribution
 dcat:distribution rdf:type owl:ObjectProperty ;
-                  rdfs:subPropertyOf dcterms:relation ;
                   rdfs:domain dcat:Dataset ;
                   rdfs:range dcat:Distribution ;
                   dcterms:description "DCAT: An available distribution of the dataset. SCHEMA: A downloadable form of this dataset, at a specific location, in a specific format."@en ;
@@ -1991,7 +1990,6 @@ mod:reliesOn rdf:type owl:ObjectProperty ;
 
 ###  https://w3id.org/mod#semanticArtefactRelation
 mod:semanticArtefactRelation rdf:type owl:ObjectProperty ;
-                             rdfs:subPropertyOf dcterms:relation ;
                              rdfs:domain mod:SemanticArtefact ;
                              rdfs:range mod:SemanticArtefact ;
                              dcterms:description "MOD: A general property for semantic artefact relations. DOOR: An ontology is related to another if one of the DOOR relations is satisfied."@en ;
@@ -2177,7 +2175,6 @@ dcat:byteSize rdf:type owl:DatatypeProperty ;
 
 ###  http://www.w3.org/ns/dcat#keyword
 dcat:keyword rdf:type owl:DatatypeProperty ;
-             rdfs:subPropertyOf dcterms:subject ;
              rdfs:range rdfs:Literal ;
              dcterms:description "DCAT: A keyword or tag describing a resource. MOD: A keyword(s) is used to describe the content of an ontology. OMV: List of keywords related to an ontology. SCHEMA: Keywords or tags used to describe this content. Multiple entries in a keywords list are typically delimited by commas."@en ;
              dcterms:domainIncludes mod:SemanticArtefact ,
