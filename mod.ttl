@@ -212,7 +212,10 @@
                        mod:sampleQueries "For sample SPARQL queries to query MOD OWL knowledge base, see here: https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@en ,
                                          "Para ver ejemplos de consultas SPARQL para consultar la base de conocimiento MOD OWL, consulte aquí: https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@es ,
                                          "Pour des examples de requêtes SPARQL sur la base de connaissances MOD, voir ici : https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@fr ;
-                       mod:similar "OMV,VANN,VOAF,VOID" ;
+                       mod:similar <http://omv.ontoware.org/2005/05/ontology> ,
+                                   vann: ,
+                                   <http://purl.org/vocommons/voaf> ,
+                                   <http://vocab.deri.ie/void> ;
                        mod:specializes dcat: ;
                        mod:status "alpha" ;
                        mod:synonymProperty skos:altLabel ;
