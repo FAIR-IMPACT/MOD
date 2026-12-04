@@ -116,6 +116,9 @@
                        doap:bug-database <https://github.com/FAIR-IMPACT/MOD/issues> ;
                        doap:repository <https://github.com/FAIR-IMPACT/MOD> ;
                        rdfs:comment "Ce projet est lié au travail mis en œuvre dans AgroPortal (depuis MOD1.4). MOD 3.0 est actuellement en cours de développement au sein du projet Horizon Europe FAIR-IMPACT."@fr ,
+                                    "DOAP (MOD reuses properties from both objects doap:Project and foaf:Document that are disjoincts.)"@en ,
+                                    "DOAP (MOD reutiliza las propiedades de ambos objetos doap:Project y foaf:Document que son disjuntos)."@es ,
+                                    "DOAP (MOD réutilise des propriétés de des objets doap:Project et foaf:Document qui sont disjointes.)"@fr ,
                                     "Este proyecto está relacionado con el trabajo realizado en AgroPortal (desde MOD1.4). MOD 3.0 es un trabajo en curso en el marco del proyecto Horizonte Europa FAIR-IMPACT."@es ,
                                     "Funding: Indian Statistical Institute, University of Montpellier, French National Research Agency, European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie and Horizon Europe INFRAEOSC program."@en ,
                                     "This project is connected to the work done within AgroPortal (since MOD1.4). MOD 3.0 is work in progress now within the FAIR-IMPACT Horizon Europe project."@en ;
@@ -182,9 +185,7 @@
                                        <http://omv.ontoware.org/2005/05/ontology> ,
                                        voaf: ;
                        mod:group "Semantic Web metadata vocabularies"@en ;
-                       mod:hasDisparateModelling "DOAP (MOD reuses properties from both objects doap:Project and foaf:Document that are disjoincts.)"@en ,
-                                                 "DOAP (MOD reutiliza las propiedades de ambos objetos doap:Project y foaf:Document que son disjuntos)."@es ,
-                                                 "DOAP (MOD réutilise des propriétés de des objets doap:Project et foaf:Document qui sont disjointes.)"@fr ;
+                       mod:hasDisparateModelling doap: ;
                        mod:hasEquivalencesWith "Las propiedades MOD se 'reutilizan' a partir de las propiedades de cada uno de estos vocabularios: ADMS, CC, DCAT, DC, DCT, DOAP, FOAF, IDOT, OBOINOWL, OWL, NKOS, PAV, PROV, RDFS, SCHEMA, SD, SKOS, VANN, VOID. Las reutilizaciones se formalizan mediante una relación dcterms:. MOD2 redefine las propiedades de DOOR, OMV, VOAF."@es ,
                                                "Les propriétés de MOD sont 'importées' à partir des vocabulaires suivants : ADMS,CC,DCAT,DC,DCT,DOAP,FOAF,IDOT,OBOINOWL,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOID. Les réutilisations soont formalisées par une propriété dcterms:relation. MOD2 re-définie les propriétés dans DOOR, OMV, VOAF."@fr ,
                                                "MOD properties are 'reused' from properties in each these vocabularies: ADMS,CC,DCAT,DC,DCT,DOAP,FOAF,IDOT,OBOINOWL,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOID. Reuses are formalized by a dcterms:relation. MOD2 redefines properties from DOOR, OMV, VOAF."@en ;
@@ -3565,6 +3566,10 @@ vann: rdf:type owl:NamedIndividual .
 
 ###  http://purl.org/vocommons/voaf#
 voaf: rdf:type owl:NamedIndividual .
+
+
+###  http://usefulinc.com/ns/doap#
+doap: rdf:type owl:NamedIndividual .
 
 
 ###  http://vocab.deri.ie/void
