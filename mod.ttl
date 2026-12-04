@@ -1217,6 +1217,22 @@ pav:curates rdf:type owl:ObjectProperty .
 pav:derivedFrom rdf:type owl:ObjectProperty .
 
 
+###  http://rdfs.org/ns/void#exampleResource
+void:exampleResource rdf:type owl:ObjectProperty ;
+                     rdfs:domain void:Dataset ;
+                     rdfs:range rdfs:Resource ;
+                     dcterms:description "VOID: Example resource of dataset. IDOT: An example identifier used by one item (or record) from a dataset."@en ;
+                     dcterms:domainIncludes mod:SemanticArtefact ;
+                     dcterms:issued "2010-01-26"^^xsd:date ;
+                     pav:derivedFrom <https://w3id.org/mod/1.4> ;
+                     pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
+                     rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
+                     rdfs:label "example de resource"@en ,
+                                "exemple de resource"@fr ;
+                     prov:wasInfluencedBy fair:F2 ,
+                                          mod:MIRO-Guideline-E.6 .
+
+
 ###  http://rdfs.org/ns/void#openSearchDescription
 void:openSearchDescription rdf:type owl:ObjectProperty ;
                            rdfs:domain void:Dataset ;
@@ -2073,22 +2089,6 @@ pav:curatedOn rdf:type owl:DatatypeProperty ;
 
 ###  http://purl.org/pav/importedOn
 pav:importedOn rdf:type owl:DatatypeProperty .
-
-
-###  http://rdfs.org/ns/void#exampleResource
-void:exampleResource rdf:type owl:DatatypeProperty ;
-                     rdfs:domain void:Dataset ;
-                     rdfs:range rdfs:Resource ;
-                     dcterms:description "VOID: Example resource of dataset. IDOT: An example identifier used by one item (or record) from a dataset."@en ;
-                     dcterms:domainIncludes mod:SemanticArtefact ;
-                     dcterms:issued "2010-01-26"^^xsd:date ;
-                     pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                     pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-                     rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
-                     rdfs:label "example de resource"@en ,
-                                "exemple de resource"@fr ;
-                     prov:wasInfluencedBy fair:F2 ,
-                                          mod:MIRO-Guideline-E.6 .
 
 
 ###  http://rdfs.org/ns/void#uriLookupEndpoint
