@@ -2765,9 +2765,8 @@ schema:includedInDataCatalog
 ###  http://www.w3.org/2002/07/owl#imports
 owl:imports         rdfs:label              "imports"@en ,
                                             "importe"@fr ;
-                    rdfs:domain             owl:Ontology ;
                     dcam:domainIncludes     mod:SemanticArtefactDistribution ;
-                    rdfs:range              owl:Ontology ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "OWL: References another OWL ontology containing definitions, whose meaning is considered to be part of the meaning of the importing ontology. OMV: References another ontology metadata instance that describes an ontology containing definitions, whose meaning is considered to be part of the meaning of the ontology described by this ontology metadata instance. DCTERMS: A related resource that is required by the described resource to support its function, delivery, or coherence. VOAF: Indicates that the subject vocabulary extends the expressivity of the object vocabulary by declaring subsumption relationships, using object vocabulary class as domain or range of a subject vocabulary property, defining local restrictions etc . ADMS: An Asset that is contained in the Asset being described, e.g. when there are several vocabularies defined in a single document."@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/2002/07/owl> ;
                     dcterms:issued          "2004-02-10"^^xsd:date ;
@@ -2787,9 +2786,8 @@ owl:imports         rdfs:label              "imports"@en ,
 owl:priorVersion    rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "prior version"@en ,
                                             "version précédente"@fr ;
-                    rdfs:domain             owl:Ontology ;
                     dcam:domainIncludes     mod:SemanticArtefact ;
-                    rdfs:range              owl:Ontology ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "OWL: This identifies the specified ontology as a prior version of the containing ontology. OMV: Contains a reference to another ontology metadata instance. DCTERMS: A related resource of which the described resource is a version, edition, or adaptation. PROV: A revision is a derivation for which the resulting entity is a revised version of some original. The implication here is that the resulting entity contains substantial content from the original. DOOR: Prior version relation from OWL. ADMS: A link to the previous version of the Asset."@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/2002/07/owl> ;
                     dcterms:issued          "2004-02-10"^^xsd:date ;
@@ -3060,9 +3058,8 @@ owl:backwardCompatibleWith
                     rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "backward compatible"@en ,
                                             "rétrocompatible"@fr ;
-                    rdfs:domain             owl:Ontology ;
                     dcam:domainIncludes     mod:SemanticArtefact ;
-                    rdfs:range              owl:Ontology ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "OWL: This identifies the specified ontology as a prior version of the containing ontology, and further indicates that it is backward compatible with it. OMV: The ontology metadata instance which describes an ontology that is a compatible prior version of the ontology described by this ontology metadata Instance. DOOR: The relation of being a compatible new version from owl."@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/2002/07/owl> ;
                     dcterms:issued          "2004-02-10"^^xsd:date ;
@@ -3082,9 +3079,8 @@ owl:incompatibleWith
                     rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "incompatible"@en ,
                                             "incomaptible"@fr ;
-                    rdfs:domain             owl:Ontology ;
                     dcam:domainIncludes     mod:SemanticArtefact ;
-                    rdfs:range              owl:Ontology ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "OWL: This indicates that the containing ontology is a later version of the referenced ontology, but is not backward compatible with it. OMV: The described ontology is a later version of the ontology described by the metadata specified, but is not backward compatible with it. It can be used to explicitly state that ontology cannot upgrade to use the new version without checking whether changes are required. "@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/2002/07/owl> ;
                     dcterms:issued          "2004-02-10"^^xsd:date ;
