@@ -1906,7 +1906,7 @@ mod:hasEvaluation rdf:type owl:ObjectProperty ;
 mod:metadataVoc rdf:type owl:ObjectProperty ;
                 rdfs:domain mod:SemanticArtefactCatalog ,
                             mod:SemanticArtefactDistribution ;
-                rdfs:range xsd:anyURI ;
+                rdfs:range mod:SemanticArtefact ;
                 dcterms:description "VOAF: Indicates that the subject vocabulary uses the object vocabulary in metadata at vocabulary or element level. SCHEMA: Indicates (by URL or string) a particular version of a schema used in some CreativeWork. MOD: A vocabulary(ies) that is used and/or referred to create the current ontology."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
