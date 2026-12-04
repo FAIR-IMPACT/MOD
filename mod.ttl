@@ -877,7 +877,7 @@ owl:deprecated      rdf:type                owl:AnnotationProperty ;
 ###  https://w3id.org/mod#hasRepresentationLanguage
 mod:hasRepresentationLanguage
                     rdf:type                owl:DatatypeProperty ;
-                    rdfs:label              "representation language"@en ,
+                    rdfs:label              "has representation language"@en ,
                                             "language de représentation"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
                     rdfs:range              mod:RepresentationLanguage ;
