@@ -1593,8 +1593,7 @@ foaf:depiction rdf:type owl:ObjectProperty ;
 
 
 ###  http://xmlns.com/foaf/0.1/depicts
-foaf:depicts rdf:type owl:ObjectProperty ;
-             owl:inverseOf foaf:logo .
+foaf:depicts rdf:type owl:ObjectProperty .
 
 
 ###  http://xmlns.com/foaf/0.1/fundedBy
