@@ -1853,7 +1853,7 @@ mod:classesWithOneChild rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#competencyQuestion
 mod:competencyQuestion rdf:type owl:DatatypeProperty ;
                        rdfs:domain mod:SemanticArtefact ;
-                       rdfs:range xsd:string ;
+                       rdfs:range rdf:langString ;
                        dcterms:description "MOD: A set of questions made to build an ontology at the design time."@en ;
                        dcterms:issued "2015-08-05"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.0> ;
