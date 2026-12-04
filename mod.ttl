@@ -1220,7 +1220,7 @@ pav:derivedFrom rdf:type owl:ObjectProperty .
 ###  http://rdfs.org/ns/void#exampleResource
 void:exampleResource rdf:type owl:ObjectProperty ;
                      rdfs:domain void:Dataset ;
-                     rdfs:range rdfs:Resource ;
+                     rdfs:range owl:Thing ;
                      dcterms:description "VOID: Example resource of dataset. IDOT: An example identifier used by one item (or record) from a dataset."@en ;
                      dcterms:domainIncludes mod:SemanticArtefact ;
                      dcterms:issued "2010-01-26"^^xsd:date ;
@@ -1252,7 +1252,7 @@ void:openSearchDescription rdf:type owl:ObjectProperty ;
 ###  http://rdfs.org/ns/void#rootResource
 void:rootResource rdf:type owl:ObjectProperty ;
                   rdfs:domain void:Dataset ;
-                  rdfs:range rdfs:Resource ;
+                  rdfs:range owl:Thing ;
                   dcterms:description "VOID: A top concept or entry point for a void:Dataset that is structured in a tree-like fashion. All resources in a dataset can be reached by following links from its root resources in a small number of steps. MOD: This property is to provide the root class(es) of an ontology. This is automatically populated by taking the direct subclasses of owl:Thing. If the ontology is also defined as a unique skos:ConceptScheme, then this property should become equivalent of skos:hasTopConcept. SKOS: The property skos:hasTopConcept is, by convention, used to link a concept scheme to the SKOS concept(s) which are topmost in the hierarchical relations for that scheme."@en ;
                   dcterms:domainIncludes mod:SemanticArtefact ;
                   dcterms:issued "2010-01-26"^^xsd:date ;
@@ -1301,7 +1301,7 @@ adms:supportedSchema rdf:type owl:ObjectProperty ;
 ###  http://www.w3.org/ns/dcat#accessURL
 dcat:accessURL rdf:type owl:ObjectProperty ;
                rdfs:domain dcat:Distribution ;
-               rdfs:range rdfs:Resource ;
+               rdfs:range owl:Thing ;
                dcterms:description "DCAT: A URL of a resource that gives access to a distribution of the dataset. E.g. landing page, feed, SPARQL endpoint. Use for all cases except a simple download link, in which case downloadURL is preferred. OMV: The location where the ontology can be found. It should be accessible via a URL. It can be the same as the value for URI property. DOAP: Web page from which the project software can be downloaded. SCHEMA: Actual bytes of the media object, for example the image file or video file."@en ;
                dcterms:domainIncludes mod:SemanticArtefactCatalog ,
                                       mod:SemanticArtefactDistribution ;
@@ -1381,7 +1381,7 @@ dcat:distribution rdf:type owl:ObjectProperty ;
 ###  http://www.w3.org/ns/dcat#downloadURL
 dcat:downloadURL rdf:type owl:ObjectProperty ;
                  rdfs:domain dcat:Distribution ;
-                 rdfs:range rdfs:Resource ;
+                 rdfs:range owl:Thing ;
                  dcterms:description "DCAT: The URL of the downloadable file in a given format. E.g. CSV file or RDF file. The format is indicated by the distribution's dct:format and/or dcat:mediaType. VOID: An RDF dump, partial or complete, of a void:Dataset. DOAP: Mirror of software download web page. SCHEMA: Actual bytes of the media object, for example the image file or video file."@en ;
                  dcterms:domainIncludes mod:SemanticArtefactDistribution ;
                  dcterms:issued "2014-01-16"^^xsd:date ;
@@ -1463,7 +1463,7 @@ dcat:service rdf:type owl:ObjectProperty ;
 ###  http://www.w3.org/ns/dcat#themeTaxonomy
 dcat:themeTaxonomy rdf:type owl:ObjectProperty ;
                    rdfs:domain dcat:Catalog ;
-                   rdfs:range rdfs:Resource ;
+                   rdfs:range owl:Thing ;
                    dcterms:description "DCAT: A knowledge organization system (KOS) used to classify catalog's datasets and services."@en ;
                    dcterms:domainIncludes mod:SemanticArtefactCatalog ;
                    dcterms:issued "2014-01-16"^^xsd:date ;
