@@ -187,7 +187,6 @@
                        mod:generalizes door: ,
                                        <http://omv.ontoware.org/2005/05/ontology> ,
                                        voaf: ;
-                       mod:group "Semantic Web metadata vocabularies"@en ;
                        mod:hasDisparateModelling doap: ;
                        mod:hasEquivalencesWith <http://creativecommons.org/ns> ,
                                                idot: ,
