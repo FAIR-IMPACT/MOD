@@ -161,7 +161,15 @@
                        mod:authorProperty pav:importedBy ;
                        mod:classesWithMoreThan25Children "0"^^xsd:integer ;
                        mod:classesWithNoLabel "0"^^xsd:integer ;
-                       mod:comesFromTheSameDomain "OBOINOWL,OMV,OWL,NKOS,RDFS,SKOS,VANN,VOAF,VOID" ;
+                       mod:comesFromTheSameDomain <http://omv.ontoware.org/2005/05/ontology> ,
+                                                  vann: ,
+                                                  <http://purl.org/vocommons/voaf> ,
+                                                  <http://vocab.deri.ie/void> ,
+                                                  <http://w3id.org/nkos> ,
+                                                  <http://www.geneontology.org/formats/oboInOwl> ,
+                                                  <http://www.w3.org/2000/01/rdf-schema> ,
+                                                  <http://www.w3.org/2002/07/owl> ,
+                                                  <http://www.w3.org/2004/02/skos/core> ;
                        mod:competencyQuestion "Comment capturer de manière standard et sémantique la description d'une ontologie en s'appuyant sur d'autres vocabulaires de métadonnées existants?"@fr ,
                                               "How can one systematically and semantically capture the description of an ontology while relying on other existing metadata vocabularies?"@en ,
                                               "¿Cómo capturar de forma estandarizada y semántica la descripción de una ontología apoyándose en otros vocabularios de metadatos existentes?"@es ;
@@ -3544,8 +3552,40 @@ door: rdf:type owl:NamedIndividual .
 omv:ConfigurationTask rdf:type owl:NamedIndividual .
 
 
+###  http://purl.org/vocab/vann/
+vann: rdf:type owl:NamedIndividual .
+
+
+###  http://purl.org/vocommons/voaf
+<http://purl.org/vocommons/voaf> rdf:type owl:NamedIndividual .
+
+
 ###  http://purl.org/vocommons/voaf#
 voaf: rdf:type owl:NamedIndividual .
+
+
+###  http://vocab.deri.ie/void
+<http://vocab.deri.ie/void> rdf:type owl:NamedIndividual .
+
+
+###  http://w3id.org/nkos
+<http://w3id.org/nkos> rdf:type owl:NamedIndividual .
+
+
+###  http://www.geneontology.org/formats/oboInOwl
+<http://www.geneontology.org/formats/oboInOwl> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/2000/01/rdf-schema
+<http://www.w3.org/2000/01/rdf-schema> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/2002/07/owl
+<http://www.w3.org/2002/07/owl> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/2004/02/skos/core
+<http://www.w3.org/2004/02/skos/core> rdf:type owl:NamedIndividual .
 
 
 ###  http://www.w3.org/ns/dcat
