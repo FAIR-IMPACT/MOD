@@ -223,6 +223,24 @@ dcterms:accrualPolicy rdf:type owl:AnnotationProperty ;
                                            mod:MIRO-Guideline-F.3 .
 
 
+###  http://purl.org/dc/terms/alternative
+dcterms:alternative rdf:type owl:AnnotationProperty ;
+                    rdfs:subPropertyOf dc:title ,
+                                       dcterms:title ;
+                    rdfs:range rdfs:Literal ;
+                    dcterms:description "DCTERMS: An alternative name for the resource. The distinction between titles and alternative titles is application-specific. SKOS: The preferred and alternative labels are useful when generating or creating human-readable representations of a knowledge organization system. SCHEMA: An alias for the item. A short label that is used by some communities to refer to a dataset (see 'preferredPrefix')."@en ;
+                    dcterms:domainIncludes mod:SemanticArtefact ,
+                                           mod:SemanticArtefactCatalog ;
+                    dcterms:issued "2000-07-11"^^xsd:date ;
+                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                    pav:importedOn "2017-07-06"^^xsd:date ;
+                    rdfs:isDefinedBy dcterms: ;
+                    rdfs:label "alternative name"@en ,
+                               "nom alternatif"@fr ;
+                    prov:wasInfluencedBy fair:F2 ,
+                                         mod:MIRO-Guideline-A.1 .
+
+
 ###  http://purl.org/dc/terms/audience
 dcterms:audience rdf:type owl:AnnotationProperty ;
                  rdfs:subPropertyOf dc:audience ;
@@ -238,6 +256,24 @@ dcterms:audience rdf:type owl:AnnotationProperty ;
                             "target audience"@en ;
                  prov:wasInfluencedBy fair:F2 ,
                                       mod:MIRO-Guideline-B.3 .
+
+
+###  http://purl.org/dc/terms/bibliographicCitation
+dcterms:bibliographicCitation rdf:type owl:AnnotationProperty ;
+                              rdfs:subPropertyOf dc:identifier ,
+                                                 dcterms:identifier ;
+                              rdfs:range rdfs:Literal ;
+                              dcterms:description "DCTERMS: A bibliographic reference for the resource. Recommended practice is to include sufficient bibliographic detail to identify the resource as unambiguously as possible. OMV: List of bibliographic references describing the ontology and its applications. FOAF: A document that this thing is the primary topic of"@en ;
+                              dcterms:domainIncludes mod:SemanticArtefact ,
+                                                     mod:SemanticArtefactCatalog ;
+                              dcterms:issued "2003-02-15"^^xsd:date ;
+                              pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                              pav:importedOn "2017-07-06"^^xsd:date ;
+                              rdfs:isDefinedBy dcterms: ;
+                              rdfs:label "bibliographic reference"@en ,
+                                         "référence bibliographique" ;
+                              prov:wasInfluencedBy fair:F2 ,
+                                                   mod:FAIRsFAIR-Profile-OPTIONAL .
 
 
 ###  http://purl.org/dc/terms/contributor
@@ -278,6 +314,25 @@ dcterms:coverage rdf:type owl:AnnotationProperty ;
                                       mod:MIRO-Guideline-C.1 .
 
 
+###  http://purl.org/dc/terms/created
+dcterms:created rdf:type owl:AnnotationProperty ;
+                rdfs:subPropertyOf dc:date ,
+                                   dcterms:date ;
+                rdfs:range rdfs:Literal ;
+                dcterms:description "DCTERMS:date: A point or period of time associated with an event in the lifecycle of the resource. DCTERMS:created: Date of creation of the resource. PROV: Generation is the completion of production of a new entity by an activity. This entity did not exist before generation and becomes available for usage after this generation. PAV: The date this resource was authored. PAV: The date this resource was contributed to. PAV: The date of creation of the resource representation. DOAP: Date when something was created, in YYYY-MM-DD form. e.g. 2004-04-05. SCHEMA: The date on which the CreativeWork was created or the item was added to a DataFeed. DOAP: Date when something was created, in YYYY-MM-DD form. e.g. 2004-04-05."@en ;
+                dcterms:domainIncludes mod:SemanticArtefactCatalog ,
+                                       mod:SemanticArtefactCatalogRecord ,
+                                       mod:SemanticArtefactDistribution ;
+                dcterms:issued "2000-07-11"^^xsd:date ;
+                pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                pav:importedOn "2017-07-06"^^xsd:date ;
+                rdfs:isDefinedBy dcterms: ;
+                rdfs:label "creation date"@en ,
+                           "date de création"@fr ;
+                prov:wasInfluencedBy fair:F2 ,
+                                     mod:FAIRsFAIR-Profile-MANDATORY .
+
+
 ###  http://purl.org/dc/terms/creator
 dcterms:creator rdf:type owl:AnnotationProperty ;
                 rdfs:subPropertyOf dc:creator ,
@@ -301,6 +356,23 @@ dcterms:creator rdf:type owl:AnnotationProperty ;
 dcterms:date rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/terms/dateSubmitted
+dcterms:dateSubmitted rdf:type owl:AnnotationProperty ;
+                      rdfs:subPropertyOf dc:date ,
+                                         dcterms:date ;
+                      rdfs:range rdfs:Literal ;
+                      dcterms:description "DCTERMS:submitted: Date of submission of the resource. DCTERMS:issued: Date of formal issuance (e.g., publication) of the resource. SCHEMA: Date of first broadcast/publication. "@en ;
+                      dcterms:domainIncludes mod:SemanticArtefactCatalogRecord ,
+                                             mod:SemanticArtefactDistribution ;
+                      dcterms:issued "2002-07-13"^^xsd:date ;
+                      pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                      pav:importedOn "2017-07-06"^^xsd:date ;
+                      rdfs:isDefinedBy dcterms: ;
+                      rdfs:label "date de soumission"@fr ,
+                                 "submission date"@en ;
+                      prov:wasInfluencedBy fair:F2 .
+
+
 ###  http://purl.org/dc/terms/description
 dcterms:description rdf:type owl:AnnotationProperty ;
                     rdfs:subPropertyOf dc:description ;
@@ -321,6 +393,24 @@ dcterms:description rdf:type owl:AnnotationProperty ;
 
 ###  http://purl.org/dc/terms/domainIncludes
 dcterms:domainIncludes rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/identifier
+dcterms:identifier rdf:type owl:AnnotationProperty ;
+                   rdfs:subPropertyOf dc:identifier ;
+                   rdfs:range rdfs:Literal ;
+                   dcterms:description "DCTERMS: An unambiguous reference to the resource within a given context. Recommended practice is to identify the resource by means of a string conforming to an identification system. Examples include International Standard Book Number (ISBN), Digital Object Identifier (DOI), and Uniform Resource Name (URN).  Persistent identifiers should be provided as HTTP URIs. SKOS: A notation is a string of characters such as 'T58.5' or '303.4833' used to uniquely identify a concept within the scope of a given concept scheme. ADMS: adms:identifier is used to link any resource to an instance of adms:Identifier which is its range. N.B. it is not appropriate to use dcterms:identifer to link to the Identifier class as its range is rdfs:Literal. ADMS uses this to provide any identifier for the Asset. SCHEMA: The identifier property represents any kind of identifier for any kind of Thing, such as ISBNs, GTIN codes, UUIDs etc. Schema.org provides dedicated properties for representing many of these, either as textual strings or as URL (URI) links. DCAT: A unique identifier of the item."@en ;
+                   dcterms:domainIncludes mod:SemanticArtefact ,
+                                          mod:SemanticArtefactCatalog ;
+                   dcterms:issued "2008-01-14"^^xsd:date ;
+                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
+                   pav:importedOn "2015-08-05"^^xsd:date ;
+                   rdfs:isDefinedBy dcterms: ;
+                   rdfs:label "autre identifiant"@fr ,
+                              "other identifier"@en ;
+                   prov:wasInfluencedBy fair:A1 ,
+                                        fair:F1 ,
+                                        mod:FAIRsFAIR-Profile-MANDATORY .
 
 
 ###  http://purl.org/dc/terms/issued
@@ -361,6 +451,25 @@ dcterms:license rdf:type owl:AnnotationProperty ;
                 prov:wasInfluencedBy fair:A2 ,
                                      mod:FAIRsFAIR-Profile-MANDATORY ,
                                      mod:MIRO-Guideline-A.3 .
+
+
+###  http://purl.org/dc/terms/modified
+dcterms:modified rdf:type owl:AnnotationProperty ;
+                 rdfs:subPropertyOf dc:date ,
+                                    dcterms:date ;
+                 rdfs:range rdfs:Literal ;
+                 dcterms:description "OMV: Date of the last modification made to the ontology. DCTERMS:Date on which the resource was changed. PAV: The date of the last update of the resource. An update is a change which did not warrant making a new resource related using pav:previousVersion, for instance correcting a spelling mistake. SCHEMA: The date on which the CreativeWork was most recently modified or when the item's entry was modified within a DataFeed."@en ;
+                 dcterms:domainIncludes mod:SemanticArtefactCatalog ,
+                                        mod:SemanticArtefactCatalogRecord ,
+                                        mod:SemanticArtefactDistribution ;
+                 dcterms:issued "2000-07-11"^^xsd:date ;
+                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                 pav:importedOn "2017-07-06"^^xsd:date ;
+                 rdfs:isDefinedBy dcterms: ;
+                 rdfs:label "date de modification"@fr ,
+                            "modification date"@en ;
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:FAIRsFAIR-Profile-MANDATORY .
 
 
 ###  http://purl.org/dc/terms/publisher
@@ -438,6 +547,25 @@ dcterms:subject rdf:type owl:AnnotationProperty ;
                                      mod:MIRO-Guideline-C.1 .
 
 
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:AnnotationProperty ;
+              rdfs:subPropertyOf dc:title ;
+              rdfs:range rdfs:Literal ;
+              dcterms:description "DCTERMS: A name given to the resource. OMV: The name by which an ontology is formally known. RDFS: A human-readable name for the subject. FOAF: A name for some thing. SKOS: The preferred and alternative labels are useful when generating or creating human-readable representations of a knowledge organization system. SCHEMA: The name of the item."@en ;
+              dcterms:domainIncludes mod:SemanticArtefact ,
+                                     mod:SemanticArtefactCatalog ,
+                                     mod:SemanticArtefactDistribution ;
+              dcterms:issued "2008-01-14"^^xsd:date ;
+              pav:derivedFrom <https://w3id.org/mod/1.2> ;
+              pav:importedOn "2017-07-06"^^xsd:date ;
+              rdfs:isDefinedBy dcterms: ;
+              rdfs:label "name"@en ,
+                         "nom"@fr ;
+              prov:wasInfluencedBy fair:F2 ,
+                                   mod:FAIRsFAIR-Profile-MANDATORY ,
+                                   mod:MIRO-Guideline-A.1 .
+
+
 ###  http://purl.org/dc/terms/type
 dcterms:type rdf:type owl:AnnotationProperty ;
              rdfs:subPropertyOf dc:type ;
@@ -452,6 +580,22 @@ dcterms:type rdf:type owl:AnnotationProperty ;
                         "type générique"@fr ;
              prov:wasInfluencedBy fair:F2 ,
                                   mod:FAIRsFAIR-Profile-MANDATORY .
+
+
+###  http://purl.org/dc/terms/valid
+dcterms:valid rdf:type owl:AnnotationProperty ;
+              rdfs:subPropertyOf dc:date ,
+                                 dcterms:date ;
+              rdfs:range rdfs:Literal ;
+              dcterms:description "DCTERMS: Date (often a range) of validity of a resource. PROV: Invalidation is the start of the destruction, cessation, or expiry of an existing entity by an activity. The entity is no longer available for use (or further invalidation) after invalidation. Any generation or usage of an entity precedes its invalidation. SCHEMA: The end date and time of the item (in ISO 8601 date format)."@en ;
+              dcterms:domainIncludes mod:SemanticArtefactDistribution ;
+              dcterms:issued "2000-07-11"^^xsd:date ;
+              pav:derivedFrom <https://w3id.org/mod/1.2> ;
+              pav:importedOn "2017-07-06"^^xsd:date ;
+              rdfs:isDefinedBy dcterms: ;
+              rdfs:label "date de validité"@fr ,
+                         "validity date"@en ;
+              prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://purl.org/pav/derivedFrom
@@ -1967,159 +2111,6 @@ mod:usedInProject rdf:type owl:ObjectProperty ;
 #################################################################
 #    Data properties
 #################################################################
-
-###  http://purl.org/dc/terms/alternative
-dcterms:alternative rdf:type owl:AnnotationProperty ,
-                             owl:DatatypeProperty ;
-                    rdfs:subPropertyOf dc:title ,
-                                       dcterms:title ;
-                    rdfs:range rdfs:Literal ;
-                    dcterms:description "DCTERMS: An alternative name for the resource. The distinction between titles and alternative titles is application-specific. SKOS: The preferred and alternative labels are useful when generating or creating human-readable representations of a knowledge organization system. SCHEMA: An alias for the item. A short label that is used by some communities to refer to a dataset (see 'preferredPrefix')."@en ;
-                    dcterms:domainIncludes mod:SemanticArtefact ,
-                                           mod:SemanticArtefactCatalog ;
-                    dcterms:issued "2000-07-11"^^xsd:date ;
-                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                    pav:importedOn "2017-07-06"^^xsd:date ;
-                    rdfs:isDefinedBy dcterms: ;
-                    rdfs:label "alternative name"@en ,
-                               "nom alternatif"@fr ;
-                    prov:wasInfluencedBy fair:F2 ,
-                                         mod:MIRO-Guideline-A.1 .
-
-
-###  http://purl.org/dc/terms/bibliographicCitation
-dcterms:bibliographicCitation rdf:type owl:AnnotationProperty ,
-                                       owl:DatatypeProperty ;
-                              rdfs:subPropertyOf dc:identifier ,
-                                                 dcterms:identifier ;
-                              rdfs:range rdfs:Literal ;
-                              dcterms:description "DCTERMS: A bibliographic reference for the resource. Recommended practice is to include sufficient bibliographic detail to identify the resource as unambiguously as possible. OMV: List of bibliographic references describing the ontology and its applications. FOAF: A document that this thing is the primary topic of"@en ;
-                              dcterms:domainIncludes mod:SemanticArtefact ,
-                                                     mod:SemanticArtefactCatalog ;
-                              dcterms:issued "2003-02-15"^^xsd:date ;
-                              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                              pav:importedOn "2017-07-06"^^xsd:date ;
-                              rdfs:isDefinedBy dcterms: ;
-                              rdfs:label "bibliographic reference"@en ,
-                                         "référence bibliographique" ;
-                              prov:wasInfluencedBy fair:F2 ,
-                                                   mod:FAIRsFAIR-Profile-OPTIONAL .
-
-
-###  http://purl.org/dc/terms/created
-dcterms:created rdf:type owl:AnnotationProperty ,
-                         owl:DatatypeProperty ;
-                rdfs:subPropertyOf dc:date ,
-                                   dcterms:date ;
-                owl:equivalentProperty pav:contributedOn ;
-                rdfs:range rdfs:Literal ;
-                dcterms:description "DCTERMS:date: A point or period of time associated with an event in the lifecycle of the resource. DCTERMS:created: Date of creation of the resource. PROV: Generation is the completion of production of a new entity by an activity. This entity did not exist before generation and becomes available for usage after this generation. PAV: The date this resource was authored. PAV: The date this resource was contributed to. PAV: The date of creation of the resource representation. DOAP: Date when something was created, in YYYY-MM-DD form. e.g. 2004-04-05. SCHEMA: The date on which the CreativeWork was created or the item was added to a DataFeed. DOAP: Date when something was created, in YYYY-MM-DD form. e.g. 2004-04-05."@en ;
-                dcterms:domainIncludes mod:SemanticArtefactCatalog ,
-                                       mod:SemanticArtefactCatalogRecord ,
-                                       mod:SemanticArtefactDistribution ;
-                dcterms:issued "2000-07-11"^^xsd:date ;
-                pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                pav:importedOn "2017-07-06"^^xsd:date ;
-                rdfs:isDefinedBy dcterms: ;
-                rdfs:label "creation date"@en ,
-                           "date de création"@fr ;
-                prov:wasInfluencedBy fair:F2 ,
-                                     mod:FAIRsFAIR-Profile-MANDATORY .
-
-
-###  http://purl.org/dc/terms/dateSubmitted
-dcterms:dateSubmitted rdf:type owl:AnnotationProperty ,
-                               owl:DatatypeProperty ;
-                      rdfs:subPropertyOf dc:date ,
-                                         dcterms:date ;
-                      rdfs:range rdfs:Literal ;
-                      dcterms:description "DCTERMS:submitted: Date of submission of the resource. DCTERMS:issued: Date of formal issuance (e.g., publication) of the resource. SCHEMA: Date of first broadcast/publication. "@en ;
-                      dcterms:domainIncludes mod:SemanticArtefactCatalogRecord ,
-                                             mod:SemanticArtefactDistribution ;
-                      dcterms:issued "2002-07-13"^^xsd:date ;
-                      pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                      pav:importedOn "2017-07-06"^^xsd:date ;
-                      rdfs:isDefinedBy dcterms: ;
-                      rdfs:label "date de soumission"@fr ,
-                                 "submission date"@en ;
-                      prov:wasInfluencedBy fair:F2 .
-
-
-###  http://purl.org/dc/terms/identifier
-dcterms:identifier rdf:type owl:AnnotationProperty ,
-                            owl:DatatypeProperty ;
-                   rdfs:subPropertyOf dc:identifier ;
-                   rdfs:range rdfs:Literal ;
-                   dcterms:description "DCTERMS: An unambiguous reference to the resource within a given context. Recommended practice is to identify the resource by means of a string conforming to an identification system. Examples include International Standard Book Number (ISBN), Digital Object Identifier (DOI), and Uniform Resource Name (URN).  Persistent identifiers should be provided as HTTP URIs. SKOS: A notation is a string of characters such as 'T58.5' or '303.4833' used to uniquely identify a concept within the scope of a given concept scheme. ADMS: adms:identifier is used to link any resource to an instance of adms:Identifier which is its range. N.B. it is not appropriate to use dcterms:identifer to link to the Identifier class as its range is rdfs:Literal. ADMS uses this to provide any identifier for the Asset. SCHEMA: The identifier property represents any kind of identifier for any kind of Thing, such as ISBNs, GTIN codes, UUIDs etc. Schema.org provides dedicated properties for representing many of these, either as textual strings or as URL (URI) links. DCAT: A unique identifier of the item."@en ;
-                   dcterms:domainIncludes mod:SemanticArtefact ,
-                                          mod:SemanticArtefactCatalog ;
-                   dcterms:issued "2008-01-14"^^xsd:date ;
-                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                   pav:importedOn "2015-08-05"^^xsd:date ;
-                   rdfs:isDefinedBy dcterms: ;
-                   rdfs:label "autre identifiant"@fr ,
-                              "other identifier"@en ;
-                   prov:wasInfluencedBy fair:A1 ,
-                                        fair:F1 ,
-                                        mod:FAIRsFAIR-Profile-MANDATORY .
-
-
-###  http://purl.org/dc/terms/modified
-dcterms:modified rdf:type owl:AnnotationProperty ,
-                          owl:DatatypeProperty ;
-                 rdfs:subPropertyOf dc:date ,
-                                    dcterms:date ;
-                 rdfs:range rdfs:Literal ;
-                 dcterms:description "OMV: Date of the last modification made to the ontology. DCTERMS:Date on which the resource was changed. PAV: The date of the last update of the resource. An update is a change which did not warrant making a new resource related using pav:previousVersion, for instance correcting a spelling mistake. SCHEMA: The date on which the CreativeWork was most recently modified or when the item's entry was modified within a DataFeed."@en ;
-                 dcterms:domainIncludes mod:SemanticArtefactCatalog ,
-                                        mod:SemanticArtefactCatalogRecord ,
-                                        mod:SemanticArtefactDistribution ;
-                 dcterms:issued "2000-07-11"^^xsd:date ;
-                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                 pav:importedOn "2017-07-06"^^xsd:date ;
-                 rdfs:isDefinedBy dcterms: ;
-                 rdfs:label "date de modification"@fr ,
-                            "modification date"@en ;
-                 prov:wasInfluencedBy fair:F2 ,
-                                      mod:FAIRsFAIR-Profile-MANDATORY .
-
-
-###  http://purl.org/dc/terms/title
-dcterms:title rdf:type owl:AnnotationProperty ,
-                       owl:DatatypeProperty ;
-              rdfs:subPropertyOf dc:title ;
-              rdfs:range rdfs:Literal ;
-              dcterms:description "DCTERMS: A name given to the resource. OMV: The name by which an ontology is formally known. RDFS: A human-readable name for the subject. FOAF: A name for some thing. SKOS: The preferred and alternative labels are useful when generating or creating human-readable representations of a knowledge organization system. SCHEMA: The name of the item."@en ;
-              dcterms:domainIncludes mod:SemanticArtefact ,
-                                     mod:SemanticArtefactCatalog ,
-                                     mod:SemanticArtefactDistribution ;
-              dcterms:issued "2008-01-14"^^xsd:date ;
-              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-              pav:importedOn "2017-07-06"^^xsd:date ;
-              rdfs:isDefinedBy dcterms: ;
-              rdfs:label "name"@en ,
-                         "nom"@fr ;
-              prov:wasInfluencedBy fair:F2 ,
-                                   mod:FAIRsFAIR-Profile-MANDATORY ,
-                                   mod:MIRO-Guideline-A.1 .
-
-
-###  http://purl.org/dc/terms/valid
-dcterms:valid rdf:type owl:AnnotationProperty ,
-                       owl:DatatypeProperty ;
-              rdfs:subPropertyOf dc:date ,
-                                 dcterms:date ;
-              rdfs:range rdfs:Literal ;
-              dcterms:description "DCTERMS: Date (often a range) of validity of a resource. PROV: Invalidation is the start of the destruction, cessation, or expiry of an existing entity by an activity. The entity is no longer available for use (or further invalidation) after invalidation. Any generation or usage of an entity precedes its invalidation. SCHEMA: The end date and time of the item (in ISO 8601 date format)."@en ;
-              dcterms:domainIncludes mod:SemanticArtefactDistribution ;
-              dcterms:issued "2000-07-11"^^xsd:date ;
-              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-              pav:importedOn "2017-07-06"^^xsd:date ;
-              rdfs:isDefinedBy dcterms: ;
-              rdfs:label "date de validité"@fr ,
-                         "validity date"@en ;
-              prov:wasInfluencedBy fair:F2 .
-
 
 ###  http://purl.org/pav/contributedOn
 pav:contributedOn rdf:type owl:DatatypeProperty .
