@@ -117,6 +117,7 @@
                        doap:repository <https://github.com/FAIR-IMPACT/MOD> ;
                        rdfs:comment "Ce projet est lié au travail mis en œuvre dans AgroPortal (depuis MOD1.4). MOD 3.0 est actuellement en cours de développement au sein du projet Horizon Europe FAIR-IMPACT."@fr ,
                                     "Este proyecto está relacionado con el trabajo realizado en AgroPortal (desde MOD1.4). MOD 3.0 es un trabajo en curso en el marco del proyecto Horizonte Europa FAIR-IMPACT."@es ,
+                                    "Funding: Indian Statistical Institute, University of Montpellier, French National Research Agency, European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie and Horizon Europe INFRAEOSC program."@en ,
                                     "This project is connected to the work done within AgroPortal (since MOD1.4). MOD 3.0 is work in progress now within the FAIR-IMPACT Horizon Europe project."@en ;
                        owl:backwardCompatibleWith <http://omv.ontoware.org/2005/05/ontology> ;
                        owl:deprecated "false"^^xsd:boolean ;
@@ -143,7 +144,10 @@
                                     "metadata description, metadata vocabularies, ontology description, ontology profile"@en ;
                        prov:wasGeneratedBy mod:MOD-DesignProcess ;
                        foaf:depiction <https://github.com/FAIR-IMPACT/MOD/blob/main/figures/MOD2.0_summary.png> ;
-                       foaf:fundedBy "Indian Statistical Institute, University of Montpellier, French National Research Agency, European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie and Horizon Europe INFRAEOSC program."@en ;
+                       foaf:fundedBy <https://ror.org/00k4n6c32> ,
+                                     <https://ror.org/00q2w1j53> ,
+                                     <https://ror.org/00rbzpz17> ,
+                                     <https://ror.org/051escj72> ;
                        foaf:homepage <https://github.com/FAIR-IMPACT/MOD> ;
                        foaf:primaryTopic "artefact sémantique, ontologie, vocabulaire, terminologie, thésaurus"@fr ,
                                          "artefacto semántico, ontología, vocabulario, terminología, tesauro"@es ,
@@ -3611,6 +3615,30 @@ dcat: rdf:type owl:NamedIndividual .
 
 ###  https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl
 <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> rdf:type owl:NamedIndividual .
+
+
+###  https://ror.org/00k4n6c32
+<https://ror.org/00k4n6c32> rdf:type owl:NamedIndividual ,
+                                     foaf:Organization ;
+                            foaf:name "European Commission" .
+
+
+###  https://ror.org/00q2w1j53
+<https://ror.org/00q2w1j53> rdf:type owl:NamedIndividual ,
+                                     foaf:Organization ;
+                            foaf:name "Indian Statistical Institute" .
+
+
+###  https://ror.org/00rbzpz17
+<https://ror.org/00rbzpz17> rdf:type owl:NamedIndividual ,
+                                     foaf:Organization ;
+                            foaf:name "French National Research Agency" .
+
+
+###  https://ror.org/051escj72
+<https://ror.org/051escj72> rdf:type owl:NamedIndividual ,
+                                     foaf:Organization ;
+                            foaf:name "University of Montpellier" .
 
 
 ###  https://w3id.org/fair/principles/terms/A1
