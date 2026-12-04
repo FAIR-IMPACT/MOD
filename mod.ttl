@@ -1189,8 +1189,7 @@ owl:versionInfo rdf:type owl:AnnotationProperty ;
 
 ###  http://www.w3.org/2004/02/skos/core#hiddenLabel
 skos:hiddenLabel rdf:type rdfs:Property ,
-                          owl:AnnotationProperty ,
-                          owl:NamedIndividual ;
+                          owl:AnnotationProperty ;
                  rdfs:subPropertyOf rdfs:label ;
                  rdfs:range rdfs:Literal ;
                  dcam:domainIncludes mod:SemanticArtefact ,
