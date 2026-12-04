@@ -1228,6 +1228,10 @@ pav:curatedBy rdf:type owl:ObjectProperty ;
 pav:curates rdf:type owl:ObjectProperty .
 
 
+###  http://purl.org/pav/derivedFrom
+pav:derivedFrom rdf:type owl:ObjectProperty .
+
+
 ###  http://rdfs.org/ns/void#openSearchDescription
 void:openSearchDescription rdf:type owl:ObjectProperty ;
                            rdfs:domain void:Dataset ;
@@ -2080,6 +2084,10 @@ pav:curatedOn rdf:type owl:DatatypeProperty ;
                          "date de contrôle de qualité"@fr ;
               rdfs:seeAlso pav:curatedBy ;
               prov:wasInfluencedBy fair:F2 .
+
+
+###  http://purl.org/pav/importedOn
+pav:importedOn rdf:type owl:DatatypeProperty .
 
 
 ###  http://rdfs.org/ns/void#exampleResource
