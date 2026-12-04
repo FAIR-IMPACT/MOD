@@ -3262,8 +3262,7 @@ foaf:Project rdf:type owl:Class .
 
 
 ###  https://w3id.org/mod#Analytics
-mod:Analytics rdf:type owl:Class ,
-                       owl:NamedIndividual ;
+mod:Analytics rdf:type owl:Class ;
               dcterms:description "(to come)"@en ,
                                   "(to come)"@es ,
                                   "(to come)"@fr ;
@@ -3278,8 +3277,7 @@ mod:Analytics rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#EngineeringMethodology
-mod:EngineeringMethodology rdf:type owl:Class ,
-                                    owl:NamedIndividual ;
+mod:EngineeringMethodology rdf:type owl:Class ;
                            dcterms:description "(to come)"@en ,
                                                "(to come)"@es ,
                                                "(to come)"@fr ;
@@ -3296,8 +3294,7 @@ mod:EngineeringMethodology rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#Evaluation
-mod:Evaluation rdf:type owl:Class ,
-                        owl:NamedIndividual ;
+mod:Evaluation rdf:type owl:Class ;
                dcterms:description "Los resultados de la evaluación de un artefacto semántico. Un artefacto puede tener más de una evaluación."@es ,
                                    "Résultats de l'évaluation d'un artefact sémantique. Un artefact peut avoir plusieurs évaluations."@fr ,
                                    "The results of evaluating a semantic artefact. An artefact can have more than one evaluation."@en ;
@@ -3327,8 +3324,7 @@ mod:FairAssessment rdf:type owl:Class ;
 
 
 ###  https://w3id.org/mod#Group
-mod:Group rdf:type owl:Class ,
-                   owl:NamedIndividual ;
+mod:Group rdf:type owl:Class ;
           dcterms:description "A group of multiple semantic artefacts (e.g., coming from the same source or project)."@en ,
                               "Un groupe de multiples artefacts sémantiques (par exemple, provenant de la même source ou du même projet)."@fr ,
                               "Un grupo de artefactos semánticos múltiples (por ejemplo, que provienen de la misma fuente o proyecto)."@es ;
@@ -3343,8 +3339,7 @@ mod:Group rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#KnowledgeRepresentationParadigm
-mod:KnowledgeRepresentationParadigm rdf:type owl:Class ,
-                                             owl:NamedIndividual ;
+mod:KnowledgeRepresentationParadigm rdf:type owl:Class ;
                                     dcterms:description "Información sobre el paradigma de representación del conocimiento al que se adhiere un lenguaje determinado."@es ,
                                                         "Information about a knowledge representation paradigm a particular language adheres to"@en ,
                                                         "Informations sur le paradigme de représentation des connaissances auquel un langage donné se conforme."@fr ;
@@ -3361,8 +3356,7 @@ mod:KnowledgeRepresentationParadigm rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#SemanticArtefact
-mod:SemanticArtefact rdf:type owl:Class ,
-                              owl:NamedIndividual ;
+mod:SemanticArtefact rdf:type owl:Class ;
                      rdfs:subClassOf dcat:Resource ;
                      dcterms:description "A specification of a conceptualization that may be represented by different levels of formalization (including controlled lists, thesauri and ontologies - either lightweight or heavyweight."@en ,
                                          "Aquí, se define artefacto semántico como una formalización de una conceptualización que puede ser procesada y leída por máquinas y que permite que humanos y máquinas la compartan y la reutilicen. Estos artefactos pueden tener una amplia gama de formalizaciones, desde conjuntos de términos sueltos, taxonomías y tesauros hasta lógicas de orden superior como las ontologías, e incluyen los conceptos, términos, clases, propiedades e individuos que los constituyen. Además, los artefactos semánticos se codifican con una variedad de lenguajes de representación (por ejemplo, RDF-S, OWL, SKOS) y se serializan utilizando una variedad de sintaxis (por ejemplo, RDF/XML, Turtle, JSON-LD)."@es ,
@@ -3384,8 +3378,7 @@ mod:SemanticArtefact rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#SemanticArtefactCatalog
-mod:SemanticArtefactCatalog rdf:type owl:Class ,
-                                     owl:NamedIndividual ;
+mod:SemanticArtefactCatalog rdf:type owl:Class ;
                             rdfs:subClassOf dcat:Catalog ;
                             dcterms:description "A dedicated web-based system that fosters the availability, discoverability and long-term preservation and maintenance of semantic artefacts."@en ,
                                                 "Un sistema web dedicado que fomenta la disponibilidad, la capacidad de descubrimiento y la preservación y el mantenimiento a largo plazo de artefactos semánticos."@es ,
@@ -3402,8 +3395,7 @@ mod:SemanticArtefactCatalog rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#SemanticArtefactCatalogRecord
-mod:SemanticArtefactCatalogRecord rdf:type owl:Class ,
-                                           owl:NamedIndividual ;
+mod:SemanticArtefactCatalogRecord rdf:type owl:Class ;
                                   rdfs:subClassOf dcat:CatalogRecord ;
                                   dcterms:description "A record in a catalog, describing the registration of a single semantic artefact"@en ,
                                                       "Un enregistrement dans un catalogue, décrivant l'enregistrement d'un seul artéfact sémantique"@fr ,
@@ -3420,8 +3412,7 @@ mod:SemanticArtefactCatalogRecord rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#SemanticArtefactDistribution
-mod:SemanticArtefactDistribution rdf:type owl:Class ,
-                                          owl:NamedIndividual ;
+mod:SemanticArtefactDistribution rdf:type owl:Class ;
                                  rdfs:subClassOf adms:AssetDistribution ,
                                                  dcat:Distribution ;
                                  dcterms:description "A specific representation and/or serialization of a semantic artefact."@en ,
@@ -3439,8 +3430,7 @@ mod:SemanticArtefactDistribution rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#SemanticArtefactService
-mod:SemanticArtefactService rdf:type owl:Class ,
-                                     owl:NamedIndividual ;
+mod:SemanticArtefactService rdf:type owl:Class ;
                             rdfs:subClassOf dcat:DataService ;
                             dcterms:description "A collection of operations that provides access to one or more semantic artefact processing functions."@en ,
                                                 "Un ensemble d’opérations qui donne accès à une ou plusieurs fonctions de traitement d’artefacts sémantiques."@fr ,
@@ -3457,8 +3447,7 @@ mod:SemanticArtefactService rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#SemanticArtefactTask
-mod:SemanticArtefactTask rdf:type owl:Class ,
-                                  owl:NamedIndividual ;
+mod:SemanticArtefactTask rdf:type owl:Class ;
                          dcterms:description "(to come)"@en ,
                                              "(to come)"@es ,
                                              "(to come)"@fr ;
@@ -3475,8 +3464,7 @@ mod:SemanticArtefactTask rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#Taxonomy
-mod:Taxonomy rdf:type owl:Class ,
-                      owl:NamedIndividual ;
+mod:Taxonomy rdf:type owl:Class ;
              rdfs:subClassOf mod:SemanticArtefact ;
              dcterms:description "(to come)"@en ,
                                  "(to come)"@es ,
@@ -3492,8 +3480,7 @@ mod:Taxonomy rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#Terminology
-mod:Terminology rdf:type owl:Class ,
-                         owl:NamedIndividual ;
+mod:Terminology rdf:type owl:Class ;
                 rdfs:subClassOf mod:SemanticArtefact ;
                 dcterms:description "(to come)"@en ,
                                     "(to come)"@es ,
@@ -3509,8 +3496,7 @@ mod:Terminology rdf:type owl:Class ,
 
 
 ###  https://w3id.org/mod#Thesaurus
-mod:Thesaurus rdf:type owl:Class ,
-                       owl:NamedIndividual ;
+mod:Thesaurus rdf:type owl:Class ;
               rdfs:subClassOf mod:SemanticArtefact ;
               dcterms:description "(to come)"@en ,
                                   "(to come)"@es ,
