@@ -3295,10 +3295,6 @@ dcat: rdf:type owl:NamedIndividual .
 <https://github.com/FAIR-IMPACT/MOD/issues> rdf:type owl:NamedIndividual .
 
 
-###  https://github.com/sifrproject/MOD-Ontology
-<https://github.com/sifrproject/MOD-Ontology> rdf:type owl:NamedIndividual .
-
-
 ###  https://ontoportal.org
 <https://ontoportal.org> rdf:type owl:NamedIndividual ,
                                   foaf:Organization ;
@@ -3398,16 +3394,16 @@ fair:R1.3 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/mod#
 mod: rdf:type owl:NamedIndividual ,
               mod:SemanticArtefact ;
-     cc:morePermissions "https://github.com/sifrproject/MOD-Ontology/blob/master/LICENSE" ;
+     cc:morePermissions "https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE" ;
      cc:useGuidelines "MOD is free to use; feedback is welcome."@en ,
                       "MOD peut être utilisée de manière libre; les retours sont appréciés"@fr ,
                       "MOD se puede utilizar de libremente; los comentarios y las devoluciones son bienvenidas"@es ;
      dcterms:abstract "MOD fournit un ensemble de propriétés pouvant être utilisées par les développeurs d’ontologies, d'artefact sémantique ou les catalogues d'artéfact sémantiques (portails, registre, bibliothèque), pour décrire et publier des artefacts sémantiques. La description enrichie des artefacts sémantiques aidera les utilisateurs à rechercher, découvrir, identifier et sélectionner des artefacts sémantiques."@fr ,
                       "MOD provee un conjunto de propiedades que pueden usarse por desarroladores de ontologías, o artefactos semánticos, o catálogos de artefactos semánticos (e.g., registros, repositorios, portales), para describir y publicar artefactos semánticos. La descripción enriquecida de artefactos semánticos, a su vez, ayudará a los usuarios a buscar, descubrir, identificar y seleccionar los artefactos semánticos."@es ,
                       "MOD provides a set of properties which can be used by ontology or semantic artefact developers, or by semantic artefact catalogues (e.g., library, registry, repository, portal), to describe and publish semantic artefacts. The enriched description of semantic artefacts, in turn, will help users to search, discover, identify and select semantic artefacts."@en ;
-     dcterms:accessRights "MOD est disponible sous Licence Creative Commons Attribution 4.0. pour plus de details voir https://github.com/sifrproject/MOD-Ontology/blob/master/LICENSE"@fr ,
-                          "MOD está disponible bajo la licencia Creative Commons Attribution 4.0. para obtener más detalles, consulte https://github.com/sifrproject/MOD-Ontology/blob/master/LICENSE"@es ,
-                          "MOD is licensed under the Creative Commons Attribution 4.0. For details, see here: https://github.com/sifrproject/MOD-Ontology/blob/master/LICENSE"@en ;
+     dcterms:accessRights "MOD est disponible sous Licence Creative Commons Attribution 4.0. pour plus de details voir https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE"@fr ,
+                          "MOD está disponible bajo la licencia Creative Commons Attribution 4.0. para obtener más detalles, consulte https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE"@es ,
+                          "MOD is licensed under the Creative Commons Attribution 4.0. For details, see here: https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE"@en ;
      dcterms:accrualMethod "Cuando el equipo de desarrolladores identifica la necesidad de una nueva propiedad, revisamos los vocabularios de metadatos clásicos/estándares para identificar si la propiedad deseada ya existe. Si existe en varios vocabularios de metadatos, damos prioridad a la coherencia con las opciones anteriores del MOD, luego a las recomendaciones del W3C y luego a los estándares de la comunidad."@es ,
                            "Lorsqu'un besoin d'une nouvelle propriété est identifié par l'équipe de développeurs, nous passons en revue les vocabulaires de métadonnées classiques / standards pour identifier si la propriété désirée existe déjà. Si elle existe dans plusieurs vocabulaires de métadonnées, nous donnons la priorité à la cohérence avec les choix précédents dans MOD, puis aux recommandations du W3C, puis aux normes de la communauté."@fr ,
                            "When the need for a new property is identified by the developer team, we review classic/standard metadata vocabularies to identify if the desire property already exists. If it exists in several metadata vocabularies we give priority to consistency with previous MOD choices, then W3C Recommendations, then community standards."@en ;
@@ -3511,7 +3507,7 @@ mod: rdf:type owl:NamedIndividual ,
                          "MOD is the result of a manual process of identifying, reviewing, and selecting candidate properties from standard metadata vocabularies if relevant to describe an ontology or any kind of semantic resource. When a property cannot be identified, it is created in the MOD namespace. Since MOD2, the ontology has been created as an extension of DCAT2."@en ;
      foaf:depiction <https://github.com/FAIR-IMPACT/MOD/blob/main/figures/MOD2.0_summary.png> ;
      foaf:fundedBy "Indian Statistical Institute, University of Montpellier, French National Research Agency, European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie and Horizon Europe INFRAEOSC program."@en ;
-     foaf:homepage <https://github.com/sifrproject/MOD-Ontology> ;
+     foaf:homepage <https://github.com/FAIR-IMPACT/MOD> ;
      foaf:primaryTopic "artefact sémantique, ontologie, vocabulaire, terminologie, thésaurus"@fr ,
                        "artefacto semántico, ontología, vocabulario, terminología, tesauro"@es ,
                        "semantic artefact, ontology, vocabulary, terminology, thesaurus"@en ;
