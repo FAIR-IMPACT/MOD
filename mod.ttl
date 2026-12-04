@@ -30,7 +30,8 @@
 @base <https://w3id.org/mod> .
 
 <https://w3id.org/mod> rdf:type owl:Ontology ,
-                                mod:SemanticArtefact ;
+                                mod:SemanticArtefact ,
+                                mod:SemanticArtefactDistribution ;
                        cc:morePermissions "https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE" ;
                        cc:useGuidelines "MOD is free to use; feedback is welcome."@en ,
                                         "MOD peut être utilisée de manière libre; les retours sont appréciés"@fr ,
