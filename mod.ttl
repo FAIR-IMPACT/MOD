@@ -1730,8 +1730,11 @@ schema:workTranslation rdf:type owl:ObjectProperty ;
 
 ###  https://w3id.org/mod#analytics
 mod:analytics rdf:type owl:ObjectProperty ;
-              rdfs:domain mod:SemanticArtefact ,
-                          mod:SemanticArtefactCatalog ;
+              rdfs:domain [ rdf:type owl:Class ;
+                            owl:unionOf ( mod:SemanticArtefact
+                                          mod:SemanticArtefactCatalog
+                                        )
+                          ] ;
               rdfs:range mod:Analytics ;
               dcterms:description "MOD: This property shall be used to store any analytics for an ontology. E.g., number of visits an ontology received in a portal, number of downloads, etc. The number of interactions for the CreativeWork using the WebSite or SoftwareApplication. The most specific child type of InteractionCounter should be used."@en ;
               dcterms:issued "2018-08-02"^^xsd:date ;
@@ -1795,8 +1798,11 @@ mod:designedForTask rdf:type owl:ObjectProperty ;
 
 ###  https://w3id.org/mod#endorsedBy
 mod:endorsedBy rdf:type owl:ObjectProperty ;
-               rdfs:domain mod:SemanticArtefact ,
-                           mod:SemanticArtefactCatalog ;
+               rdfs:domain [ rdf:type owl:Class ;
+                             owl:unionOf ( mod:SemanticArtefact
+                                           mod:SemanticArtefactCatalog
+                                         )
+                           ] ;
                rdfs:range foaf:Agent ;
                dcterms:description "MOD: An ontology endorsed by an agent. OMV: The parties that have expressed support or approval to this ontology."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
@@ -1843,8 +1849,11 @@ mod:generalizes rdf:type owl:ObjectProperty ;
 
 ###  https://w3id.org/mod#group
 mod:group rdf:type owl:ObjectProperty ;
-          rdfs:domain mod:SemanticArtefact ,
-                      mod:SemanticArtefactCatalog ;
+          rdfs:domain [ rdf:type owl:Class ;
+                        owl:unionOf ( mod:SemanticArtefact
+                                      mod:SemanticArtefactCatalog
+                                    )
+                      ] ;
           rdfs:range mod:Group ;
           dcterms:description "MOD: A group of semantic artefacts that the given semantic artefact is usually considered within or a group hosted/served/represented by the given semantic artefact catalogue."@en ;
           dcterms:issued "2017-07-06"^^xsd:date ;
@@ -1919,8 +1928,11 @@ mod:hasEvaluation rdf:type owl:ObjectProperty ;
 
 ###  https://w3id.org/mod#metadataVoc
 mod:metadataVoc rdf:type owl:ObjectProperty ;
-                rdfs:domain mod:SemanticArtefactCatalog ,
-                            mod:SemanticArtefactDistribution ;
+                rdfs:domain [ rdf:type owl:Class ;
+                              owl:unionOf ( mod:SemanticArtefactCatalog
+                                            mod:SemanticArtefactDistribution
+                                          )
+                            ] ;
                 rdfs:range mod:SemanticArtefact ;
                 dcterms:description "VOAF: Indicates that the subject vocabulary uses the object vocabulary in metadata at vocabulary or element level. SCHEMA: Indicates (by URL or string) a particular version of a schema used in some CreativeWork. MOD: A vocabulary(ies) that is used and/or referred to create the current ontology."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
@@ -2043,8 +2055,11 @@ mod:usedEngineeringMethodology rdf:type owl:ObjectProperty ;
 
 ###  https://w3id.org/mod#usedInProject
 mod:usedInProject rdf:type owl:ObjectProperty ;
-                  rdfs:domain mod:SemanticArtefact ,
-                              mod:SemanticArtefactCatalog ;
+                  rdfs:domain [ rdf:type owl:Class ;
+                                owl:unionOf ( mod:SemanticArtefact
+                                              mod:SemanticArtefactCatalog
+                                            )
+                              ] ;
                   rdfs:range foaf:Project ;
                   dcterms:description "MOD: An ontology that is used in a project."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
@@ -2357,8 +2372,11 @@ mod:definitionProperty rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#fairScore
 mod:fairScore rdf:type owl:DatatypeProperty ;
               rdfs:subPropertyOf mod:metrics ;
-              rdfs:domain mod:SemanticArtefactCatalog ,
-                          mod:SemanticArtefactDistribution ;
+              rdfs:domain [ rdf:type owl:Class ;
+                            owl:unionOf ( mod:SemanticArtefactCatalog
+                                          mod:SemanticArtefactDistribution
+                                        )
+                          ] ;
               rdfs:range xsd:nonNegativeInteger ;
               dcterms:description "MOD: Latest FAIR score the semantic artefact or average FAIR score of all resources in the catalogue, obtained with a known or identified FAIRness assessment tool."@en ;
               dcterms:issued "2024-05-30"^^xsd:date ;
@@ -2437,8 +2455,11 @@ mod:hierarchyProperty rdf:type owl:DatatypeProperty ;
 
 ###  https://w3id.org/mod#knownUsage
 mod:knownUsage rdf:type owl:DatatypeProperty ;
-               rdfs:domain mod:SemanticArtefact ,
-                           mod:SemanticArtefactCatalog ;
+               rdfs:domain [ rdf:type owl:Class ;
+                             owl:unionOf ( mod:SemanticArtefact
+                                           mod:SemanticArtefactCatalog
+                                         )
+                           ] ;
                rdfs:range rdf:langString ;
                dcterms:description "OMV: The applications where the ontology is being used."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
@@ -2484,9 +2505,12 @@ mod:maxDepth rdf:type owl:DatatypeProperty ;
 
 ###  https://w3id.org/mod#metrics
 mod:metrics rdf:type owl:DatatypeProperty ;
-            rdfs:domain mod:SemanticArtefact ,
-                        mod:SemanticArtefactCatalog ,
-                        mod:SemanticArtefactDistribution ;
+            rdfs:domain [ rdf:type owl:Class ;
+                          owl:unionOf ( mod:SemanticArtefact
+                                        mod:SemanticArtefactCatalog
+                                        mod:SemanticArtefactDistribution
+                                      )
+                        ] ;
             rdfs:range xsd:decimal ,
                        xsd:nonNegativeInteger ;
             dcterms:description "MOD: A generic property to store any metrics (number) related to the ontology."@en ;
@@ -2518,8 +2542,11 @@ mod:modifiedProperty rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfAgents
 mod:numberOfAgents rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf mod:metrics ;
-                   rdfs:domain mod:SemanticArtefact ,
-                               mod:SemanticArtefactCatalog ;
+                   rdfs:domain [ rdf:type owl:Class ;
+                                 owl:unionOf ( mod:SemanticArtefact
+                                               mod:SemanticArtefactCatalog
+                                             )
+                               ] ;
                    rdfs:range xsd:nonNegativeInteger ;
                    dcterms:description "MOD: Total number of agents in a semantic artefact catalogue or number of agents related a given semantic artefact."@en ;
                    dcterms:issued "2024-06-25"^^xsd:date ;
@@ -2549,8 +2576,11 @@ mod:numberOfArtefacts rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfAxioms
 mod:numberOfAxioms rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf mod:metrics ;
-                   rdfs:domain mod:SemanticArtefactCatalog ,
-                               mod:SemanticArtefactDistribution ;
+                   rdfs:domain [ rdf:type owl:Class ;
+                                 owl:unionOf ( mod:SemanticArtefactCatalog
+                                               mod:SemanticArtefactDistribution
+                                             )
+                               ] ;
                    rdfs:range xsd:nonNegativeInteger ;
                    dcterms:description "MOD: The total number of axioms in an ontology. OMV: Number of axioms in the ontology."@en ;
                    dcterms:issued "2009-12-24"^^xsd:date ;
@@ -2567,8 +2597,11 @@ mod:numberOfAxioms rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfClasses
 mod:numberOfClasses rdf:type owl:DatatypeProperty ;
                     rdfs:subPropertyOf mod:metrics ;
-                    rdfs:domain mod:SemanticArtefactCatalog ,
-                                mod:SemanticArtefactDistribution ;
+                    rdfs:domain [ rdf:type owl:Class ;
+                                  owl:unionOf ( mod:SemanticArtefactCatalog
+                                                mod:SemanticArtefactDistribution
+                                              )
+                                ] ;
                     rdfs:range xsd:nonNegativeInteger ;
                     dcterms:description "MOD: The total number of classes in an ontology. OMV: Number of classes in the ontology. VOAF: The number of classes defined in the vocabulary namespace. Classes imported from other namespaces are not taken into account. VOID: The total number of distinct classes in a void:Dataset. In other words, the number of distinct resources occuring as objects of rdf:type."@en ;
                     dcterms:issued "2009-12-24"^^xsd:date ;
@@ -2585,8 +2618,11 @@ mod:numberOfClasses rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfDataProperties
 mod:numberOfDataProperties rdf:type owl:DatatypeProperty ;
                            rdfs:subPropertyOf mod:numberOfProperties ;
-                           rdfs:domain mod:SemanticArtefactCatalog ,
-                                       mod:SemanticArtefactDistribution ;
+                           rdfs:domain [ rdf:type owl:Class ;
+                                         owl:unionOf ( mod:SemanticArtefactCatalog
+                                                       mod:SemanticArtefactDistribution
+                                                     )
+                                       ] ;
                            rdfs:range xsd:nonNegativeInteger ;
                            dcterms:description "MOD: The total number of data properties in an ontology."@en ;
                            dcterms:issued "2017-07-06"^^xsd:date ;
@@ -2602,8 +2638,11 @@ mod:numberOfDataProperties rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfDeprecated
 mod:numberOfDeprecated rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf mod:metrics ;
-                       rdfs:domain mod:SemanticArtefactCatalog ,
-                                   mod:SemanticArtefactDistribution ;
+                       rdfs:domain [ rdf:type owl:Class ;
+                                     owl:unionOf ( mod:SemanticArtefactCatalog
+                                                   mod:SemanticArtefactDistribution
+                                                 )
+                                   ] ;
                        rdfs:range xsd:nonNegativeInteger ;
                        dcterms:description "MOD: Number of objects (classes, properties, etc) declared as owl:deprecated=true in an ontology."@en ;
                        dcterms:issued "2024-05-30"^^xsd:date ;
@@ -2619,8 +2658,11 @@ mod:numberOfDeprecated rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfEndorsements
 mod:numberOfEndorsements rdf:type owl:DatatypeProperty ;
                          rdfs:subPropertyOf mod:metrics ;
-                         rdfs:domain mod:SemanticArtefact ,
-                                     mod:SemanticArtefactCatalog ;
+                         rdfs:domain [ rdf:type owl:Class ;
+                                       owl:unionOf ( mod:SemanticArtefact
+                                                     mod:SemanticArtefactCatalog
+                                                   )
+                                     ] ;
                          rdfs:range xsd:nonNegativeInteger ;
                          dcterms:description "MOD: Number of endorsing organizations (maybe represented with mod:endorsedBy)."@en ;
                          dcterms:issued "2024-05-30"^^xsd:date ;
@@ -2650,8 +2692,11 @@ mod:numberOfEvaluations rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfIndividuals
 mod:numberOfIndividuals rdf:type owl:DatatypeProperty ;
                         rdfs:subPropertyOf mod:metrics ;
-                        rdfs:domain mod:SemanticArtefactCatalog ,
-                                    mod:SemanticArtefactDistribution ;
+                        rdfs:domain [ rdf:type owl:Class ;
+                                      owl:unionOf ( mod:SemanticArtefactCatalog
+                                                    mod:SemanticArtefactDistribution
+                                                  )
+                                    ] ;
                         rdfs:range xsd:nonNegativeInteger ;
                         dcterms:description "MOD: The total number of individuals in an ontology. OMV: Number of individuals in the ontology. VOID: The total number of entities that are described in a void:Dataset."@en ;
                         dcterms:issued "2009-12-24"^^xsd:date ;
@@ -2668,8 +2713,11 @@ mod:numberOfIndividuals rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfLabels
 mod:numberOfLabels rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf mod:metrics ;
-                   rdfs:domain mod:SemanticArtefactCatalog ,
-                               mod:SemanticArtefactDistribution ;
+                   rdfs:domain [ rdf:type owl:Class ;
+                                 owl:unionOf ( mod:SemanticArtefactCatalog
+                                               mod:SemanticArtefactDistribution
+                                             )
+                               ] ;
                    rdfs:range xsd:nonNegativeInteger ;
                    dcterms:description "MOD: Number of defined labels for any resources in an ontology (classes, properties, etc)."@en ;
                    dcterms:issued "2017-07-06"^^xsd:date ;
@@ -2685,8 +2733,11 @@ mod:numberOfLabels rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfMappings
 mod:numberOfMappings rdf:type owl:DatatypeProperty ;
                      rdfs:subPropertyOf mod:metrics ;
-                     rdfs:domain mod:SemanticArtefactCatalog ,
-                                 mod:SemanticArtefactDistribution ;
+                     rdfs:domain [ rdf:type owl:Class ;
+                                   owl:unionOf ( mod:SemanticArtefactCatalog
+                                                 mod:SemanticArtefactDistribution
+                                               )
+                                 ] ;
                      rdfs:range xsd:nonNegativeInteger ;
                      dcterms:description "MOD: Number of mappings within a given semantic artefact or semantic artefact catalogue."@en ;
                      dcterms:issued "2024-06-25"^^xsd:date ;
@@ -2716,8 +2767,11 @@ mod:numberOfNotes rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfObjectProperties
 mod:numberOfObjectProperties rdf:type owl:DatatypeProperty ;
                              rdfs:subPropertyOf mod:numberOfProperties ;
-                             rdfs:domain mod:SemanticArtefactCatalog ,
-                                         mod:SemanticArtefactDistribution ;
+                             rdfs:domain [ rdf:type owl:Class ;
+                                           owl:unionOf ( mod:SemanticArtefactCatalog
+                                                         mod:SemanticArtefactDistribution
+                                                       )
+                                         ] ;
                              rdfs:range xsd:nonNegativeInteger ;
                              dcterms:description "MOD: The total number of object properties in an ontology."@en ;
                              dcterms:issued "2017-07-06"^^xsd:date ;
@@ -2733,8 +2787,11 @@ mod:numberOfObjectProperties rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfProperties
 mod:numberOfProperties rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf mod:metrics ;
-                       rdfs:domain mod:SemanticArtefactCatalog ,
-                                   mod:SemanticArtefactDistribution ;
+                       rdfs:domain [ rdf:type owl:Class ;
+                                     owl:unionOf ( mod:SemanticArtefactCatalog
+                                                   mod:SemanticArtefactDistribution
+                                                 )
+                                   ] ;
                        rdfs:range xsd:nonNegativeInteger ;
                        dcterms:description "MOD: The total number of properties in an ontology. OMV: Number of properties in the ontology. VOAF: The number of properties defined in the vocabulary namespace. Properties imported from other namespaces are not taken into account. VOID: The total number of distinct properties in a void:Dataset. In other words, the number of distinct resources that occur in the predicate position of triples in the dataset."@en ;
                        dcterms:issued "2009-12-24"^^xsd:date ;
@@ -2751,8 +2808,11 @@ mod:numberOfProperties rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfUsers
 mod:numberOfUsers rdf:type owl:DatatypeProperty ;
                   rdfs:subPropertyOf mod:metrics ;
-                  rdfs:domain mod:SemanticArtefact ,
-                              mod:SemanticArtefactCatalog ;
+                  rdfs:domain [ rdf:type owl:Class ;
+                                owl:unionOf ( mod:SemanticArtefact
+                                              mod:SemanticArtefactCatalog
+                                            )
+                              ] ;
                   rdfs:range xsd:nonNegativeInteger ;
                   dcterms:description "MOD: Total number of users in a semantic artefact catalogue or number of users watching/following/using a given semantic artefact."@en ;
                   dcterms:issued "2024-06-25"^^xsd:date ;
@@ -2767,8 +2827,11 @@ mod:numberOfUsers rdf:type owl:DatatypeProperty ;
 ###  https://w3id.org/mod#numberOfUsingProjects
 mod:numberOfUsingProjects rdf:type owl:DatatypeProperty ;
                           rdfs:subPropertyOf mod:metrics ;
-                          rdfs:domain mod:SemanticArtefact ,
-                                      mod:SemanticArtefactCatalog ;
+                          rdfs:domain [ rdf:type owl:Class ;
+                                        owl:unionOf ( mod:SemanticArtefact
+                                                      mod:SemanticArtefactCatalog
+                                                    )
+                                      ] ;
                           rdfs:range xsd:nonNegativeInteger ;
                           dcterms:description "MOD: Number of projects (maybe represented with mod:usedInProject) using an ontology."@en ;
                           dcterms:issued "2024-05-30"^^xsd:date ;
@@ -2827,8 +2890,11 @@ mod:prefLabelProperty rdf:type owl:DatatypeProperty ;
 
 ###  https://w3id.org/mod#sampleQueries
 mod:sampleQueries rdf:type owl:DatatypeProperty ;
-                  rdfs:domain mod:SemanticArtefactCatalog ,
-                              mod:SemanticArtefactDistribution ;
+                  rdfs:domain [ rdf:type owl:Class ;
+                                owl:unionOf ( mod:SemanticArtefactCatalog
+                                              mod:SemanticArtefactDistribution
+                                            )
+                              ] ;
                   rdfs:range rdf:langString ;
                   dcterms:description "MOD: A set of queries (may be SPARQL, DL Queries) that are provided along with an ontology."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
@@ -2842,8 +2908,11 @@ mod:sampleQueries rdf:type owl:DatatypeProperty ;
 
 ###  https://w3id.org/mod#status
 mod:status rdf:type owl:DatatypeProperty ;
-           rdfs:domain mod:SemanticArtefact ,
-                       mod:SemanticArtefactCatalog ;
+           rdfs:domain [ rdf:type owl:Class ;
+                         owl:unionOf ( mod:SemanticArtefact
+                                       mod:SemanticArtefactCatalog
+                                     )
+                       ] ;
            rdfs:range xsd:string ;
            dcterms:description "OMV: It specifies the tracking information for the contents of the ontology. Pre-defined values. IDOT: State of a resource (physical location providing access to data or information about the identified entity). This is should be based on a recent manual or automatic check of the resource. Possible values are: 'up', 'down', 'probably up', 'obsolete resource', 'restricted access' and 'unknown'. SCHEMA: The status of a creative work in terms of its stage in a lifecycle. Example terms include Incomplete, Draft, Published, Obsolete. Some organizations define a set of terms for the stages of their publication lifecycle."@en ;
            dcterms:issued "2009-12-24"^^xsd:date ;
