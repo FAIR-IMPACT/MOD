@@ -442,10 +442,6 @@ doap:bug-database rdf:type owl:AnnotationProperty ;
                                        mod:MIRO-Guideline-C.3 .
 
 
-###  http://usefulinc.com/ns/doap#bugDatabase
-doap:bugDatabase rdf:type owl:AnnotationProperty .
-
-
 ###  http://usefulinc.com/ns/doap#mailing-list
 doap:mailing-list rdf:type owl:AnnotationProperty ;
                   rdfs:domain doap:Project ;
@@ -460,22 +456,6 @@ doap:mailing-list rdf:type owl:AnnotationProperty ;
                              "mailing list"@en ;
                   prov:wasInfluencedBy fair:F2 ,
                                        mod:MIRO-Guideline-C.3 .
-
-
-###  http://www.w3.org/2002/07/owl#PriorVersion
-owl:PriorVersion rdf:type owl:AnnotationProperty ;
-                 rdfs:domain owl:Ontology ;
-                 rdfs:range owl:Ontology ;
-                 dcterms:description "OWL: This identifies the specified ontology as a prior version of the containing ontology. OMV: Contains a reference to another ontology metadata instance. DCTERMS: A related resource of which the described resource is a version, edition, or adaptation. PROV: A revision is a derivation for which the resulting entity is a revised version of some original. The implication here is that the resulting entity contains substantial content from the original. DOOR: Prior version relation from OWL. ADMS: A link to the previous version of the Asset."@en ;
-                 dcterms:domainIncludes mod:SemanticArtefact ;
-                 dcterms:issued "2004-02-10"^^xsd:date ;
-                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                 pav:importedOn "2017-07-06"^^xsd:date ;
-                 rdfs:isDefinedBy owl: ;
-                 rdfs:label "prior version"@en ,
-                            "version précédente"@fr ;
-                 prov:wasInfluencedBy fair:I2 ,
-                                      mod:MIRO-Guideline-A.5 .
 
 
 ###  http://www.w3.org/2002/07/owl#backwardCompatibleWith
@@ -541,6 +521,22 @@ owl:incompatibleWith rdf:type owl:AnnotationProperty ;
                      rdfs:label "incomaptible"@fr ,
                                 "incompatible"@en ;
                      prov:wasInfluencedBy fair:I2 .
+
+
+###  http://www.w3.org/2002/07/owl#priorVersion
+owl:priorVersion rdf:type owl:AnnotationProperty ;
+                 rdfs:domain owl:Ontology ;
+                 rdfs:range owl:Ontology ;
+                 dcterms:description "OWL: This identifies the specified ontology as a prior version of the containing ontology. OMV: Contains a reference to another ontology metadata instance. DCTERMS: A related resource of which the described resource is a version, edition, or adaptation. PROV: A revision is a derivation for which the resulting entity is a revised version of some original. The implication here is that the resulting entity contains substantial content from the original. DOOR: Prior version relation from OWL. ADMS: A link to the previous version of the Asset."@en ;
+                 dcterms:domainIncludes mod:SemanticArtefact ;
+                 dcterms:issued "2004-02-10"^^xsd:date ;
+                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                 pav:importedOn "2017-07-06"^^xsd:date ;
+                 rdfs:isDefinedBy owl: ;
+                 rdfs:label "prior version"@en ,
+                            "version précédente"@fr ;
+                 prov:wasInfluencedBy fair:I2 ,
+                                      mod:MIRO-Guideline-A.5 .
 
 
 ###  http://www.w3.org/2002/07/owl#versionIRI
@@ -1337,8 +1333,8 @@ prov:wasGeneratedBy rdf:type owl:ObjectProperty ;
 prov:wasInfluencedBy rdf:type owl:ObjectProperty .
 
 
-###  http://www.w3.org/ns/prov#wasinvalidatedBy
-prov:wasinvalidatedBy rdf:type owl:ObjectProperty ;
+###  http://www.w3.org/ns/prov#wasInvalidatedBy
+prov:wasInvalidatedBy rdf:type owl:ObjectProperty ;
                       rdfs:subPropertyOf prov:wasInfluencedBy ;
                       rdfs:domain prov:Entity ;
                       rdfs:range prov:Activity ;
@@ -3409,7 +3405,7 @@ mod: rdf:type owl:NamedIndividual ,
                    "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
      void:exampleResource mod:acronym ;
      void:uriRegexPattern "OriginalURI | BaseURI+ShortName" ;
-     doap:bugDatabase <https://github.com/FAIR-IMPACT/MOD/issues> ;
+     doap:bug-database <https://github.com/FAIR-IMPACT/MOD/issues> ;
      doap:repository <https://github.com/FAIR-IMPACT/MOD> ;
      rdfs:comment "Ce projet est lié au travail mis en œuvre dans AgroPortal (depuis MOD1.4). MOD 3.0 est actuellement en cours de développement au sein du projet Horizon Europe FAIR-IMPACT."@fr ,
                   "Este proyecto está relacionado con el trabajo realizado en AgroPortal (desde MOD1.4). MOD 3.0 es un trabajo en curso en el marco del proyecto Horizonte Europa FAIR-IMPACT."@es ,
