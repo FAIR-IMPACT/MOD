@@ -2054,7 +2054,7 @@ pav:contributedOn rdf:type owl:DatatypeProperty .
 ###  http://purl.org/pav/curatedOn
 pav:curatedOn rdf:type owl:DatatypeProperty ;
               rdfs:subPropertyOf pav:contributedOn ;
-              rdfs:range xsd:date ;
+              rdfs:range xsd:dateTime ;
               dcterms:description "(to come)"@en ,
                                   "(to come)"@es ,
                                   "(to come)"@fr ;
