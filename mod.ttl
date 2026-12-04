@@ -3226,11 +3226,11 @@ vann:preferredNamespacePrefix
 
 
 ###  https://w3id.org/mod#obsoleteParent
-mod:obsoleteParent  rdf:type                owl:DatatypeProperty ;
+mod:obsoleteParent  rdf:type                owl:ObjectProperty ;
                     rdfs:label              "root of obsolete branch"@en ,
                                             "racine de la branche des obsolètes"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              owl:Thing ;
                     dcterms:description     "MOD: Property used to specify the root of an obsolete branch in the ontology."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
