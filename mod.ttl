@@ -251,22 +251,22 @@
                                          <https://industryportal.enit.fr> ,
                                          <https://www.fairsfair.eu> ,
                                          <https://www.lirmm.fr/sifr> ;
-                       mod:vocabularyUsed cc: ,
+                       mod:vocabularyUsed <http://creativecommons.org/ns> ,
                                           idot: ,
-                                          omv: ,
+                                          <http://omv.ontoware.org/2005/05/ontology> ,
                                           dcterms: ,
                                           pav: ,
                                           vann: ,
-                                          void: ,
-                                          <http://usefulinc.com/ns/doap/> ,
-                                          rdf: ,
-                                          rdfs: ,
-                                          xsd: ,
-                                          owl: ,
-                                          skos: ,
+                                          doap: ,
+                                          <http://vocab.deri.ie/void> ,
+                                          <http://www.w3.org/1999/02/22-rdf-syntax-ns> ,
+                                          <http://www.w3.org/2000/01/rdf-schema> ,
+                                          <http://www.w3.org/2001/XMLSchema> ,
+                                          <http://www.w3.org/2002/07/owl> ,
+                                          <http://www.w3.org/2004/02/skos/core> ,
                                           <http://www.w3.org/XML/1998/namespace> ,
-                                          prov: ,
-                                          sd: ,
+                                          <http://www.w3.org/ns/prov-o#> ,
+                                          <http://www.w3.org/ns/sparql-service-description> ,
                                           foaf: ,
                                           schema: .
 
@@ -3629,8 +3629,16 @@ doap: rdf:type owl:NamedIndividual .
 <http://www.geneontology.org/formats/oboInOwl> rdf:type owl:NamedIndividual .
 
 
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns
+<http://www.w3.org/1999/02/22-rdf-syntax-ns> rdf:type owl:NamedIndividual .
+
+
 ###  http://www.w3.org/2000/01/rdf-schema
 <http://www.w3.org/2000/01/rdf-schema> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/2001/XMLSchema
+<http://www.w3.org/2001/XMLSchema> rdf:type owl:NamedIndividual .
 
 
 ###  http://www.w3.org/2002/07/owl
@@ -3639,6 +3647,10 @@ doap: rdf:type owl:NamedIndividual .
 
 ###  http://www.w3.org/2004/02/skos/core
 <http://www.w3.org/2004/02/skos/core> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/XML/1998/namespace
+<http://www.w3.org/XML/1998/namespace> rdf:type owl:NamedIndividual .
 
 
 ###  http://www.w3.org/ns/adms
