@@ -709,14 +709,6 @@ dcterms:valid rdf:type owl:AnnotationProperty ;
               prov:wasInfluencedBy fair:F2 .
 
 
-###  http://purl.org/pav/derivedFrom
-pav:derivedFrom rdf:type owl:AnnotationProperty .
-
-
-###  http://purl.org/pav/importedOn
-pav:importedOn rdf:type owl:AnnotationProperty .
-
-
 ###  http://rdfs.org/ns/void#classPartition
 void:classPartition rdf:type owl:AnnotationProperty ;
                     rdfs:subPropertyOf void:subset ;
