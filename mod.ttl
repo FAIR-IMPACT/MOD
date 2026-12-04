@@ -823,7 +823,7 @@ doap:bug-database rdf:type owl:AnnotationProperty ;
                   dcterms:description "DOAP: Bug tracker for a project."@en ;
                   dcterms:domainIncludes mod:SemanticArtefact ,
                                          mod:SemanticArtefactCatalog ;
-                  dcterms:issued "2004"^^xsd:date ;
+                  dcterms:issued "2004"^^xsd:gYear ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy doap: ;
@@ -839,7 +839,7 @@ doap:mailing-list rdf:type owl:AnnotationProperty ;
                   dcterms:description "DOAP: Mailing list home page or email address."@en ;
                   dcterms:domainIncludes mod:SemanticArtefact ,
                                          mod:SemanticArtefactCatalog ;
-                  dcterms:issued "2004"^^xsd:date ;
+                  dcterms:issued "2004"^^xsd:gYear ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy doap: ;
@@ -1274,7 +1274,7 @@ doap:repository rdf:type owl:ObjectProperty ;
                 dcterms:description "DOAP: Source code repository. SCHEMA: Link to the repository where the un-compiled, human readable code and related code is located (SVN, GitHub, CodePlex)."@en ;
                 dcterms:domainIncludes mod:SemanticArtefact ,
                                        mod:SemanticArtefactCatalog ;
-                dcterms:issued "2004"^^xsd:date ;
+                dcterms:issued "2004"^^xsd:gYear ;
                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy doap: ;
