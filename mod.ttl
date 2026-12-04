@@ -2783,13 +2783,10 @@ owl:priorVersion    rdf:type                owl:AnnotationProperty ;
 
 
 ###  http://purl.org/dc/terms/isPartOf
-dcterms:isPartOf    rdf:type                owl:AnnotationProperty ;
-                    rdfs:subPropertyOf      dc:relation ,
-                                            dcterms:relation ;
+dcterms:isPartOf    rdf:type                owl:ObjectProperty ;
+                    rdfs:subPropertyOf      mod:semanticArtefactRelation ;
                     rdfs:label              "is part of (view of)"@en ,
                                             "est partie (une vue) de"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefact ,
-                                            mod:SemanticArtefactCatalog ;
                     dcterms:description     "DCTERMS: A related resource in which the described resource is physically or logically included. MOD: Shall be used to identify a subset or a view of an ontology. DOOR: An ontology is included in another if its model is contained in the one of the other ontology. SCHEMA: Indicates an item or CreativeWork that this item, or CreativeWork (in some sense), is part of."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2000-07-11"^^xsd:date ;
@@ -2805,13 +2802,10 @@ dcterms:isPartOf    rdf:type                owl:AnnotationProperty ;
 
 
 ###  http://purl.org/dc/terms/hasPart
-dcterms:hasPart     rdf:type                owl:AnnotationProperty ;
-                    rdfs:subPropertyOf      dc:relation ,
-                                            dcterms:relation ;
+dcterms:hasPart     rdf:type                owl:ObjectProperty ;
+                    rdfs:subPropertyOf      mod:semanticArtefactRelation ;
                     rdfs:label              "has part (has view)"@en ,
                                             "a pour partie (vue)"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefact ,
-                                            mod:SemanticArtefactCatalog ;
                     dcterms:description     "DCTERMS: A related resource that is included either physically or logically in the described resource. SCHEMA: Indicates an item or CreativeWork that is part of this item, or CreativeWork (in some sense). ADMS: Links to a sample of an Asset (which is itself an Asset)."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2000-07-11"^^xsd:date ;
@@ -3366,9 +3360,9 @@ void:propertyPartition
 
 ###  http://purl.org/dc/terms/hasVersion
 dcterms:hasVersion  rdf:type                owl:ObjectProperty ;
+                    rdfs:subPropertyOf      mod:semanticArtefactRelation ;
                     rdfs:label              "has version"@en ,
                                             "a pour version"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefact ;
                     dcterms:description     "DCTERMS: a related resource that is a version, edition, or adaptation of the described resource. MOD: A related ontology that is a version, edition, or adaptation of the described ontology. PAV: This resource has a more specific, versioned resource."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2000-07-11"^^xsd:date ;
