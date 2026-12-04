@@ -1782,7 +1782,7 @@ mod:designedForTask rdf:type owl:ObjectProperty ;
 mod:endorsedBy rdf:type owl:ObjectProperty ;
                rdfs:domain mod:SemanticArtefact ,
                            mod:SemanticArtefactCatalog ;
-               rdfs:range rdfs:Literal ;
+               rdfs:range foaf:Agent ;
                dcterms:description "MOD: An ontology endorsed by an agent. OMV: The parties that have expressed support or approval to this ontology."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
@@ -2966,12 +2966,21 @@ prov:Entity rdf:type owl:Class .
 sd:Service rdf:type owl:Class .
 
 
+###  http://xmlns.com/foaf/0.1/Agent
+foaf:Agent rdf:type owl:Class .
+
+
 ###  http://xmlns.com/foaf/0.1/Document
 foaf:Document rdf:type owl:Class .
 
 
 ###  http://xmlns.com/foaf/0.1/Image
 foaf:Image rdf:type owl:Class .
+
+
+###  http://xmlns.com/foaf/0.1/Organization
+foaf:Organization rdf:type owl:Class ;
+                  rdfs:subClassOf foaf:Agent .
 
 
 ###  http://xmlns.com/foaf/0.1/Project
@@ -3290,6 +3299,14 @@ dcat: rdf:type owl:NamedIndividual .
 <https://github.com/sifrproject/MOD-Ontology> rdf:type owl:NamedIndividual .
 
 
+###  https://ontoportal.org
+<https://ontoportal.org> rdf:type owl:NamedIndividual ,
+                                  foaf:Organization ;
+                         rdfs:label "Alianza OntoPortal"@es ,
+                                    "Alliance OntoPortal"@fr ,
+                                    "OntoPortal Alliance"@en .
+
+
 ###  https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl
 <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> rdf:type owl:NamedIndividual .
 
@@ -3517,9 +3534,7 @@ mod: rdf:type owl:NamedIndividual ,
      mod:createdProperty dcterms:issued ;
      mod:definitionProperty dcterms:description ;
      mod:designedForTask omv:ConfigurationTask ;
-     mod:endorsedBy "Alianza OntoPortal"@es ,
-                    "Alliance OntoPortal"@fr ,
-                    "OntoPortal Alliance"@en ;
+     mod:endorsedBy <https://ontoportal.org> ;
      mod:generalizes door: ,
                      <http://omv.ontoware.org/2005/05/ontology> ,
                      voaf: ;
