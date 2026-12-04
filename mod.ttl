@@ -3322,7 +3322,12 @@ mod:Analytics rdf:type owl:Class ;
               rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "Analytics"@en ,
                          "Analytique"@fr ,
-                         "Analítica"@es .
+                         "Analítica"@es ;
+              owl:disjointWith mod:SemanticArtefact ,
+                               mod:SemanticArtefactCatalog ,
+                               mod:SemanticArtefactCatalogRecord ,
+                               mod:SemanticArtefactDistribution ,
+                               mod:SemanticArtefactService .
 
 
 ###  https://w3id.org/mod#EngineeringMethodology
@@ -3338,6 +3343,11 @@ mod:EngineeringMethodology rdf:type owl:Class ;
                            rdfs:label "Metodología de ingeniería de artefactos semánticos"@es ,
                                       "Méthodologie d’ingénierie des artefacts sémantiques"@fr ,
                                       "Semantic Artefact Engineering Methodology"@en ;
+                           owl:disjointWith mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ,
+                                            mod:SemanticArtefactCatalogRecord ,
+                                            mod:SemanticArtefactDistribution ,
+                                            mod:SemanticArtefactService ;
                            skos:historyNote "This class has been adopted from OMV Ontology Metadata Vocabulary, and renamed and redefined in the MOD namespace."@en ;
                            prov:wasInfluencedBy <http://omv.ontoware.org/2005/05/ontology> .
 
@@ -3354,7 +3364,12 @@ mod:Evaluation rdf:type owl:Class ;
                rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "Evaluación de un artefacto semántico."@es ,
                           "Semantic Artefact Evaluation"@en ,
-                          "Évaluation d'un artefact sémantique"@fr .
+                          "Évaluation d'un artefact sémantique"@fr ;
+               owl:disjointWith mod:SemanticArtefact ,
+                                mod:SemanticArtefactCatalog ,
+                                mod:SemanticArtefactCatalogRecord ,
+                                mod:SemanticArtefactDistribution ,
+                                mod:SemanticArtefactService .
 
 
 ###  https://w3id.org/mod#FairAssessment
@@ -3384,7 +3399,12 @@ mod:Group rdf:type owl:Class ;
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Groupe d'artefacts sémantiques"@fr ,
                      "Grupo de artefactos semánticos"@es ,
-                     "Semantic Artefact Group"@en .
+                     "Semantic Artefact Group"@en ;
+          owl:disjointWith mod:SemanticArtefact ,
+                           mod:SemanticArtefactCatalog ,
+                           mod:SemanticArtefactCatalogRecord ,
+                           mod:SemanticArtefactDistribution ,
+                           mod:SemanticArtefactService .
 
 
 ###  https://w3id.org/mod#KnowledgeRepresentationParadigm
@@ -3400,6 +3420,11 @@ mod:KnowledgeRepresentationParadigm rdf:type owl:Class ;
                                     rdfs:label "Knowledge Representation Paradigm"@en ,
                                                "Paradigma de representación del conocimiento"@es ,
                                                "Paradigme de la représentation des connaissances"@fr ;
+                                    owl:disjointWith mod:SemanticArtefact ,
+                                                     mod:SemanticArtefactCatalog ,
+                                                     mod:SemanticArtefactCatalogRecord ,
+                                                     mod:SemanticArtefactDistribution ,
+                                                     mod:SemanticArtefactService ;
                                     skos:historyNote "This class has been adopted from OMV Ontology Metadata Vocabulary, and renamed and redefined in the MOD namespace."@en ;
                                     prov:wasInfluencedBy <http://omv.ontoware.org/2005/05/ontology> .
 
@@ -3423,6 +3448,9 @@ mod:SemanticArtefact rdf:type owl:Class ;
                                 "Semantic Artefact"@en ;
                      rdfs:seeAlso owl:Ontology ,
                                   skos:ConceptScheme ;
+                     owl:disjointWith mod:SemanticArtefactCatalog ,
+                                      mod:SemanticArtefactCatalogRecord ,
+                                      mod:SemanticArtefactService ;
                      prov:wasInfluencedBy <http://www.w3.org/ns/dcat> .
 
 
@@ -3440,6 +3468,8 @@ mod:SemanticArtefactCatalog rdf:type owl:Class ;
                             rdfs:label "Catalogue d'Artéfacts Sémantiques"@fr ,
                                        "Catálogo de Artefactos Semánticos"@es ,
                                        "Semantic Artefact Catalog"@en ;
+                            owl:disjointWith mod:SemanticArtefactCatalogRecord ,
+                                             mod:SemanticArtefactDistribution ;
                             prov:wasInfluencedBy <http://www.w3.org/ns/dcat> .
 
 
@@ -3457,6 +3487,8 @@ mod:SemanticArtefactCatalogRecord rdf:type owl:Class ;
                                   rdfs:label "Enregistrement d'un Artéfact Sémantique dans un Catalogue"@fr ,
                                              "Registro de un Artefacto Semántico en un Catálogo"@es ,
                                              "Semantic Artefact Catalog Record"@en ;
+                                  owl:disjointWith mod:SemanticArtefactDistribution ,
+                                                   mod:SemanticArtefactService ;
                                   prov:wasInfluencedBy <http://www.w3.org/ns/dcat> .
 
 
@@ -3475,6 +3507,7 @@ mod:SemanticArtefactDistribution rdf:type owl:Class ;
                                  rdfs:label "Distribución de un Artefacto Semántico"@es ,
                                             "Distribution d'un Artéfact Sémantique"@fr ,
                                             "Semantic Artefact Distribution"@en ;
+                                 owl:disjointWith mod:SemanticArtefactService ;
                                  prov:wasInfluencedBy <http://www.w3.org/ns/dcat> .
 
 
@@ -3508,6 +3541,11 @@ mod:SemanticArtefactTask rdf:type owl:Class ;
                          rdfs:label "Semantic Artefact Task"@en ,
                                     "Tarea de artefacto semántico"@es ,
                                     "Tâche d'artefact sémantique"@fr ;
+                         owl:disjointWith mod:SemanticArtefact ,
+                                          mod:SemanticArtefactCatalog ,
+                                          mod:SemanticArtefactCatalogRecord ,
+                                          mod:SemanticArtefactDistribution ,
+                                          mod:SemanticArtefactService ;
                          skos:historyNote "This class has been adopted from OMV Ontology Metadata Vocabulary, and renamed and redefined in the MOD namespace."@en ;
                          prov:wasInfluencedBy <http://omv.ontoware.org/2005/05/ontology> .
 
@@ -4148,3 +4186,18 @@ owl:versionIRI rdfs:domain owl:Ontology ;
                prov:wasInfluencedBy fair:F1 ,
                                     mod:FAIRsFAIR-Profile-MANDATORY ,
                                     mod:MIRO-Guideline-A.4 .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( mod:Analytics
+                mod:EngineeringMethodology
+                mod:Evaluation
+                mod:Group
+                mod:KnowledgeRepresentationParadigm
+                mod:SemanticArtefactTask
+              )
+] .
