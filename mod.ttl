@@ -101,9 +101,9 @@
                        dcterms:type omv:TaskOntology ;
                        pav:createdWith "Protégé" ,
                                        "Text editor" ;
-                       pav:curatedBy "Alejandra Gonzalez-Beltran (https://orcid.org/0000-0003-3499-8262)" ,
-                                     "Anne Toulet (https://orcid.org/0000-0003-0463-0854)" ,
-                                     "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
+                       pav:curatedBy <https://orcid.org/0000-0002-2404-1582> ,
+                                     <https://orcid.org/0000-0003-0463-0854> ,
+                                     <https://orcid.org/0000-0003-3499-8262> ;
                        vann:changes "De MOD 1.2: (i) descripción de propiedades añadida, (ii) número extendido de propiedades (de 88 a 128), (iii) separación de archivos de perfil y ontología, (iv) nuevo esquema de URI. De MOD2.0: (i) uso de URI w3id, (ii) integración de propiedades DOOR, OMV, VOAF dentro del espacio de nombres MOD, (iii) cumplimiento con DCAT2. De MOD 3.3: limpieza OWL 2 DL (coherente con HermiT): un solo tipo por propiedad alineado con los vocabularios fuente, dominios (owl:unionOf) y rangos corregidos, valores de prov:wasInfluencedBy como IRI (principios FAIR, MIRO, FAIRsFAIR), metadatos de la ontología en la IRI de la ontología. Después, visite: https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@es ,
                                     "Depuis MOD 1.2 : (i) ajout de la description des propriétés, (ii) nombre étendu de propriétés (de 88 à 128), (iii) séparation des fichiers de profil et d’ontologie, (iv) nouveaux URI. Depuis MOD 2.0 : (i) utilisation de w3id pour les URIs, (ii) intégration des propriétés de DOOR, OMV et VOAF dans l'espace de nommage de MOD, (iii) compatible avec DCAT2. Depuis MOD 3.3 : nettoyage OWL 2 DL (cohérent avec HermiT) : un seul type par propriété aligné sur les vocabulaires sources, domaines (owl:unionOf) et ranges corrigés, valeurs de prov:wasInfluencedBy en IRI (principes FAIR, MIRO, FAIRsFAIR), métadonnées de l'ontologie portées par l'IRI de l'ontologie. Après, visitez : https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@fr ,
                                     "From MOD 1.2: (i) added description of properties, (ii) extended number of properties (from 88 to 128), (iii) separation of profile and ontology files, (iv) new URIs scheme. From MOD2.0: (i) use of w3id URIs, (ii) integration of DOOR, OMV, VOAF properties within MOD namespace, (iii) compliant with DCAT2. From MOD 3.3: OWL 2 DL clean-up (consistent with HermiT): one type per property aligned with source vocabularies, fixed domains (owl:unionOf) and ranges, prov:wasInfluencedBy values as IRIs (FAIR principles, MIRO, FAIRsFAIR), ontology metadata moved to the ontology IRI. After, visit: https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@en ;
@@ -3588,11 +3588,23 @@ dcat: rdf:type owl:NamedIndividual .
                                         foaf:name "Clement Jonquet" .
 
 
+###  https://orcid.org/0000-0003-0463-0854
+<https://orcid.org/0000-0003-0463-0854> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:name "Anne Toulet" .
+
+
 ###  https://orcid.org/0000-0003-3059-8202
 <https://orcid.org/0000-0003-3059-8202> rdf:type owl:NamedIndividual ,
                                                  foaf:Person ;
                                         foaf:mbox <mailto:bisu@drtc.isibang.ac.in> ;
                                         foaf:name "Biswanath Dutta" .
+
+
+###  https://orcid.org/0000-0003-3499-8262
+<https://orcid.org/0000-0003-3499-8262> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:name "Alejandra Gonzalez-Beltran" .
 
 
 ###  https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl
