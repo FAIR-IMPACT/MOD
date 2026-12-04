@@ -4334,113 +4334,181 @@ foaf:name rdf:type owl:DatatypeProperty .
 #################################################################
 
 ###  http://creativecommons.org/ns#Work
-cc:Work rdf:type owl:Class .
+cc:Work rdf:type owl:Class ;
+        rdfs:isDefinedBy <http://creativecommons.org/ns> ;
+        rdfs:label "Work"@en-US .
 
 
 ###  http://rdfs.org/ns/void#Dataset
-void:Dataset rdf:type owl:Class .
+void:Dataset rdf:type owl:Class ;
+             rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
+             rdfs:label "dataset" .
 
 
 ###  http://usefulinc.com/ns/doap#Project
-doap:Project rdf:type owl:Class .
+doap:Project rdf:type owl:Class ;
+             rdfs:isDefinedBy doap: ;
+             rdfs:label "Project"@en ,
+                        "Projet"@fr ,
+                        "Proyecto"@es .
 
 
 ###  http://usefulinc.com/ns/doap#Repository
-doap:Repository rdf:type owl:Class .
+doap:Repository rdf:type owl:Class ;
+                rdfs:isDefinedBy doap: ;
+                rdfs:label "Repository"@en ,
+                           "Dépôt"@fr ,
+                           "Repositorio"@es .
 
 
 ###  http://www.w3.org/2002/12/cal/ical#Vtodo
-<http://www.w3.org/2002/12/cal/ical#Vtodo> rdf:type owl:Class .
+<http://www.w3.org/2002/12/cal/ical#Vtodo> rdf:type owl:Class ;
+                                           rdfs:isDefinedBy <http://www.w3.org/2002/12/cal/ical> .
 
 
 ###  http://www.w3.org/2006/vcard/ns#Kind
-vcard:Kind rdf:type owl:Class .
+vcard:Kind rdf:type owl:Class ;
+           rdfs:isDefinedBy <http://www.w3.org/2006/vcard/ns> ;
+           rdfs:label "Kind"@en .
 
 
 ###  http://www.w3.org/ns/adms#Asset
-adms:Asset rdf:type owl:Class .
+adms:Asset rdf:type owl:Class ;
+           rdfs:isDefinedBy <http://www.w3.org/ns/adms> ;
+           rdfs:label "Asset"@en .
 
 
 ###  http://www.w3.org/ns/adms#AssetDistribution
-adms:AssetDistribution rdf:type owl:Class .
+adms:AssetDistribution rdf:type owl:Class ;
+                       rdfs:isDefinedBy <http://www.w3.org/ns/adms> ;
+                       rdfs:label "Asset Distribution"@en .
 
 
 ###  http://www.w3.org/ns/dcat#Catalog
-dcat:Catalog rdf:type owl:Class .
+dcat:Catalog rdf:type owl:Class ;
+             rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
+             rdfs:label "Catalog"@en ,
+                        "Catalogue"@fr ,
+                        "Catálogo"@es .
 
 
 ###  http://www.w3.org/ns/dcat#CatalogRecord
-dcat:CatalogRecord rdf:type owl:Class .
+dcat:CatalogRecord rdf:type owl:Class ;
+                   rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
+                   rdfs:label "Catalog Record"@en ,
+                              "Registre du catalogue"@fr ,
+                              "Registro del catálogo"@es .
 
 
 ###  http://www.w3.org/ns/dcat#DataService
-dcat:DataService rdf:type owl:Class .
+dcat:DataService rdf:type owl:Class ;
+                 rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
+                 rdfs:label "Data service"@en ,
+                            "Servicio de datos"@es .
 
 
 ###  http://www.w3.org/ns/dcat#Dataset
-dcat:Dataset rdf:type owl:Class .
+dcat:Dataset rdf:type owl:Class ;
+             rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
+             rdfs:label "Dataset"@en ,
+                        "Jeu de données"@fr ,
+                        "Conjunto de datos"@es .
 
 
 ###  http://www.w3.org/ns/dcat#Distribution
-dcat:Distribution rdf:type owl:Class .
+dcat:Distribution rdf:type owl:Class ;
+                  rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
+                  rdfs:label "Distribution"@en ,
+                             "Distribution"@fr ,
+                             "Distribución"@es .
 
 
 ###  http://www.w3.org/ns/dcat#Relationship
-dcat:Relationship rdf:type owl:Class .
+dcat:Relationship rdf:type owl:Class ;
+                  rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
+                  rdfs:label "Relationship"@en ,
+                             "Relación"@es .
 
 
 ###  http://www.w3.org/ns/dcat#Resource
-dcat:Resource rdf:type owl:Class .
+dcat:Resource rdf:type owl:Class ;
+              rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
+              rdfs:label "Catalogued resource"@en ,
+                         "Recurso catalogado"@es .
 
 
 ###  http://www.w3.org/ns/odrl/2/Asset
-odrl:Asset rdf:type owl:Class .
+odrl:Asset rdf:type owl:Class ;
+           rdfs:isDefinedBy odrl: ;
+           rdfs:label "Asset"@en .
 
 
 ###  http://www.w3.org/ns/odrl/2/Policy
-odrl:Policy rdf:type owl:Class .
+odrl:Policy rdf:type owl:Class ;
+            rdfs:isDefinedBy odrl: ;
+            rdfs:label "Policy"@en .
 
 
 ###  http://www.w3.org/ns/prov#Activity
-prov:Activity rdf:type owl:Class .
+prov:Activity rdf:type owl:Class ;
+              rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+              rdfs:label "Activity" .
 
 
 ###  http://www.w3.org/ns/prov#Attribution
-prov:Attribution rdf:type owl:Class .
+prov:Attribution rdf:type owl:Class ;
+                 rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+                 rdfs:label "Attribution" .
 
 
 ###  http://www.w3.org/ns/prov#Entity
-prov:Entity rdf:type owl:Class .
+prov:Entity rdf:type owl:Class ;
+            rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+            rdfs:label "Entity" .
 
 
 ###  http://www.w3.org/ns/sparql-service-description#Service
-sd:Service rdf:type owl:Class .
+sd:Service rdf:type owl:Class ;
+           rdfs:isDefinedBy <http://www.w3.org/ns/sparql-service-description> ;
+           rdfs:label "Service" .
 
 
 ###  http://xmlns.com/foaf/0.1/Agent
-foaf:Agent rdf:type owl:Class .
+foaf:Agent rdf:type owl:Class ;
+           rdfs:isDefinedBy foaf: ;
+           rdfs:label "Agent" .
 
 
 ###  http://xmlns.com/foaf/0.1/Document
-foaf:Document rdf:type owl:Class .
+foaf:Document rdf:type owl:Class ;
+              rdfs:isDefinedBy foaf: ;
+              rdfs:label "Document" .
 
 
 ###  http://xmlns.com/foaf/0.1/Image
-foaf:Image rdf:type owl:Class .
+foaf:Image rdf:type owl:Class ;
+           rdfs:isDefinedBy foaf: ;
+           rdfs:label "Image" .
 
 
 ###  http://xmlns.com/foaf/0.1/Organization
 foaf:Organization rdf:type owl:Class ;
-                  rdfs:subClassOf foaf:Agent .
+                  rdfs:subClassOf foaf:Agent ;
+                  rdfs:isDefinedBy foaf: ;
+                  rdfs:label "Organization" .
 
 
 ###  http://xmlns.com/foaf/0.1/Person
 foaf:Person rdf:type owl:Class ;
-            rdfs:subClassOf foaf:Agent .
+            rdfs:subClassOf foaf:Agent ;
+            rdfs:isDefinedBy foaf: ;
+            rdfs:label "Person" .
 
 
 ###  http://xmlns.com/foaf/0.1/Project
-foaf:Project rdf:type owl:Class .
+foaf:Project rdf:type owl:Class ;
+             rdfs:isDefinedBy foaf: ;
+             rdfs:label "Project" .
 
 
 #################################################################
