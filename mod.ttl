@@ -1912,12 +1912,14 @@ doap:mailing-list   rdf:type                owl:AnnotationProperty ;
 
 
 ###  https://w3id.org/mod#toDoList
-mod:toDoList        rdf:type                owl:ObjectProperty ;
+mod:toDoList        rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "to-do list"@en ,
                                             "liste des choses à faire"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
-                    rdfs:range              <http://www.w3.org/2002/12/cal/ical#Vtodo> ;
+                    dcam:rangeIncludes      rdfs:Literal ,
+                                            xsd:anyURI ,
+                                            foaf:Document ;
                     dcterms:description     "VOID: Describes future tasks planned by a resource curator. This property is primarily intended to be used for vocabularies or datasets, but the domain is left open, it can be used for any resource. Use iCalendar Vtodo class and its properties to further describe the task calendar, priorities etc. MOD: List of things to do (in the future) on the Semantic Artefact or Catalogue. SCHEMA: Indicates a potential Action, which describes an idealized action in which this thing would play an 'object' role."@en ;
                     rdfs:isDefinedBy        <http://purl.org/vocommons/voaf> ;
                     dcterms:issued          "2013-05-23"^^xsd:date ;
@@ -4359,11 +4361,6 @@ doap:Repository rdf:type owl:Class ;
                 rdfs:label "Repository"@en ,
                            "Dépôt"@fr ,
                            "Repositorio"@es .
-
-
-###  http://www.w3.org/2002/12/cal/ical#Vtodo
-<http://www.w3.org/2002/12/cal/ical#Vtodo> rdf:type owl:Class ;
-                                           rdfs:isDefinedBy <http://www.w3.org/2002/12/cal/ical> .
 
 
 ###  http://www.w3.org/2006/vcard/ns#Kind
