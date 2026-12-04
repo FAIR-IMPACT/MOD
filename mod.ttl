@@ -1146,16 +1146,6 @@ mod:vocabularyUsed rdf:type owl:AnnotationProperty .
 xsd:date rdf:type rdfs:Datatype .
 
 
-###  https://w3id.org/mod#string
-mod:string rdf:type rdfs:Datatype ;
-           owl:equivalentClass [ rdf:type rdfs:Datatype ;
-                                 owl:unionOf ( rdf:langString
-                                               xsd:string
-                                             )
-                               ] ;
-           rdfs:label "MODString"@en .
-
-
 #################################################################
 #    Object Properties
 #################################################################
@@ -2450,7 +2440,7 @@ mod:hierarchyProperty rdf:type owl:DatatypeProperty ;
 mod:knownUsage rdf:type owl:DatatypeProperty ;
                rdfs:domain mod:SemanticArtefact ,
                            mod:SemanticArtefactCatalog ;
-               rdfs:range mod:string ;
+               rdfs:range rdf:langString ;
                dcterms:description "OMV: The applications where the ontology is being used."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
