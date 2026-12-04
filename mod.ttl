@@ -136,8 +136,8 @@
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
                        dcat:byteSize "286Ko" ;
-                       dcat:contactPoint "Biswanath Dutta (bisu@drtc.isibang.ac.in)" ,
-                                         "Clement Jonquet (jonquet@lirmm.fr)" ;
+                       dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
+                                         <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
                        dcat:keyword "descripción de metadatatos, vocabularies de metadatos, descripción de ontologías, perfil de ontologías"@es ,
                                     "description de métadonnées, vocabulaires de métadonnées, description d'ontologie, profil d'ontologie"@fr ,
@@ -1867,6 +1867,10 @@ foaf:logo rdf:type owl:InverseFunctionalProperty ,
           prov:wasInfluencedBy fair:F2 .
 
 
+###  http://xmlns.com/foaf/0.1/mbox
+foaf:mbox rdf:type owl:ObjectProperty .
+
+
 ###  http://xmlns.com/foaf/0.1/page
 foaf:page rdf:type owl:ObjectProperty .
 
@@ -2365,6 +2369,10 @@ dcat:keyword rdf:type owl:DatatypeProperty ;
              prov:wasInfluencedBy fair:F2 ,
                                   mod:FAIRsFAIR-Profile-MANDATORY ,
                                   mod:MIRO-Guideline-C.1 .
+
+
+###  http://xmlns.com/foaf/0.1/name
+foaf:name rdf:type owl:DatatypeProperty .
 
 
 ###  https://w3id.org/mod#URI
@@ -3262,6 +3270,11 @@ foaf:Organization rdf:type owl:Class ;
                   rdfs:subClassOf foaf:Agent .
 
 
+###  http://xmlns.com/foaf/0.1/Person
+foaf:Person rdf:type owl:Class ;
+            rdfs:subClassOf foaf:Agent .
+
+
 ###  http://xmlns.com/foaf/0.1/Project
 foaf:Project rdf:type owl:Class .
 
@@ -3566,6 +3579,20 @@ dcat: rdf:type owl:NamedIndividual .
                          rdfs:label "Alianza OntoPortal"@es ,
                                     "Alliance OntoPortal"@fr ,
                                     "OntoPortal Alliance"@en .
+
+
+###  https://orcid.org/0000-0002-2404-1582
+<https://orcid.org/0000-0002-2404-1582> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:mbox <mailto:jonquet@lirmm.fr> ;
+                                        foaf:name "Clement Jonquet" .
+
+
+###  https://orcid.org/0000-0003-3059-8202
+<https://orcid.org/0000-0003-3059-8202> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:mbox <mailto:bisu@drtc.isibang.ac.in> ;
+                                        foaf:name "Biswanath Dutta" .
 
 
 ###  https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl
