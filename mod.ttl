@@ -1188,7 +1188,7 @@ owl:versionInfo rdf:type owl:AnnotationProperty ;
 
 
 ###  http://www.w3.org/2004/02/skos/core#hiddenLabel
-skos:hiddenLabel rdf:type rdfs:Property ,
+skos:hiddenLabel rdf:type rdf:Property ,
                           owl:AnnotationProperty ;
                  rdfs:subPropertyOf rdfs:label ;
                  rdfs:range rdfs:Literal ;
@@ -3213,10 +3213,6 @@ doap:Project rdf:type owl:Class .
 
 ###  http://usefulinc.com/ns/doap#Repository
 doap:Repository rdf:type owl:Class .
-
-
-###  http://www.w3.org/2000/01/rdf-schema#Property
-rdfs:Property rdf:type owl:Class .
 
 
 ###  http://www.w3.org/2002/12/cal/ical#Vtodo
