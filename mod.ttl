@@ -242,9 +242,15 @@
                        mod:usedEngineeringMethodology "MOD 1 a été conçu en examinant au total 23 vocabulaires de métadonnées standard existants (par exemple, Dublin Core, OMV, DCAT, VoID) et en sélectionnant les propriétés pertinentes pour décrire les ontologies. Ensuite, nous avons étudié l'analyse de l'utilisation des métadonnées au sein des ontologies et des référentiels d'ontologies. MOD 2 abandonne l'approche d'intégration de MOD 1 mais réintègre les propriétés de plusieurs vocabulaires de métadonnées obsolètes dans son propre espace de noms (DOOR, OMV, VOAF). MOD 2 est conçu comme une extension du vocabulaire de métadonnées DCAT 2. MOD3 a été construit comme une consolidation du profil DCAT 2 et inclut plusieurs autres propriétés pour différents objets (pas seulement mod:SemanticArtefact et mod:SemanticArtefactDistribution)."@fr ,
                                                       "MOD 1 ha sido diseñado revisando un total de 23 vocabularios de metadatos estándar existentes (por ejemplo, Dublin Core, OMV, DCAT, VoID) y seleccionando propiedades relevantes para describir ontologías. Luego, estudiamos el análisis del uso de metadatos dentro de las ontologías y los repositorios de ontologías. MOD 2 abandona el enfoque de integración de MOD 1, pero reincorpora propiedades de varios vocabularios de metadatos obsoletos dentro de su propio espacio de nombres (DOOR, OMV, VOAF). MOD 2 está diseñado como una extensión del vocabulario de metadatos DCAT 2. MOD3 se construyó como una consolidación del perfil DCAT 2 e incluye múltiples otras propiedades para diferentes objetos (no solo mod:SemanticArtefact y mod:SemanticArtefactDistribution)."@es ,
                                                       "MOD 1 has been designed by reviewing in total 23 standard existing metadata vocabularies (e.g., Dublin Core, OMV, DCAT, VoID) and selecting relevant properties for describing ontologies. Then, we studied metadata usage analytics within ontologies and ontology repositories. MOD 2 abandons the integration approach of MOD 1 but re-incorporates properties of several obsolete metadata vocabularies inside its own namespace (DOOR, OMV, VOAF). MOD 2 is designed as an extension of the DCAT 2 metadata vocabulary. MOD3 was built as a consolidation of the DCAT 2 profile and includes multiple other properties for different objects (not only mod:SemanticArtefact and mod:SemanticArtefactDistribution)."@en ;
-                       mod:usedInProject "Catalogues basés sur OntoPortal suivants : AgroPortal, EcoPortal, EarthPortal, BiodivPortal, IndustryPortal; projets SIFR, D2KAB, FAIRsFAIR, FAIR-IMPACT."@fr ,
-                                         "Following OntoPortal-based catalogues: AgroPortal, EcoPortal, EarthPortal, BiodivPortal, IndustryPortal; projects SIFR, D2KAB, FAIRsFAIR, FAIR-IMPACT."@en ,
-                                         "Siguiendo los catálogos basados en OntoPortal: AgroPortal, EcoPortal, EarthPortal, BiodivPortal, IndustryPortal; proyectos SIFR, D2KAB, FAIRsFAIR, FAIR-IMPACT."@es ;
+                       mod:usedInProject <http://www.d2kab.org> ,
+                                         <https://agroportal.lirmm.fr> ,
+                                         <https://biodivportal.gfbio.org> ,
+                                         <https://earthportal.eu> ,
+                                         <https://ecoportal.lifewatch.eu> ,
+                                         <https://fair-impact.eu> ,
+                                         <https://industryportal.enit.fr> ,
+                                         <https://www.fairsfair.eu> ,
+                                         <https://www.lirmm.fr/sifr> ;
                        mod:vocabularyUsed cc: ,
                                           idot: ,
                                           omv: ,
@@ -3618,6 +3624,12 @@ doap: rdf:type owl:NamedIndividual .
 <http://w3id.org/nkos> rdf:type owl:NamedIndividual .
 
 
+###  http://www.d2kab.org
+<http://www.d2kab.org> rdf:type owl:NamedIndividual ,
+                                foaf:Project ;
+                       rdfs:label "D2KAB" .
+
+
 ###  http://www.geneontology.org/formats/oboInOwl
 <http://www.geneontology.org/formats/oboInOwl> rdf:type owl:NamedIndividual .
 
@@ -3658,6 +3670,36 @@ dcat: rdf:type owl:NamedIndividual .
 foaf: rdf:type owl:NamedIndividual .
 
 
+###  https://agroportal.lirmm.fr
+<https://agroportal.lirmm.fr> rdf:type owl:NamedIndividual ,
+                                       foaf:Project ;
+                              rdfs:label "AgroPortal" .
+
+
+###  https://biodivportal.gfbio.org
+<https://biodivportal.gfbio.org> rdf:type owl:NamedIndividual ,
+                                          foaf:Project ;
+                                 rdfs:label "BiodivPortal" .
+
+
+###  https://earthportal.eu
+<https://earthportal.eu> rdf:type owl:NamedIndividual ,
+                                  foaf:Project ;
+                         rdfs:label "EarthPortal" .
+
+
+###  https://ecoportal.lifewatch.eu
+<https://ecoportal.lifewatch.eu> rdf:type owl:NamedIndividual ,
+                                          foaf:Project ;
+                                 rdfs:label "EcoPortal" .
+
+
+###  https://fair-impact.eu
+<https://fair-impact.eu> rdf:type owl:NamedIndividual ,
+                                  foaf:Project ;
+                         rdfs:label "FAIR-IMPACT" .
+
+
 ###  https://github.com/FAIR-IMPACT/MOD
 <https://github.com/FAIR-IMPACT/MOD> rdf:type owl:NamedIndividual .
 
@@ -3672,6 +3714,12 @@ foaf: rdf:type owl:NamedIndividual .
 
 ###  https://github.com/FAIR-IMPACT/MOD/issues
 <https://github.com/FAIR-IMPACT/MOD/issues> rdf:type owl:NamedIndividual .
+
+
+###  https://industryportal.enit.fr
+<https://industryportal.enit.fr> rdf:type owl:NamedIndividual ,
+                                          foaf:Project ;
+                                 rdfs:label "IndustryPortal" .
 
 
 ###  https://ontoportal.org
@@ -4052,6 +4100,18 @@ mod:MOD-DesignProcess rdf:type owl:NamedIndividual ,
                                    "MOD est le résultat d'un processus manuel d'identification, de révision et de sélection des propriétés candidates à partir de vocabulaires de métadonnées standards, pour décrire une ontologie ou tout type de ressource sémantique. Lorsqu'une propriété ne peut pas être identifiée, elle peut être créée dans l'espace de noms MOD. Depuis MOD2, MOD est construote comme une extension de DCAT2"@fr ,
                                    "MOD is the result of a manual process of identifying, reviewing, and selecting candidate properties from standard metadata vocabularies if relevant to describe an ontology or any kind of semantic resource. When a property cannot be identified, it is created in the MOD namespace. Since MOD2, the ontology has been created as an extension of DCAT2."@en ;
                       rdfs:label "MOD design process"@en .
+
+
+###  https://www.fairsfair.eu
+<https://www.fairsfair.eu> rdf:type owl:NamedIndividual ,
+                                    foaf:Project ;
+                           rdfs:label "FAIRsFAIR" .
+
+
+###  https://www.lirmm.fr/sifr
+<https://www.lirmm.fr/sifr> rdf:type owl:NamedIndividual ,
+                                     foaf:Project ;
+                            rdfs:label "SIFR" .
 
 
 #################################################################
