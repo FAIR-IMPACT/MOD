@@ -14,6 +14,7 @@
 @prefix dcmi: <http://purl.org/dc/dcmitype/> .
 @prefix doap: <http://usefulinc.com/ns/doap#> .
 @prefix door: <http://kannel.open.ac.uk/ontology#> .
+@prefix fair: <https://w3id.org/fair/principles/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix frbr: <http://purl.org/vocab/frbr/core#> .
 @prefix idot: <http://identifiers.org/idot/> .
@@ -107,7 +108,7 @@ dcterms:abstract rdf:type owl:AnnotationProperty ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "abstract"@en ,
                             "résumé"@fr ;
-                 prov:wasInfluencedBy "FAIR principle: F2" .
+                 prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://purl.org/dc/terms/accessRights
@@ -124,8 +125,8 @@ dcterms:accessRights rdf:type owl:AnnotationProperty ;
                      rdfs:isDefinedBy dcterms: ;
                      rdfs:label "access rights"@en ,
                                 "droits d'accès"@fr ;
-                     prov:wasInfluencedBy "FAIR principle: R1.1" ,
-                                          "FAIRsFAIR profile: MANDATORY" .
+                     prov:wasInfluencedBy fair:R1.1 ,
+                                          mod:FAIRsFAIR-Profile-MANDATORY .
 
 
 ###  http://purl.org/dc/terms/accrualMethod
@@ -141,9 +142,10 @@ dcterms:accrualMethod rdf:type owl:AnnotationProperty ;
                       rdfs:isDefinedBy dcterms: ;
                       rdfs:label "accrual method"@en ,
                                  "méthode d'ajout"@fr ;
-                      prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                           "FAIRsFAIR profile: RECOMMENDED" ,
-                                           "MIRO guidelines: D.3, F.2" .
+                      prov:wasInfluencedBy fair:R1.2 ,
+                                           mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                           mod:MIRO-Guideline-D.3 ,
+                                           mod:MIRO-Guideline-F.2 .
 
 
 ###  http://purl.org/dc/terms/accrualPeriodicity
@@ -159,9 +161,9 @@ dcterms:accrualPeriodicity rdf:type owl:AnnotationProperty ;
                            rdfs:isDefinedBy dcterms: ;
                            rdfs:label "accrual periodicity"@en ,
                                       "fréquence des ajouts"@fr ;
-                           prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                                "FAIRsFAIR profile: OPTIONAL" ,
-                                                "MIRO guidelines: F.2" .
+                           prov:wasInfluencedBy fair:R1.2 ,
+                                                mod:FAIRsFAIR-Profile-OPTIONAL ,
+                                                mod:MIRO-Guideline-F.2 .
 
 
 ###  http://purl.org/dc/terms/accrualPolicy
@@ -177,8 +179,9 @@ dcterms:accrualPolicy rdf:type owl:AnnotationProperty ;
                       rdfs:isDefinedBy dcterms: ;
                       rdfs:label "accrual policy"@en ,
                                  "politique des ajouts"@fr ;
-                      prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                           "MIRO guidelines: F.2, F.3" .
+                      prov:wasInfluencedBy fair:R1.2 ,
+                                           mod:MIRO-Guideline-F.2 ,
+                                           mod:MIRO-Guideline-F.3 .
 
 
 ###  http://purl.org/dc/terms/audience
@@ -194,8 +197,8 @@ dcterms:audience rdf:type owl:AnnotationProperty ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "audience cible"@fr ,
                             "target audience"@en ;
-                 prov:wasInfluencedBy "FAIR principle: F2" ,
-                                      "MIRO guidelines: B.3" .
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:MIRO-Guideline-B.3 .
 
 
 ###  http://purl.org/dc/terms/contributor
@@ -211,9 +214,9 @@ dcterms:contributor rdf:type owl:AnnotationProperty ;
                     rdfs:isDefinedBy dcterms: ;
                     rdfs:label "contributeur"@fr ,
                                "contributor"@en ;
-                    prov:wasInfluencedBy "FAIR principle: F2" ,
-                                         "FAIRsFAIR profile: RECOMMENDED" ,
-                                         "MIRO guidelines: C.2" .
+                    prov:wasInfluencedBy fair:F2 ,
+                                         mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                         mod:MIRO-Guideline-C.2 .
 
 
 ###  http://purl.org/dc/terms/coverage
@@ -231,9 +234,9 @@ dcterms:coverage rdf:type owl:AnnotationProperty ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "couverture"@fr ,
                             "coverage"@en ;
-                 prov:wasInfluencedBy "FAIR principle: F2" ,
-                                      "FAIRsFAIR profile: RECOMMENDED" ,
-                                      "MIRO guidelines: C.1" .
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                      mod:MIRO-Guideline-C.1 .
 
 
 ###  http://purl.org/dc/terms/creator
@@ -250,9 +253,9 @@ dcterms:creator rdf:type owl:AnnotationProperty ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "creator"@en ,
                            "créateur"@fr ;
-                prov:wasInfluencedBy "FAIR principle: F2" ,
-                                     "FAIRsFAIR profile: MANDATORY" ,
-                                     "MIRO guidelines: C.2" .
+                prov:wasInfluencedBy fair:F2 ,
+                                     mod:FAIRsFAIR-Profile-MANDATORY ,
+                                     mod:MIRO-Guideline-C.2 .
 
 
 ###  http://purl.org/dc/terms/date
@@ -272,9 +275,9 @@ dcterms:description rdf:type owl:AnnotationProperty ;
                     rdfs:isDefinedBy dcterms: ;
                     rdfs:label "description"@en ,
                                "description"@fr ;
-                    prov:wasInfluencedBy "FAIR principle: F2" ,
-                                         "FAIRsFAIR profile: MANDATORY" ,
-                                         "MIRO guidelines: C.3" .
+                    prov:wasInfluencedBy fair:F2 ,
+                                         mod:FAIRsFAIR-Profile-MANDATORY ,
+                                         mod:MIRO-Guideline-C.3 .
 
 
 ###  http://purl.org/dc/terms/domainIncludes
@@ -298,8 +301,8 @@ dcterms:language rdf:type owl:AnnotationProperty ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "langage naturel"@fr ,
                             "natural language"@en ;
-                 prov:wasInfluencedBy "FAIR principle: F2" ,
-                                      "FAIRsFAIR profile: RECOMMENDED" .
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:FAIRsFAIR-Profile-RECOMMENDED .
 
 
 ###  http://purl.org/dc/terms/license
@@ -316,9 +319,9 @@ dcterms:license rdf:type owl:AnnotationProperty ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "licence"@fr ,
                            "license"@en ;
-                prov:wasInfluencedBy "FAIR principle: A2" ,
-                                     "FAIRsFAIR profile: MANDATORY" ,
-                                     "MIRO guidelines: A.3" .
+                prov:wasInfluencedBy fair:A2 ,
+                                     mod:FAIRsFAIR-Profile-MANDATORY ,
+                                     mod:MIRO-Guideline-A.3 .
 
 
 ###  http://purl.org/dc/terms/publisher
@@ -334,9 +337,9 @@ dcterms:publisher rdf:type owl:AnnotationProperty ;
                   rdfs:isDefinedBy dcterms: ;
                   rdfs:label "publisher"@en ,
                              "éditeur"@fr ;
-                  prov:wasInfluencedBy "FAIR principle: F2" ,
-                                       "FAIRsFAIR profile: RECOMMENDED" ,
-                                       "MIRO guidelines: A.2" .
+                  prov:wasInfluencedBy fair:F2 ,
+                                       mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                       mod:MIRO-Guideline-A.2 .
 
 
 ###  http://purl.org/dc/terms/rangeIncludes
@@ -355,7 +358,7 @@ dcterms:relation rdf:type owl:AnnotationProperty ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "relation"@en ,
                             "relation"@fr ;
-                 prov:wasInfluencedBy "FAIR principle: I2" .
+                 prov:wasInfluencedBy fair:I2 .
 
 
 ###  http://purl.org/dc/terms/rights
@@ -374,9 +377,9 @@ dcterms:rightsHolder rdf:type owl:AnnotationProperty ;
                      rdfs:isDefinedBy dcterms: ;
                      rdfs:label "détenteur des droits"@fr ,
                                 "rights holder"@en ;
-                     prov:wasInfluencedBy "FAIR principle: R1.1" ,
-                                          "FAIRsFAIR profile: MANDATORY" ,
-                                          "MIRO guidelines: A.2" .
+                     prov:wasInfluencedBy fair:R1.1 ,
+                                          mod:FAIRsFAIR-Profile-MANDATORY ,
+                                          mod:MIRO-Guideline-A.2 .
 
 
 ###  http://purl.org/dc/terms/type
@@ -391,8 +394,8 @@ dcterms:type rdf:type owl:AnnotationProperty ;
              rdfs:isDefinedBy dcterms: ;
              rdfs:label "generic type"@en ,
                         "type générique"@fr ;
-             prov:wasInfluencedBy "FAIR principle: F2" ,
-                                  "FAIRsFAIR profile: MANDATORY" .
+             prov:wasInfluencedBy fair:F2 ,
+                                  mod:FAIRsFAIR-Profile-MANDATORY .
 
 
 ###  http://purl.org/pav/derivedFrom
@@ -419,8 +422,8 @@ void:uriRegexPattern rdf:type owl:AnnotationProperty ;
                      rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                      rdfs:label "identifier pattern"@en ,
                                 "patron d'identifiant"@fr ;
-                     prov:wasInfluencedBy "FAIR principle: F2" ,
-                                          "MIRO guidelines: E.6" .
+                     prov:wasInfluencedBy fair:F2 ,
+                                          mod:MIRO-Guideline-E.6 .
 
 
 ###  http://usefulinc.com/ns/doap#bug-database
@@ -435,8 +438,8 @@ doap:bug-database rdf:type owl:AnnotationProperty ;
                   rdfs:isDefinedBy doap: ;
                   rdfs:label "bug database"@en ,
                              "repertoire de bogues"@fr ;
-                  prov:wasInfluencedBy "FAIR principle: F2" ,
-                                       "MIRO guidelines: C.3" .
+                  prov:wasInfluencedBy fair:F2 ,
+                                       mod:MIRO-Guideline-C.3 .
 
 
 ###  http://usefulinc.com/ns/doap#bugDatabase
@@ -455,8 +458,8 @@ doap:mailing-list rdf:type owl:AnnotationProperty ;
                   rdfs:isDefinedBy doap: ;
                   rdfs:label "liste de diffusion"@fr ,
                              "mailing list"@en ;
-                  prov:wasInfluencedBy "FAIR principle: F2" ,
-                                       "MIRO guidelines: C.3" .
+                  prov:wasInfluencedBy fair:F2 ,
+                                       mod:MIRO-Guideline-C.3 .
 
 
 ###  http://www.w3.org/2002/07/owl#PriorVersion
@@ -471,8 +474,8 @@ owl:PriorVersion rdf:type owl:AnnotationProperty ;
                  rdfs:isDefinedBy owl: ;
                  rdfs:label "prior version"@en ,
                             "version précédente"@fr ;
-                 prov:wasInfluencedBy "FAIR principle: I2" ,
-                                      "MIRO guidelines: A.5" .
+                 prov:wasInfluencedBy fair:I2 ,
+                                      mod:MIRO-Guideline-A.5 .
 
 
 ###  http://www.w3.org/2002/07/owl#backwardCompatibleWith
@@ -487,8 +490,9 @@ owl:backwardCompatibleWith rdf:type owl:AnnotationProperty ;
                            rdfs:isDefinedBy owl: ;
                            rdfs:label "backward compatible"@en ,
                                       "rétrocompatible"@fr ;
-                           prov:wasInfluencedBy "FAIR principle: I2" ,
-                                                "MIRO guidelines: E.8,E.10" .
+                           prov:wasInfluencedBy fair:I2 ,
+                                                mod:MIRO-Guideline-E.10 ,
+                                                mod:MIRO-Guideline-E.8 .
 
 
 ###  http://www.w3.org/2002/07/owl#deprecated
@@ -505,7 +509,7 @@ owl:deprecated rdf:type owl:AnnotationProperty ;
                rdfs:isDefinedBy owl: ;
                rdfs:label "deprecated"@en ,
                           "obsolète"@fr ;
-               prov:wasInfluencedBy "FAIR principle: A2" .
+               prov:wasInfluencedBy fair:A2 .
 
 
 ###  http://www.w3.org/2002/07/owl#imports
@@ -520,8 +524,8 @@ owl:imports rdf:type owl:AnnotationProperty ;
             rdfs:isDefinedBy owl: ;
             rdfs:label "importe"@fr ,
                        "imports"@en ;
-            prov:wasInfluencedBy "FAIR principle: I2" ,
-                                 "MIRO guidelines: E.4" .
+            prov:wasInfluencedBy fair:I2 ,
+                                 mod:MIRO-Guideline-E.4 .
 
 
 ###  http://www.w3.org/2002/07/owl#incompatibleWith
@@ -536,7 +540,7 @@ owl:incompatibleWith rdf:type owl:AnnotationProperty ;
                      rdfs:isDefinedBy owl: ;
                      rdfs:label "incomaptible"@fr ,
                                 "incompatible"@en ;
-                     prov:wasInfluencedBy "FAIR principle: I2" .
+                     prov:wasInfluencedBy fair:I2 .
 
 
 ###  http://www.w3.org/2002/07/owl#versionIRI
@@ -552,9 +556,9 @@ owl:versionIRI rdf:type owl:AnnotationProperty ;
                rdfs:isDefinedBy owl: ;
                rdfs:label "IRI de la version"@fr ,
                           "version IRI"@en ;
-               prov:wasInfluencedBy "FAIR principle: F1" ,
-                                    "FAIRsFAIR profile: MANDATORY" ,
-                                    "MIRO guidelines: A.4" .
+               prov:wasInfluencedBy fair:F1 ,
+                                    mod:FAIRsFAIR-Profile-MANDATORY ,
+                                    mod:MIRO-Guideline-A.4 .
 
 
 ###  http://www.w3.org/2002/07/owl#versionInfo
@@ -570,8 +574,8 @@ owl:versionInfo rdf:type owl:AnnotationProperty ;
                 rdfs:isDefinedBy owl: ;
                 rdfs:label "information de version"@fr ,
                            "version information"@en ;
-                prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                     "MIRO guidelines: A.1" .
+                prov:wasInfluencedBy fair:R1.2 ,
+                                     mod:MIRO-Guideline-A.1 .
 
 
 ###  http://www.w3.org/2004/02/skos/core#hiddenLabel
@@ -590,8 +594,8 @@ skos:hiddenLabel rdf:type rdfs:Property ,
                  rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
                  rdfs:label "hidden label"@en ,
                             "nom caché"@fr ;
-                 prov:wasInfluencedBy "FAIR principle: F2" ,
-                                      "MIRO guidelines: A.1" .
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:MIRO-Guideline-A.1 .
 
 
 ###  http://www.w3.org/2004/02/skos/core#historyNote
@@ -617,7 +621,7 @@ schema:associatedMedia rdf:type owl:AnnotationProperty ;
                        rdfs:isDefinedBy <http://schema.org/> ;
                        rdfs:label "associated media"@en ,
                                   "média associé"@fr ;
-                       prov:wasInfluencedBy "FAIR principle: F2" ;
+                       prov:wasInfluencedBy fair:F2 ;
                        schema:domainIncludes schema:CreativeWork ,
                                              schema:HyperToc ,
                                              schema:HyperTocEntry ;
@@ -635,7 +639,7 @@ schema:award rdf:type owl:AnnotationProperty ;
              rdfs:isDefinedBy <http://schema.org/> ;
              rdfs:label "award"@en ,
                         "prix"@fr ;
-             prov:wasInfluencedBy "FAIR principle: F2" ;
+             prov:wasInfluencedBy fair:F2 ;
              schema:domainIncludes schema:CreativeWork ,
                                    schema:Organization ,
                                    schema:Person ,
@@ -659,7 +663,7 @@ schema:funding rdf:type owl:AnnotationProperty ;
                rdfs:isDefinedBy <http://schema.org/> ;
                rdfs:label "financement"@fr ,
                           "funding"@en ;
-               prov:wasInfluencedBy "FAIR principle: R1.2" .
+               prov:wasInfluencedBy fair:R1.2 .
 
 
 ###  https://schema.org/inverseOf
@@ -685,7 +689,7 @@ schema:translator rdf:type owl:AnnotationProperty ;
                   rdfs:isDefinedBy <http://schema.org/> ;
                   rdfs:label "traducteur"@fr ,
                              "translator"@en ;
-                  prov:wasInfluencedBy "FAIR principle: F2" ;
+                  prov:wasInfluencedBy fair:F2 ;
                   schema:domainIncludes schema:CreativeWork ,
                                         schema:Event ;
                   schema:rangeIncludes schema:Organization ,
@@ -704,7 +708,7 @@ vann:changes rdf:type owl:AnnotationProperty ;
              rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
              rdfs:label "changements"@fr ,
                         "changes"@en ;
-             prov:wasInfluencedBy "FAIR principle: R1.2" .
+             prov:wasInfluencedBy fair:R1.2 .
 
 
 ###  https://vocab.org/vann/example
@@ -719,8 +723,8 @@ vann:example rdf:type owl:AnnotationProperty ;
              rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
              rdfs:label "example"@en ,
                         "exemple"@fr ;
-             prov:wasInfluencedBy "FAIR principle: F2" ,
-                                  "MIRO guidelines: G.3" .
+             prov:wasInfluencedBy fair:F2 ,
+                                  mod:MIRO-Guideline-G.3 .
 
 
 ###  https://vocab.org/vann/preferredNamespacePrefix
@@ -734,8 +738,8 @@ vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty ;
                               rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
                               rdfs:label "preferred namespace prefix"@en ,
                                          "préfixe d'espace de nom préféré"@fr ;
-                              prov:wasInfluencedBy "FAIR principle: F2" ,
-                                                   "MIRO guidelines: E.11" .
+                              prov:wasInfluencedBy fair:F2 ,
+                                                   mod:MIRO-Guideline-E.11 .
 
 
 ###  https://vocab.org/vann/preferredNamespaceUri
@@ -749,8 +753,8 @@ vann:preferredNamespaceUri rdf:type owl:AnnotationProperty ;
                            rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
                            rdfs:label "URI préféré d'espace de nom"@fr ,
                                       "preferred namespace URI"@en ;
-                           prov:wasInfluencedBy "FAIR principle: F2" ,
-                                                "MIRO guidelines: E.5" .
+                           prov:wasInfluencedBy fair:F2 ,
+                                                mod:MIRO-Guideline-E.5 .
 
 
 ###  https://w3id.org/mod#vocabularyUsed
@@ -794,7 +798,7 @@ cc:morePermissions rdf:type owl:DatatypeProperty ,
                    rdfs:isDefinedBy cc: ;
                    rdfs:label "droits d'accès détaillés"@fr ,
                               "more permissions"@en ;
-                   prov:wasInfluencedBy "FAIR principle: R1.1" .
+                   prov:wasInfluencedBy fair:R1.1 .
 
 
 ###  http://creativecommons.org/ns#useGuidelines
@@ -813,7 +817,7 @@ cc:useGuidelines rdf:type owl:DatatypeProperty ,
                  rdfs:isDefinedBy cc: ;
                  rdfs:label "guide d'utilisation"@fr ,
                             "use guidelines"@en ;
-                 prov:wasInfluencedBy "FAIR principle: R1.1" .
+                 prov:wasInfluencedBy fair:R1.1 .
 
 
 ###  http://kannel.open.ac.uk/ontology#disagreesWith
@@ -849,8 +853,8 @@ dcterms:hasFormat rdf:type owl:AnnotationProperty ,
                   rdfs:isDefinedBy dcterms: ;
                   rdfs:label "a pour format"@fr ,
                              "has format"@en ;
-                  prov:wasInfluencedBy "FAIR principle: I1" ,
-                                       "FAIRsFAIR profile: RECOMMENDED" .
+                  prov:wasInfluencedBy fair:I1 ,
+                                       mod:FAIRsFAIR-Profile-RECOMMENDED .
 
 
 ###  http://purl.org/dc/terms/hasPart
@@ -867,7 +871,7 @@ dcterms:hasPart rdf:type owl:AnnotationProperty ,
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "a pour partie (vue)"@fr ,
                            "has part (has view)"@en ;
-                prov:wasInfluencedBy "FAIR principle: F2" .
+                prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://purl.org/dc/terms/isFormatOf
@@ -883,7 +887,7 @@ dcterms:isFormatOf rdf:type owl:AnnotationProperty ,
                    rdfs:isDefinedBy dcterms: ;
                    rdfs:label "est le format de"@fr ,
                               "is format of"@en ;
-                   prov:wasInfluencedBy "FAIR principle: I1" .
+                   prov:wasInfluencedBy fair:I1 .
 
 
 ###  http://purl.org/dc/terms/isPartOf
@@ -900,7 +904,7 @@ dcterms:isPartOf rdf:type owl:AnnotationProperty ,
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "est partie (une vue) de"@fr ,
                             "is part of (view of)"@en ;
-                 prov:wasInfluencedBy "FAIR principle: F2" .
+                 prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://purl.org/dc/terms/isReferencedBy
@@ -917,7 +921,7 @@ dcterms:isReferencedBy rdf:type owl:AnnotationProperty ,
                        rdfs:isDefinedBy dcterms: ;
                        rdfs:label "est référencé par" ,
                                   "is referenced by"@en ;
-                       prov:wasInfluencedBy "FAIR principle: F2" .
+                       prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://purl.org/dc/terms/source
@@ -934,8 +938,8 @@ dcterms:source rdf:type owl:AnnotationProperty ,
                rdfs:isDefinedBy dcterms: ;
                rdfs:label "source"@en ,
                           "source"@fr ;
-               prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                    "MIRO guidelines: D.2" .
+               prov:wasInfluencedBy fair:R1.2 ,
+                                    mod:MIRO-Guideline-D.2 .
 
 
 ###  http://purl.org/pav/contributedBy
@@ -954,9 +958,9 @@ pav:createdWith rdf:type owl:ObjectProperty ;
                 rdfs:isDefinedBy pav: ;
                 rdfs:label "created with"@en ,
                            "crée avec"@fr ;
-                prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                     "FAIRsFAIR profile: OPTIONAL" ,
-                                     "MIRO guidelines: E.2" .
+                prov:wasInfluencedBy fair:R1.2 ,
+                                     mod:FAIRsFAIR-Profile-OPTIONAL ,
+                                     mod:MIRO-Guideline-E.2 .
 
 
 ###  http://purl.org/pav/curatedBy
@@ -975,8 +979,8 @@ pav:curatedBy rdf:type owl:ObjectProperty ;
                          "curator"@en ;
               rdfs:seeAlso pav:createdBy ,
                            pav:curatedOn ;
-              prov:wasInfluencedBy "FAIR principle: F2" ,
-                                   "MIRO guidelines: C.2" .
+              prov:wasInfluencedBy fair:F2 ,
+                                   mod:MIRO-Guideline-C.2 .
 
 
 ###  http://purl.org/pav/curates
@@ -997,7 +1001,7 @@ void:classPartition rdf:type owl:AnnotationProperty ,
                     rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                     rdfs:label "class partition"@en ,
                                "partition des classes"@fr ;
-                    prov:wasInfluencedBy "FAIR principle: F2" .
+                    prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://rdfs.org/ns/void#openSearchDescription
@@ -1013,7 +1017,7 @@ void:openSearchDescription rdf:type owl:ObjectProperty ;
                            rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                            rdfs:label "free-text search endpoint"@en ,
                                       "service de requêtage en texte libre"@fr ;
-                           prov:wasInfluencedBy "FAIR principle: F2" .
+                           prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://rdfs.org/ns/void#propertyPartition
@@ -1030,7 +1034,7 @@ void:propertyPartition rdf:type owl:AnnotationProperty ,
                        rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                        rdfs:label "partition des propriétés"@fr ,
                                   "property partition"@en ;
-                       prov:wasInfluencedBy "FAIR principle: F2" .
+                       prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://rdfs.org/ns/void#rootResource
@@ -1045,7 +1049,7 @@ void:rootResource rdf:type owl:ObjectProperty ;
                   rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                   rdfs:label "ressource racine"@fr ,
                              "root resource"@en ;
-                  prov:wasInfluencedBy "FAIR principle: F2" .
+                  prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://usefulinc.com/ns/doap#repository
@@ -1061,8 +1065,8 @@ doap:repository rdf:type owl:ObjectProperty ;
                 rdfs:isDefinedBy doap: ;
                 rdfs:label "entrepôt"@fr ,
                            "repository"@en ;
-                prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                     "MIRO guidelines: A.5" .
+                prov:wasInfluencedBy fair:R1.2 ,
+                                     mod:MIRO-Guideline-A.5 .
 
 
 ###  http://www.w3.org/2000/01/rdf-schema#member
@@ -1097,9 +1101,9 @@ dcat:accessURL rdf:type owl:DatatypeProperty ,
                rdfs:label "URL d'accès"@fr ,
                           "access URL"@en ;
                skos:scopeNote "If the distribution(s) are accessible only through a landing page (i.e. direct download URLs are not known), then the landing page link should be duplicated as accessURL on a distribution."@en ;
-               prov:wasInfluencedBy "FAIR principle: F2" ,
-                                    "FAIRsFAIR profile: MANDATORY" ,
-                                    "MIRO guidelines: A.4" .
+               prov:wasInfluencedBy fair:F2 ,
+                                    mod:FAIRsFAIR-Profile-MANDATORY ,
+                                    mod:MIRO-Guideline-A.4 .
 
 
 ###  http://www.w3.org/ns/dcat#catalog
@@ -1130,9 +1134,9 @@ dcat:contactPoint rdf:type owl:ObjectProperty ;
                   rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                   rdfs:label "contact"@fr ,
                              "contact point"@en ;
-                  prov:wasInfluencedBy "FAIR principle: F2" ,
-                                       "FAIRsFAIR profile: MANDATORY" ,
-                                       "MIRO guidelines: A.2" .
+                  prov:wasInfluencedBy fair:F2 ,
+                                       mod:FAIRsFAIR-Profile-MANDATORY ,
+                                       mod:MIRO-Guideline-A.2 .
 
 
 ###  http://www.w3.org/ns/dcat#dataset
@@ -1180,8 +1184,8 @@ dcat:downloadURL rdf:type owl:DatatypeProperty ,
                  rdfs:label "URL de téléchargement"@fr ,
                             "download URL"@en ;
                  skos:scopeNote "dcat:downloadURL SHOULD be used for the address at which this distribution is available directly, typically through a HTTP Get request."@en ;
-                 prov:wasInfluencedBy "FAIR principle: F2" ,
-                                      "FAIRsFAIR profile: RECOMMENDED" .
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:FAIRsFAIR-Profile-RECOMMENDED .
 
 
 ###  http://www.w3.org/ns/dcat#landingPage
@@ -1198,9 +1202,10 @@ dcat:landingPage rdf:type owl:ObjectProperty ;
                  rdfs:label "documentation"@en ,
                             "documentation"@fr ;
                  skos:scopeNote "If the distribution(s) are accessible only through a landing page (i.e. direct download URLs are not known), then the landing page link should be duplicated as accessURL on a distribution."@en ;
-                 prov:wasInfluencedBy "FAIR principle: F2" ,
-                                      "FAIRsFAIR profile: MANDATORY" ,
-                                      "MIRO guidelines: C.3, F.1" .
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:FAIRsFAIR-Profile-MANDATORY ,
+                                      mod:MIRO-Guideline-C.3 ,
+                                      mod:MIRO-Guideline-F.1 .
 
 
 ###  http://www.w3.org/ns/dcat#qualifiedRelation
@@ -1280,7 +1285,7 @@ odrl:hasPolicy rdf:type owl:ObjectProperty ;
                rdfs:isDefinedBy odrl: ;
                rdfs:label "politique de la cible"@fr ,
                           "target policy"@en ;
-               prov:wasInfluencedBy "FAIR principle: R1.1" .
+               prov:wasInfluencedBy fair:R1.1 .
 
 
 ###  http://www.w3.org/ns/prov#qualifiedAttribution
@@ -1323,9 +1328,13 @@ prov:wasGeneratedBy rdf:type owl:ObjectProperty ;
                     rdfs:label "a été généré par"@fr ,
                                "was generated by"@en ;
                     prov:inverse prov:generated ;
-                    prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                         "FAIRsFAIR profile: OPTIONAL" ,
-                                         "MIRO guidelines: D.1" .
+                    prov:wasInfluencedBy fair:R1.2 ,
+                                         mod:FAIRsFAIR-Profile-OPTIONAL ,
+                                         mod:MIRO-Guideline-D.1 .
+
+
+###  http://www.w3.org/ns/prov#wasInfluencedBy
+prov:wasInfluencedBy rdf:type owl:ObjectProperty .
 
 
 ###  http://www.w3.org/ns/prov#wasinvalidatedBy
@@ -1342,7 +1351,7 @@ prov:wasinvalidatedBy rdf:type owl:ObjectProperty ;
                       rdfs:label "a été invalidé par"@fr ,
                                  "was invalidated by"@en ;
                       prov:inverse prov:invalidated ;
-                      prov:wasInfluencedBy "FAIR principle: R1.2" .
+                      prov:wasInfluencedBy fair:R1.2 .
 
 
 ###  http://www.w3.org/ns/sparql-service-description#endpoint
@@ -1358,7 +1367,7 @@ sd:endpoint rdf:type owl:InverseFunctionalProperty ,
             rdfs:isDefinedBy <ttp://www.w3.org/ns/sparql-service-description> ;
             rdfs:label "SPARQL endpoint"@en ,
                        "point de requêtage SPARQL"@fr ;
-            prov:wasInfluencedBy "FAIR principle: A1" .
+            prov:wasInfluencedBy fair:A1 .
 
 
 ###  http://xmlns.com/foaf/0.1/depiction
@@ -1375,7 +1384,7 @@ foaf:depiction rdf:type owl:ObjectProperty ;
                rdfs:isDefinedBy foaf: ;
                rdfs:label "depiction"@en ,
                           "représentation"@fr ;
-               prov:wasInfluencedBy "FAIR principle: F2" .
+               prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://xmlns.com/foaf/0.1/depicts
@@ -1396,7 +1405,7 @@ foaf:fundedBy rdf:type owl:ObjectProperty ;
               rdfs:isDefinedBy foaf: ;
               rdfs:label "financé ou sponsorisé par"@fr ,
                          "funded or sponsored by"@en ;
-              prov:wasInfluencedBy "FAIR principle: R1.2" .
+              prov:wasInfluencedBy fair:R1.2 .
 
 
 ###  http://xmlns.com/foaf/0.1/homepage
@@ -1416,8 +1425,8 @@ foaf:homepage rdf:type owl:InverseFunctionalProperty ,
               rdfs:isDefinedBy foaf: ;
               rdfs:label "homepage"@en ,
                          "page web"@fr ;
-              prov:wasInfluencedBy "FAIR principle: F2" ,
-                                   "MIRO guidelines: C.3" .
+              prov:wasInfluencedBy fair:F2 ,
+                                   mod:MIRO-Guideline-C.3 .
 
 
 ###  http://xmlns.com/foaf/0.1/isPrimaryTopicOf
@@ -1439,7 +1448,7 @@ foaf:logo rdf:type owl:InverseFunctionalProperty ,
           rdfs:isDefinedBy foaf: ;
           rdfs:label "logo"@en ,
                      "logo"@fr ;
-          prov:wasInfluencedBy "FAIR principle: F2" .
+          prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://xmlns.com/foaf/0.1/page
@@ -1459,7 +1468,7 @@ foaf:primaryTopic rdf:type owl:FunctionalProperty ,
                   rdfs:isDefinedBy foaf: ;
                   rdfs:label "classes principales"@fr ,
                              "key classes"@en ;
-                  prov:wasInfluencedBy "FAIR principle: F2" .
+                  prov:wasInfluencedBy fair:F2 .
 
 
 ###  https://w3id.org/mod#analytics
@@ -1474,8 +1483,8 @@ mod:analytics rdf:type owl:ObjectProperty ;
               rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "analytics"@en ,
                          "analytique"@fr ;
-              prov:wasInfluencedBy "FAIR principle: F2" ,
-                                   "MIRO guidelines: G.2" .
+              prov:wasInfluencedBy fair:F2 ,
+                                   mod:MIRO-Guideline-G.2 .
 
 
 ###  https://w3id.org/mod#comesFromTheSameDomain
@@ -1491,8 +1500,8 @@ mod:comesFromTheSameDomain rdf:type owl:ObjectProperty ,
                            rdfs:label "comes from the same domain"@en ,
                                       "vient du même domaine"@fr ;
                            skos:historyNote "This property had been originally defined by DOOR metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-                           prov:wasInfluencedBy "FAIR principle: I2" ,
-                                                "MIRO guidelines: B.2" .
+                           prov:wasInfluencedBy fair:I2 ,
+                                                mod:MIRO-Guideline-B.2 .
 
 
 ###  https://w3id.org/mod#conformsToKnowledgeRepresentationParadigm
@@ -1507,9 +1516,9 @@ mod:conformsToKnowledgeRepresentationParadigm rdf:type owl:ObjectProperty ;
                                               rdfs:label "knowledge representation paradigm"@en ,
                                                          "paradigme de représentation des connaissances"@fr ;
                                               skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                                              prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                                                   "FAIRsFAIR profile: RECOMMENDED" ,
-                                                                   "MIRO guidelines: E.1" .
+                                              prov:wasInfluencedBy fair:R1.2 ,
+                                                                   mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                                                   mod:MIRO-Guideline-E.1 .
 
 
 ###  https://w3id.org/mod#designedForTask
@@ -1523,8 +1532,8 @@ mod:designedForTask rdf:type owl:ObjectProperty ;
                     rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                     rdfs:label "concou pour la tâche"@fr ,
                                "designed for task"@en ;
-                    prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                         "MIRO guidelines: B.1" .
+                    prov:wasInfluencedBy fair:R1.2 ,
+                                         mod:MIRO-Guideline-B.1 .
 
 
 ###  https://w3id.org/mod#endorsedBy
@@ -1541,8 +1550,8 @@ mod:endorsedBy rdf:type owl:DatatypeProperty ,
                rdfs:label "approuvé par"@fr ,
                           "endorsed by"@en ;
                skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-               prov:wasInfluencedBy "FAIR principle: I3" ,
-                                    "MIRO guidelines: G.4" .
+               prov:wasInfluencedBy fair:I3 ,
+                                    mod:MIRO-Guideline-G.4 .
 
 
 ###  https://w3id.org/mod#fairAssessment
@@ -1557,8 +1566,9 @@ mod:fairAssessment rdf:type owl:DatatypeProperty ,
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "FAIR assessment"@en ,
                               "evaluation du niveau de FAIRness"@fr ;
-                   prov:wasInfluencedBy "FAIR principle: F2,I2" ,
-                                        "MIRO guidelines: G.2" .
+                   prov:wasInfluencedBy fair:F2 ,
+                                        fair:I2 ,
+                                        mod:MIRO-Guideline-G.2 .
 
 
 ###  https://w3id.org/mod#generalizes
@@ -1573,7 +1583,7 @@ mod:generalizes rdf:type owl:ObjectProperty ;
                 rdfs:label "generalizes"@en ,
                            "généralise"@fr ;
                 skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-                prov:wasInfluencedBy "FAIR principle: I2" .
+                prov:wasInfluencedBy fair:I2 .
 
 
 ###  https://w3id.org/mod#group
@@ -1588,7 +1598,7 @@ mod:group rdf:type owl:ObjectProperty ;
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "group"@en ,
                      "groupe"@fr ;
-          prov:wasInfluencedBy "FAIR principle: R1.3" .
+          prov:wasInfluencedBy fair:R1.3 .
 
 
 ###  https://w3id.org/mod#hasDisjunctionsWith
@@ -1602,8 +1612,8 @@ mod:hasDisjunctionsWith rdf:type owl:ObjectProperty ;
                         rdfs:label "a des disjopnctions avec"@fr ,
                                    "has disjunctions with"@en ;
                         skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-                        prov:wasInfluencedBy "FAIR principle: I2" ,
-                                             "MIRO guidelines: E.4" .
+                        prov:wasInfluencedBy fair:I2 ,
+                                             mod:MIRO-Guideline-E.4 .
 
 
 ###  https://w3id.org/mod#hasDisparateModelling
@@ -1618,8 +1628,8 @@ mod:hasDisparateModelling rdf:type owl:ObjectProperty ;
                           rdfs:label "différences de modélisation avec"@fr ,
                                      "disparate modelling with"@en ;
                           skos:historyNote "This property had been originally defined by DOOR metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-                          prov:wasInfluencedBy "FAIR principle: I2" ,
-                                               "MIRO guidelines: B.2" .
+                          prov:wasInfluencedBy fair:I2 ,
+                                               mod:MIRO-Guideline-B.2 .
 
 
 ###  https://w3id.org/mod#hasEquivalencesWith
@@ -1633,8 +1643,8 @@ mod:hasEquivalencesWith rdf:type owl:ObjectProperty ;
                         rdfs:label "a des équivalences avec"@fr ,
                                    "has equivalences with"@en ;
                         skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-                        prov:wasInfluencedBy "FAIR principle: I2" ,
-                                             "MIRO guidelines: E.4" .
+                        prov:wasInfluencedBy fair:I2 ,
+                                             mod:MIRO-Guideline-E.4 .
 
 
 ###  https://w3id.org/mod#hasEvaluation
@@ -1648,8 +1658,8 @@ mod:hasEvaluation rdf:type owl:ObjectProperty ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "evaluation"@en ,
                              "évaluation"@fr ;
-                  prov:wasInfluencedBy "FAIR principle: F2" ,
-                                       "MIRO guidelines: G.2" .
+                  prov:wasInfluencedBy fair:F2 ,
+                                       mod:MIRO-Guideline-G.2 .
 
 
 ###  https://w3id.org/mod#metadataVoc
@@ -1666,8 +1676,9 @@ mod:metadataVoc rdf:type owl:DatatypeProperty ,
                 rdfs:label "metadata vocabulary used"@en ,
                            "vocabulaires de métadonnées utilisés"@fr ;
                 skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-                prov:wasInfluencedBy "FAIR principle: I2" ,
-                                     "MIRO guidelines: E.4,E9" .
+                prov:wasInfluencedBy fair:I2 ,
+                                     mod:MIRO-Guideline-E.4 ,
+                                     mod:MIRO-Guideline-E.9 .
 
 
 ###  https://w3id.org/mod#reliesOn
@@ -1682,7 +1693,7 @@ mod:reliesOn rdf:type owl:ObjectProperty ;
              rdfs:label "relies on or reuses"@en ,
                         "se repose sur ou réutilise"@fr ;
              skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-             prov:wasInfluencedBy "FAIR principle: I2" .
+             prov:wasInfluencedBy fair:I2 .
 
 
 ###  https://w3id.org/mod#semanticArtefactRelation
@@ -1697,8 +1708,8 @@ mod:semanticArtefactRelation rdf:type owl:ObjectProperty ;
                              rdfs:isDefinedBy <https://w3id.org/mod/2.0> ;
                              rdfs:label "generally related to"@en ,
                                         "relation générale avec"@fr ;
-                             prov:wasInfluencedBy "FAIR principle: I2" ,
-                                                  "FAIRsFAIR profile: OPTIONAL" .
+                             prov:wasInfluencedBy fair:I2 ,
+                                                  mod:FAIRsFAIR-Profile-OPTIONAL .
 
 
 ###  https://w3id.org/mod#similar
@@ -1712,8 +1723,8 @@ mod:similar rdf:type owl:ObjectProperty ;
             rdfs:label "similaire à"@fr ,
                        "similar to"@en ;
             skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-            prov:wasInfluencedBy "FAIR principle: I2" ,
-                                 "MIRO guidelines: B.2" .
+            prov:wasInfluencedBy fair:I2 ,
+                                 mod:MIRO-Guideline-B.2 .
 
 
 ###  https://w3id.org/mod#specializes
@@ -1727,7 +1738,7 @@ mod:specializes rdf:type owl:ObjectProperty ;
                 rdfs:label "specializes"@en ,
                            "spécialise"@fr ;
                 skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-                prov:wasInfluencedBy "FAIR principle: I2" .
+                prov:wasInfluencedBy fair:I2 .
 
 
 ###  https://w3id.org/mod#toDoList
@@ -1743,7 +1754,7 @@ mod:toDoList rdf:type owl:ObjectProperty ;
              rdfs:label "liste des choses à faire"@fr ,
                         "to-do list"@en ;
              skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-             prov:wasInfluencedBy "FAIR principle: F2" .
+             prov:wasInfluencedBy fair:F2 .
 
 
 ###  https://w3id.org/mod#usedBy
@@ -1757,7 +1768,7 @@ mod:usedBy rdf:type owl:ObjectProperty ;
            rdfs:label "used by"@en ,
                       "utilisé par"@fr ;
            skos:historyNote "This property had been originally defined by VOAF metadata vocabulary. Now, it has been adopted and redefined in the MOD namespace."@en ;
-           prov:wasInfluencedBy "FAIR principle: I2" .
+           prov:wasInfluencedBy fair:I2 .
 
 
 ###  https://w3id.org/mod#usedEngineeringMethodology
@@ -1772,9 +1783,9 @@ mod:usedEngineeringMethodology rdf:type owl:ObjectProperty ;
                                rdfs:label "engineering methodology"@en ,
                                           "méthodologie de développement"@fr ;
                                skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                               prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                                    "FAIRsFAIR profile: RECOMMENDED" ,
-                                                    "MIRO guidelines: A.6" .
+                               prov:wasInfluencedBy fair:R1.2 ,
+                                                    mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                                    mod:MIRO-Guideline-A.6 .
 
 
 ###  https://w3id.org/mod#usedInProject
@@ -1789,8 +1800,9 @@ mod:usedInProject rdf:type owl:ObjectProperty ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "used in project"@en ,
                              "utilisé dans le projet"@fr ;
-                  prov:wasInfluencedBy "FAIR principle: I3" ,
-                                       "MIRO guidelines: B.3,G.5" .
+                  prov:wasInfluencedBy fair:I3 ,
+                                       mod:MIRO-Guideline-B.3 ,
+                                       mod:MIRO-Guideline-G.5 .
 
 
 #################################################################
@@ -1816,8 +1828,8 @@ dcterms:alternative rdf:type owl:AnnotationProperty ,
                     rdfs:isDefinedBy dcterms: ;
                     rdfs:label "alternative name"@en ,
                                "nom alternatif"@fr ;
-                    prov:wasInfluencedBy "FAIR principle: F2" ,
-                                         "MIRO guidelines: A.1" .
+                    prov:wasInfluencedBy fair:F2 ,
+                                         mod:MIRO-Guideline-A.1 .
 
 
 ###  http://purl.org/dc/terms/bibliographicCitation
@@ -1835,8 +1847,8 @@ dcterms:bibliographicCitation rdf:type owl:AnnotationProperty ,
                               rdfs:isDefinedBy dcterms: ;
                               rdfs:label "bibliographic reference"@en ,
                                          "référence bibliographique" ;
-                              prov:wasInfluencedBy "FAIR principle: F2" ,
-                                                   "FAIRsFAIR profile: OPTIONAL" .
+                              prov:wasInfluencedBy fair:F2 ,
+                                                   mod:FAIRsFAIR-Profile-OPTIONAL .
 
 
 ###  http://purl.org/dc/terms/created
@@ -1856,8 +1868,8 @@ dcterms:created rdf:type owl:AnnotationProperty ,
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "creation date"@en ,
                            "date de création"@fr ;
-                prov:wasInfluencedBy "FAIR principle: F2" ,
-                                     "FAIRsFAIR profile: MANDATORY" .
+                prov:wasInfluencedBy fair:F2 ,
+                                     mod:FAIRsFAIR-Profile-MANDATORY .
 
 
 ###  http://purl.org/dc/terms/dateSubmitted
@@ -1875,7 +1887,7 @@ dcterms:dateSubmitted rdf:type owl:AnnotationProperty ,
                       rdfs:isDefinedBy dcterms: ;
                       rdfs:label "date de soumission"@fr ,
                                  "submission date"@en ;
-                      prov:wasInfluencedBy "FAIR principle: F2" .
+                      prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://purl.org/dc/terms/identifier
@@ -1892,8 +1904,9 @@ dcterms:identifier rdf:type owl:AnnotationProperty ,
                    rdfs:isDefinedBy dcterms: ;
                    rdfs:label "autre identifiant"@fr ,
                               "other identifier"@en ;
-                   prov:wasInfluencedBy "FAIR principle: F1,A1" ,
-                                        "FAIRsFAIR profile: MANDATORY" .
+                   prov:wasInfluencedBy fair:A1 ,
+                                        fair:F1 ,
+                                        mod:FAIRsFAIR-Profile-MANDATORY .
 
 
 ###  http://purl.org/dc/terms/modified
@@ -1912,8 +1925,8 @@ dcterms:modified rdf:type owl:AnnotationProperty ,
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "date de modification"@fr ,
                             "modification date"@en ;
-                 prov:wasInfluencedBy "FAIR principle: F2" ,
-                                      "FAIRsFAIR profile: MANDATORY" .
+                 prov:wasInfluencedBy fair:F2 ,
+                                      mod:FAIRsFAIR-Profile-MANDATORY .
 
 
 ###  http://purl.org/dc/terms/subject
@@ -1928,9 +1941,9 @@ dcterms:subject rdf:type owl:DatatypeProperty ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "subject"@en ,
                            "sujet"@fr ;
-                prov:wasInfluencedBy "FAIR principle: F2" ,
-                                     "FAIRsFAIR profile: MANDATORY" ,
-                                     "MIRO guidelines: C.1" .
+                prov:wasInfluencedBy fair:F2 ,
+                                     mod:FAIRsFAIR-Profile-MANDATORY ,
+                                     mod:MIRO-Guideline-C.1 .
 
 
 ###  http://purl.org/dc/terms/title
@@ -1948,9 +1961,9 @@ dcterms:title rdf:type owl:AnnotationProperty ,
               rdfs:isDefinedBy dcterms: ;
               rdfs:label "name"@en ,
                          "nom"@fr ;
-              prov:wasInfluencedBy "FAIR principle: F2" ,
-                                   "FAIRsFAIR profile: MANDATORY" ,
-                                   "MIRO guidelines: A.1" .
+              prov:wasInfluencedBy fair:F2 ,
+                                   mod:FAIRsFAIR-Profile-MANDATORY ,
+                                   mod:MIRO-Guideline-A.1 .
 
 
 ###  http://purl.org/dc/terms/valid
@@ -1967,7 +1980,7 @@ dcterms:valid rdf:type owl:AnnotationProperty ,
               rdfs:isDefinedBy dcterms: ;
               rdfs:label "date de validité"@fr ,
                          "validity date"@en ;
-              prov:wasInfluencedBy "FAIR principle: F2" .
+              prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://purl.org/pav/contributedOn
@@ -1991,7 +2004,7 @@ pav:curatedOn rdf:type owl:DatatypeProperty ;
               rdfs:label "curation date"@en ,
                          "date de contrôle de qualité"@fr ;
               rdfs:seeAlso pav:curatedBy ;
-              prov:wasInfluencedBy "FAIR principle: F2" .
+              prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://rdfs.org/ns/void#exampleResource
@@ -2006,8 +2019,8 @@ void:exampleResource rdf:type owl:DatatypeProperty ;
                      rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                      rdfs:label "example de resource"@en ,
                                 "exemple de resource"@fr ;
-                     prov:wasInfluencedBy "FAIR principle: F2" ,
-                                          "MIRO guidelines: E.6" .
+                     prov:wasInfluencedBy fair:F2 ,
+                                          mod:MIRO-Guideline-E.6 .
 
 
 ###  http://rdfs.org/ns/void#uriLookupEndpoint
@@ -2023,7 +2036,7 @@ void:uriLookupEndpoint rdf:type owl:DatatypeProperty ;
                        rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                        rdfs:label "URI lookup endpoint"@en ,
                                   "service de requêtage des URI"@fr ;
-                       prov:wasInfluencedBy "FAIR principle: F2" .
+                       prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://www.w3.org/ns/dcat#byteSize
@@ -2038,9 +2051,9 @@ dcat:byteSize rdf:type owl:DatatypeProperty ;
               rdfs:label "byte size"@en ,
                          "taille en octets"@fr ;
               skos:scopeNote "The size in bytes can be approximated when the precise size is not known. The literal value of dcat:byteSize should by typed as xsd:decimal."@en ;
-              prov:wasInfluencedBy "FAIR principle: F2" ,
-                                   "FAIRsFAIR profile: OPTIONAL" ,
-                                   "MIRO guidelines: E.3" .
+              prov:wasInfluencedBy fair:F2 ,
+                                   mod:FAIRsFAIR-Profile-OPTIONAL ,
+                                   mod:MIRO-Guideline-E.3 .
 
 
 ###  http://www.w3.org/ns/dcat#keyword
@@ -2056,9 +2069,9 @@ dcat:keyword rdf:type owl:DatatypeProperty ;
              rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
              rdfs:label "keyword"@en ,
                         "motclé"@fr ;
-             prov:wasInfluencedBy "FAIR principle: F2" ,
-                                  "FAIRsFAIR profile: MANDATORY" ,
-                                  "MIRO guidelines: C.1" .
+             prov:wasInfluencedBy fair:F2 ,
+                                  mod:FAIRsFAIR-Profile-MANDATORY ,
+                                  mod:MIRO-Guideline-C.1 .
 
 
 ###  https://w3id.org/mod#URI
@@ -2073,9 +2086,9 @@ mod:URI rdf:type owl:DatatypeProperty ;
         rdfs:label "URI"@en ,
                    "URI"@fr ;
         skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-        prov:wasInfluencedBy "FAIR principle: F1" ,
-                             "FAIRsFAIR profile: OPTIONAL" ,
-                             "MIRO guidelines: A.4" .
+        prov:wasInfluencedBy fair:F1 ,
+                             mod:FAIRsFAIR-Profile-OPTIONAL ,
+                             mod:MIRO-Guideline-A.4 .
 
 
 ###  https://w3id.org/mod#acronym
@@ -2093,9 +2106,9 @@ mod:acronym rdf:type owl:AnnotationProperty ,
                        "acronyme"@fr ,
                        "acrónimo"@es ;
             skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-            prov:wasInfluencedBy "FAIR principle: F2" ,
-                                 "FAIRsFAIR profile: MANDATORY" ,
-                                 "MIRO guidelines: A.1" .
+            prov:wasInfluencedBy fair:F2 ,
+                                 mod:FAIRsFAIR-Profile-MANDATORY ,
+                                 mod:MIRO-Guideline-A.1 .
 
 
 ###  https://w3id.org/mod#authorProperty
@@ -2109,8 +2122,8 @@ mod:authorProperty rdf:type owl:DatatypeProperty ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "object author property"@en ,
                               "propriété d'auteur des objets"@fr ;
-                   prov:wasInfluencedBy "FAIR principle: R1" ,
-                                        "MIRO guidelines: E.7" .
+                   prov:wasInfluencedBy fair:R1 ,
+                                        mod:MIRO-Guideline-E.7 .
 
 
 ###  https://w3id.org/mod#averageChildCount
@@ -2125,7 +2138,7 @@ mod:averageChildCount rdf:type owl:DatatypeProperty ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "average number of children per class"@en ,
                                  "nombre moyen d'enfant par classe"@fr ;
-                      prov:wasInfluencedBy "FAIR principle: R1" .
+                      prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#browsingUI
@@ -2139,7 +2152,7 @@ mod:browsingUI rdf:type owl:DatatypeProperty ;
                rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "browsing user interface"@en ,
                           "interface de navigation"@fr ;
-               prov:wasInfluencedBy "FAIR principle: F2" .
+               prov:wasInfluencedBy fair:F2 .
 
 
 ###  https://w3id.org/mod#classesWithMoreThan25Children
@@ -2154,7 +2167,7 @@ mod:classesWithMoreThan25Children rdf:type owl:DatatypeProperty ;
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "nombre de classes avec plus de 25 enfants"@fr ,
                                              "number of classes with more than 25 children"@en ;
-                                  prov:wasInfluencedBy "FAIR principle: R1" .
+                                  prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#classesWithNoAuthorMetadata
@@ -2169,7 +2182,7 @@ mod:classesWithNoAuthorMetadata rdf:type owl:DatatypeProperty ;
                                 rdfs:isDefinedBy <https://w3id.org/mod> ;
                                 rdfs:label "nombre de classes sans métadonnées d'auteur"@fr ,
                                            "number of classes with no author metadata"@en ;
-                                prov:wasInfluencedBy "FAIR principle: R1" .
+                                prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#classesWithNoDateMetadata
@@ -2184,7 +2197,7 @@ mod:classesWithNoDateMetadata rdf:type owl:DatatypeProperty ;
                               rdfs:isDefinedBy <https://w3id.org/mod> ;
                               rdfs:label "nombre de classes sans métadonnées de date"@fr ,
                                          "number of classes with no date metadata"@en ;
-                              prov:wasInfluencedBy "FAIR principle: R1" .
+                              prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#classesWithNoDefinition
@@ -2199,7 +2212,7 @@ mod:classesWithNoDefinition rdf:type owl:DatatypeProperty ;
                             rdfs:isDefinedBy <https://w3id.org/mod> ;
                             rdfs:label "nombre de classes sans définition"@fr ,
                                        "number of classes with no definition"@en ;
-                            prov:wasInfluencedBy "FAIR principle: R1" .
+                            prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#classesWithNoFormalDefinition
@@ -2214,7 +2227,7 @@ mod:classesWithNoFormalDefinition rdf:type owl:DatatypeProperty ;
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "nombre de classes sans définition formelle ou logique"@fr ,
                                              "number of classes with no formal or logical definition"@en ;
-                                  prov:wasInfluencedBy "FAIR principle: R1" .
+                                  prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#classesWithNoLabel
@@ -2229,7 +2242,7 @@ mod:classesWithNoLabel rdf:type owl:DatatypeProperty ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "nombre de classes sans label"@fr ,
                                   "number of classes with no label"@en ;
-                       prov:wasInfluencedBy "FAIR principle: R1" .
+                       prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#classesWithOneChild
@@ -2244,7 +2257,7 @@ mod:classesWithOneChild rdf:type owl:DatatypeProperty ;
                         rdfs:isDefinedBy <https://w3id.org/mod> ;
                         rdfs:label "nombre de classes avec un seul enfant"@fr ,
                                    "number of classes with a single child"@en ;
-                        prov:wasInfluencedBy "FAIR principle: R1" .
+                        prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#competencyQuestion
@@ -2258,9 +2271,10 @@ mod:competencyQuestion rdf:type owl:DatatypeProperty ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "competency question"@en ,
                                   "question de compétence"@fr ;
-                       prov:wasInfluencedBy "FAIR principle: R1.2" ,
-                                            "FAIRsFAIR profile: OPTIONAL" ,
-                                            "MIRO guidelines: A.6, D.3" .
+                       prov:wasInfluencedBy fair:R1.2 ,
+                                            mod:FAIRsFAIR-Profile-OPTIONAL ,
+                                            mod:MIRO-Guideline-A.6 ,
+                                            mod:MIRO-Guideline-D.3 .
 
 
 ###  https://w3id.org/mod#createdProperty
@@ -2274,8 +2288,8 @@ mod:createdProperty rdf:type owl:DatatypeProperty ;
                     rdfs:isDefinedBy <https://w3id.org/mod> ;
                     rdfs:label "object creation date property"@en ,
                                "propriété de date de création des objets"@fr ;
-                    prov:wasInfluencedBy "FAIR principle: R1" ,
-                                         "MIRO guidelines: E.7" .
+                    prov:wasInfluencedBy fair:R1 ,
+                                         mod:MIRO-Guideline-E.7 .
 
 
 ###  https://w3id.org/mod#definitionProperty
@@ -2289,9 +2303,9 @@ mod:definitionProperty rdf:type owl:DatatypeProperty ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "object definition property"@en ,
                                   "propriété de définition des objets"@fr ;
-                       prov:wasInfluencedBy "FAIR principle: R1" ,
-                                            "FAIRsFAIR profile: RECOMMENDED" ,
-                                            "MIRO guidelines: E.7" .
+                       prov:wasInfluencedBy fair:R1 ,
+                                            mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                            mod:MIRO-Guideline-E.7 .
 
 
 ###  https://w3id.org/mod#fairScore
@@ -2307,7 +2321,7 @@ mod:fairScore rdf:type owl:DatatypeProperty ;
               rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "FAIR score"@en ,
                          "score FAIR"@fr ;
-              prov:wasInfluencedBy "FAIR principle: R1" .
+              prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#hasFormalityLevel
@@ -2322,8 +2336,8 @@ mod:hasFormalityLevel rdf:type owl:DatatypeProperty ;
                       rdfs:label "formality level"@en ,
                                  "niveau de formalisme"@fr ;
                       skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                      prov:wasInfluencedBy "FAIR principle: I1" ,
-                                           "MIRO guidelines: E.1" .
+                      prov:wasInfluencedBy fair:I1 ,
+                                           mod:MIRO-Guideline-E.1 .
 
 
 ###  https://w3id.org/mod#hasRepresentationLanguage
@@ -2338,9 +2352,9 @@ mod:hasRepresentationLanguage rdf:type owl:DatatypeProperty ;
                               rdfs:label "language de représentation"@fr ,
                                          "representation language"@en ;
                               skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                              prov:wasInfluencedBy "FAIR principle: I1" ,
-                                                   "FAIRsFAIR profile: MANDATORY" ,
-                                                   "MIRO guidelines: E.1" .
+                              prov:wasInfluencedBy fair:I1 ,
+                                                   mod:FAIRsFAIR-Profile-MANDATORY ,
+                                                   mod:MIRO-Guideline-E.1 .
 
 
 ###  https://w3id.org/mod#hasSyntax
@@ -2355,9 +2369,9 @@ mod:hasSyntax rdf:type owl:DatatypeProperty ;
               rdfs:label "syntax"@en ,
                          "syntaxe"@fr ;
               skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-              prov:wasInfluencedBy "FAIR principle: I1" ,
-                                   "FAIRsFAIR profile: MANDATORY" ,
-                                   "MIRO guidelines: E.1" .
+              prov:wasInfluencedBy fair:I1 ,
+                                   mod:FAIRsFAIR-Profile-MANDATORY ,
+                                   mod:MIRO-Guideline-E.1 .
 
 
 ###  https://w3id.org/mod#hierarchyProperty
@@ -2371,8 +2385,8 @@ mod:hierarchyProperty rdf:type owl:DatatypeProperty ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "propriété de hiérarchie transitive"@fr ,
                                  "transitive hierarchy property"@en ;
-                      prov:wasInfluencedBy "FAIR principle: R1" ,
-                                           "MIRO guidelines: E.9" .
+                      prov:wasInfluencedBy fair:R1 ,
+                                           mod:MIRO-Guideline-E.9 .
 
 
 ###  https://w3id.org/mod#knownUsage
@@ -2388,8 +2402,8 @@ mod:knownUsage rdf:type owl:DatatypeProperty ;
                rdfs:label "known usage"@en ,
                           "usage connu"@fr ;
                skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-               prov:wasInfluencedBy "FAIR principle: F2" ,
-                                    "MIRO guidelines: B.3" .
+               prov:wasInfluencedBy fair:F2 ,
+                                    mod:MIRO-Guideline-B.3 .
 
 
 ###  https://w3id.org/mod#maxChildCount
@@ -2404,7 +2418,7 @@ mod:maxChildCount rdf:type owl:DatatypeProperty ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "maximum number of children per class"@en ,
                              "nombre maximum d'enfant par classe"@fr ;
-                  prov:wasInfluencedBy "FAIR principle: R1" .
+                  prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#maxDepth
@@ -2419,7 +2433,7 @@ mod:maxDepth rdf:type owl:DatatypeProperty ;
              rdfs:isDefinedBy <https://w3id.org/mod> ;
              rdfs:label "maximum depth of the hierachy"@en ,
                         "profondeur maximum de la hierachie"@fr ;
-             prov:wasInfluencedBy "FAIR principle: R1" .
+             prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#metrics
@@ -2436,8 +2450,8 @@ mod:metrics rdf:type owl:DatatypeProperty ;
             rdfs:isDefinedBy <https://w3id.org/mod> ;
             rdfs:label "metrics"@en ,
                        "métriques"@fr ;
-            prov:wasInfluencedBy "FAIR principle: F2" ,
-                                 "MIRO guidelines: E.3" .
+            prov:wasInfluencedBy fair:F2 ,
+                                 mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#modifiedProperty
@@ -2451,8 +2465,8 @@ mod:modifiedProperty rdf:type owl:DatatypeProperty ;
                      rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "object modification date property"@en ,
                                 "propriété de date de modification des objets"@fr ;
-                     prov:wasInfluencedBy "FAIR principle: R1" ,
-                                          "MIRO guidelines: E.7" .
+                     prov:wasInfluencedBy fair:R1 ,
+                                          mod:MIRO-Guideline-E.7 .
 
 
 ###  https://w3id.org/mod#numberOfAgents
@@ -2468,7 +2482,7 @@ mod:numberOfAgents rdf:type owl:DatatypeProperty ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "nombre d'agents"@fr ,
                               "number of agents"@en ;
-                   prov:wasInfluencedBy "FAIR principle: R1" .
+                   prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#numberOfArtefacts
@@ -2483,7 +2497,7 @@ mod:numberOfArtefacts rdf:type owl:DatatypeProperty ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "nombre d'artefacts sémantiques"@fr ,
                                  "number of semantic artefacts"@en ;
-                      prov:wasInfluencedBy "FAIR principle: R1" .
+                      prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#numberOfAxioms
@@ -2500,8 +2514,8 @@ mod:numberOfAxioms rdf:type owl:DatatypeProperty ;
                    rdfs:label "nombre d'axiomes ou de triples"@fr ,
                               "number of axioms or triples"@en ;
                    skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                   prov:wasInfluencedBy "FAIR principle: F2" ,
-                                        "MIRO guidelines: E.3" .
+                   prov:wasInfluencedBy fair:F2 ,
+                                        mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfClasses
@@ -2518,8 +2532,8 @@ mod:numberOfClasses rdf:type owl:DatatypeProperty ;
                     rdfs:label "nombre de classes"@fr ,
                                "number of classes"@en ;
                     skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                    prov:wasInfluencedBy "FAIR principle: F2" ,
-                                         "MIRO guidelines: E.3" .
+                    prov:wasInfluencedBy fair:F2 ,
+                                         mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfDataProperties
@@ -2535,8 +2549,8 @@ mod:numberOfDataProperties rdf:type owl:DatatypeProperty ;
                            rdfs:isDefinedBy <https://w3id.org/mod> ;
                            rdfs:label "nombre de propriétés de données"@fr ,
                                       "number of data properties"@en ;
-                           prov:wasInfluencedBy "FAIR principle: F2" ,
-                                                "MIRO guidelines: E.3" .
+                           prov:wasInfluencedBy fair:F2 ,
+                                                mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfDeprecated
@@ -2552,8 +2566,8 @@ mod:numberOfDeprecated rdf:type owl:DatatypeProperty ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "nombre de d'objets dépréciés"@fr ,
                                   "number of deprecated objects"@en ;
-                       prov:wasInfluencedBy "FAIR principle: F2" ,
-                                            "MIRO guidelines: E.3" .
+                       prov:wasInfluencedBy fair:F2 ,
+                                            mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfEndorsements
@@ -2569,7 +2583,7 @@ mod:numberOfEndorsements rdf:type owl:DatatypeProperty ;
                          rdfs:isDefinedBy <https://w3id.org/mod> ;
                          rdfs:label "nombre d'approbation"@fr ,
                                     "number of endorsements"@en ;
-                         prov:wasInfluencedBy "FAIR principle: R1" .
+                         prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#numberOfEvaluations
@@ -2584,7 +2598,7 @@ mod:numberOfEvaluations rdf:type owl:DatatypeProperty ;
                         rdfs:isDefinedBy <https://w3id.org/mod> ;
                         rdfs:label "nombre d'évaluations"@fr ,
                                    "number of evaluations"@en ;
-                        prov:wasInfluencedBy "FAIR principle: R1" .
+                        prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#numberOfIndividuals
@@ -2601,8 +2615,8 @@ mod:numberOfIndividuals rdf:type owl:DatatypeProperty ;
                         rdfs:label "nombre d'individus"@fr ,
                                    "number of individuals"@en ;
                         skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                        prov:wasInfluencedBy "FAIR principle: F2" ,
-                                             "MIRO guidelines: E.3" .
+                        prov:wasInfluencedBy fair:F2 ,
+                                             mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfLabels
@@ -2618,8 +2632,8 @@ mod:numberOfLabels rdf:type owl:DatatypeProperty ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "nombre de propriétés de données"@fr ,
                               "number of data properties"@en ;
-                   prov:wasInfluencedBy "FAIR principle: F2" ,
-                                        "MIRO guidelines: E.3" .
+                   prov:wasInfluencedBy fair:F2 ,
+                                        mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfMappings
@@ -2635,7 +2649,7 @@ mod:numberOfMappings rdf:type owl:DatatypeProperty ;
                      rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "nombre d'alignements"@fr ,
                                 "number of mappings"@en ;
-                     prov:wasInfluencedBy "FAIR principle: R1" .
+                     prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#numberOfNotes
@@ -2650,7 +2664,7 @@ mod:numberOfNotes rdf:type owl:DatatypeProperty ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "nombre de notes ou de commentaires"@fr ,
                              "number of notes or comments"@en ;
-                  prov:wasInfluencedBy "FAIR principle: R1" .
+                  prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#numberOfObjectProperties
@@ -2666,8 +2680,8 @@ mod:numberOfObjectProperties rdf:type owl:DatatypeProperty ;
                              rdfs:isDefinedBy <https://w3id.org/mod> ;
                              rdfs:label "nombre de propriétés d'objet"@fr ,
                                         "number of object properties"@en ;
-                             prov:wasInfluencedBy "FAIR principle: F2" ,
-                                                  "MIRO guidelines: E.3" .
+                             prov:wasInfluencedBy fair:F2 ,
+                                                  mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfProperties
@@ -2684,8 +2698,8 @@ mod:numberOfProperties rdf:type owl:DatatypeProperty ;
                        rdfs:label "nombre de propriétés"@fr ,
                                   "number of properties"@en ;
                        skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-                       prov:wasInfluencedBy "FAIR principle: F2" ,
-                                            "MIRO guidelines: E.3" .
+                       prov:wasInfluencedBy fair:F2 ,
+                                            mod:MIRO-Guideline-E.3 .
 
 
 ###  https://w3id.org/mod#numberOfUsers
@@ -2701,7 +2715,7 @@ mod:numberOfUsers rdf:type owl:DatatypeProperty ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "nombre d'utilisateurs"@fr ,
                              "number of users"@en ;
-                  prov:wasInfluencedBy "FAIR principle: R1" .
+                  prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#numberOfUsingProjects
@@ -2717,7 +2731,7 @@ mod:numberOfUsingProjects rdf:type owl:DatatypeProperty ;
                           rdfs:isDefinedBy <https://w3id.org/mod> ;
                           rdfs:label "nombre de projets qui utilise"@fr ,
                                      "number of using projects"@en ;
-                          prov:wasInfluencedBy "FAIR principle: R1" .
+                          prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#obsoleteParent
@@ -2731,7 +2745,7 @@ mod:obsoleteParent rdf:type owl:DatatypeProperty ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "racine de la branche des obsolètes"@fr ,
                               "root of obsolete branch"@en ;
-                   prov:wasInfluencedBy "FAIR principle: R1" .
+                   prov:wasInfluencedBy fair:R1 .
 
 
 ###  https://w3id.org/mod#obsoleteProperty
@@ -2745,8 +2759,8 @@ mod:obsoleteProperty rdf:type owl:DatatypeProperty ;
                      rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "object obsolete property"@en ,
                                 "propriété d'obsolescence des objets"@fr ;
-                     prov:wasInfluencedBy "FAIR principle: R1" ,
-                                          "MIRO guidelines: E.7" .
+                     prov:wasInfluencedBy fair:R1 ,
+                                          mod:MIRO-Guideline-E.7 .
 
 
 ###  https://w3id.org/mod#prefLabelProperty
@@ -2760,9 +2774,9 @@ mod:prefLabelProperty rdf:type owl:DatatypeProperty ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "object preferred label property"@en ,
                                  "propriété de nom préféré des objets"@fr ;
-                      prov:wasInfluencedBy "FAIR principle: R1" ,
-                                           "FAIRsFAIR profile: RECOMMENDED" ,
-                                           "MIRO guidelines: E.7" .
+                      prov:wasInfluencedBy fair:R1 ,
+                                           mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                           mod:MIRO-Guideline-E.7 .
 
 
 ###  https://w3id.org/mod#sampleQueries
@@ -2777,7 +2791,7 @@ mod:sampleQueries rdf:type owl:DatatypeProperty ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "exemples de requêtes"@fr ,
                              "sample queries"@en ;
-                  prov:wasInfluencedBy "FAIR principle: F2" .
+                  prov:wasInfluencedBy fair:F2 .
 
 
 ###  https://w3id.org/mod#status
@@ -2793,8 +2807,8 @@ mod:status rdf:type owl:DatatypeProperty ;
            rdfs:label "status"@en ,
                       "statut"@fr ;
            skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-           prov:wasInfluencedBy "FAIR principle: A2" ,
-                                "FAIRsFAIR profile: RECOMMENDED" .
+           prov:wasInfluencedBy fair:A2 ,
+                                mod:FAIRsFAIR-Profile-RECOMMENDED .
 
 
 ###  https://w3id.org/mod#synonymProperty
@@ -2808,9 +2822,9 @@ mod:synonymProperty rdf:type owl:DatatypeProperty ;
                     rdfs:isDefinedBy <https://w3id.org/mod> ;
                     rdfs:label "object synonym property"@en ,
                                "propriété de synonyme des objets"@fr ;
-                    prov:wasInfluencedBy "FAIR principle: R1" ,
-                                         "FAIRsFAIR profile: RECOMMENDED" ,
-                                         "MIRO guidelines: E.7" .
+                    prov:wasInfluencedBy fair:R1 ,
+                                         mod:FAIRsFAIR-Profile-RECOMMENDED ,
+                                         mod:MIRO-Guideline-E.7 .
 
 
 #################################################################
@@ -3233,6 +3247,90 @@ dcat: rdf:type owl:NamedIndividual .
 <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> rdf:type owl:NamedIndividual .
 
 
+###  https://w3id.org/fair/principles/terms/A1
+fair:A1 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: A1"@en .
+
+
+###  https://w3id.org/fair/principles/terms/A1.1
+fair:A1.1 rdf:type owl:NamedIndividual ,
+                   prov:Entity ;
+          rdfs:label "FAIR principle: A1.1"@en .
+
+
+###  https://w3id.org/fair/principles/terms/A1.2
+fair:A1.2 rdf:type owl:NamedIndividual ,
+                   prov:Entity ;
+          rdfs:label "FAIR principle: A1.2"@en .
+
+
+###  https://w3id.org/fair/principles/terms/A2
+fair:A2 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: A2"@en .
+
+
+###  https://w3id.org/fair/principles/terms/F1
+fair:F1 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: F1"@en .
+
+
+###  https://w3id.org/fair/principles/terms/F2
+fair:F2 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: F2"@en .
+
+
+###  https://w3id.org/fair/principles/terms/F4
+fair:F4 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: F4"@en .
+
+
+###  https://w3id.org/fair/principles/terms/I1
+fair:I1 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: I1"@en .
+
+
+###  https://w3id.org/fair/principles/terms/I2
+fair:I2 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: I2"@en .
+
+
+###  https://w3id.org/fair/principles/terms/I3
+fair:I3 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: I3"@en .
+
+
+###  https://w3id.org/fair/principles/terms/R1
+fair:R1 rdf:type owl:NamedIndividual ,
+                 prov:Entity ;
+        rdfs:label "FAIR principle: R1"@en .
+
+
+###  https://w3id.org/fair/principles/terms/R1.1
+fair:R1.1 rdf:type owl:NamedIndividual ,
+                   prov:Entity ;
+          rdfs:label "FAIR principle: R1.1"@en .
+
+
+###  https://w3id.org/fair/principles/terms/R1.2
+fair:R1.2 rdf:type owl:NamedIndividual ,
+                   prov:Entity ;
+          rdfs:label "FAIR principle: R1.2"@en .
+
+
+###  https://w3id.org/fair/principles/terms/R1.3
+fair:R1.3 rdf:type owl:NamedIndividual ,
+                   prov:Entity ;
+          rdfs:label "FAIR principle: R1.3"@en .
+
+
 ###  https://w3id.org/mod#
 mod: rdf:type owl:NamedIndividual ,
               mod:SemanticArtefact ;
@@ -3440,6 +3538,222 @@ mod: rdf:type owl:NamedIndividual ,
                         schema: .
 
 
+###  https://w3id.org/mod#FAIRsFAIR-Profile-MANDATORY
+mod:FAIRsFAIR-Profile-MANDATORY rdf:type owl:NamedIndividual ,
+                                         prov:Entity ;
+                                rdfs:label "FAIRsFAIR profile: MANDATORY"@en .
+
+
+###  https://w3id.org/mod#FAIRsFAIR-Profile-OPTIONAL
+mod:FAIRsFAIR-Profile-OPTIONAL rdf:type owl:NamedIndividual ,
+                                        prov:Entity ;
+                               rdfs:label "FAIRsFAIR profile: OPTIONAL"@en .
+
+
+###  https://w3id.org/mod#FAIRsFAIR-Profile-RECOMMENDED
+mod:FAIRsFAIR-Profile-RECOMMENDED rdf:type owl:NamedIndividual ,
+                                           prov:Entity ;
+                                  rdfs:label "FAIRsFAIR profile: RECOMMENDED"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-A.1
+mod:MIRO-Guideline-A.1 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: A.1"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-A.2
+mod:MIRO-Guideline-A.2 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: A.2"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-A.3
+mod:MIRO-Guideline-A.3 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: A.3"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-A.4
+mod:MIRO-Guideline-A.4 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: A.4"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-A.5
+mod:MIRO-Guideline-A.5 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: A.5"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-A.6
+mod:MIRO-Guideline-A.6 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: A.6"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-B.1
+mod:MIRO-Guideline-B.1 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: B.1"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-B.2
+mod:MIRO-Guideline-B.2 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: B.2"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-B.3
+mod:MIRO-Guideline-B.3 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: B.3"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-C.1
+mod:MIRO-Guideline-C.1 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: C.1"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-C.2
+mod:MIRO-Guideline-C.2 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: C.2"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-C.3
+mod:MIRO-Guideline-C.3 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: C.3"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-D.1
+mod:MIRO-Guideline-D.1 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: D.1"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-D.2
+mod:MIRO-Guideline-D.2 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: D.2"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-D.3
+mod:MIRO-Guideline-D.3 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: D.3"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.1
+mod:MIRO-Guideline-E.1 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.1"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.10
+mod:MIRO-Guideline-E.10 rdf:type owl:NamedIndividual ,
+                                 prov:Entity ;
+                        rdfs:label "MIRO guideline: E.10"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.11
+mod:MIRO-Guideline-E.11 rdf:type owl:NamedIndividual ,
+                                 prov:Entity ;
+                        rdfs:label "MIRO guideline: E.11"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.2
+mod:MIRO-Guideline-E.2 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.2"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.3
+mod:MIRO-Guideline-E.3 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.3"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.4
+mod:MIRO-Guideline-E.4 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.4"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.5
+mod:MIRO-Guideline-E.5 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.5"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.6
+mod:MIRO-Guideline-E.6 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.6"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.7
+mod:MIRO-Guideline-E.7 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.7"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.8
+mod:MIRO-Guideline-E.8 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.8"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-E.9
+mod:MIRO-Guideline-E.9 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: E.9"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-F.1
+mod:MIRO-Guideline-F.1 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: F.1"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-F.2
+mod:MIRO-Guideline-F.2 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: F.2"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-F.3
+mod:MIRO-Guideline-F.3 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: F.3"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-G.2
+mod:MIRO-Guideline-G.2 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: G.2"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-G.3
+mod:MIRO-Guideline-G.3 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: G.3"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-G.4
+mod:MIRO-Guideline-G.4 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: G.4"@en .
+
+
+###  https://w3id.org/mod#MIRO-Guideline-G.5
+mod:MIRO-Guideline-G.5 rdf:type owl:NamedIndividual ,
+                                prov:Entity ;
+                       rdfs:label "MIRO guideline: G.5"@en .
+
+
 #################################################################
 #    Annotations
 #################################################################
@@ -3453,7 +3767,8 @@ dcterms:hasVersion dcterms:description "DCTERMS: a related resource that is a ve
                    rdfs:isDefinedBy dcterms: ;
                    rdfs:label "a pour version"@fr ,
                               "has version"@en ;
-                   prov:wasInfluencedBy "FAIR principle: A2,R1.2" .
+                   prov:wasInfluencedBy fair:A2 ,
+                                        fair:R1.2 .
 
 
 ###  http://www.w3.org/2000/01/rdf-schema#comment
@@ -3468,7 +3783,7 @@ rdfs:comment rdfs:domain rdfs:Resource ;
              rdfs:isDefinedBy rdfs: ;
              rdfs:label "notes or comments"@en ,
                         "notes ou commentaires"@fr ;
-             prov:wasInfluencedBy "FAIR principle: F2" .
+             prov:wasInfluencedBy fair:F2 .
 
 
 ###  https://schema.org/comment
@@ -3481,7 +3796,9 @@ schema:comment dcterms:description "SCHEMA: Comments, typically from users."@en 
                rdfs:isDefinedBy <http://schema.org/> ;
                rdfs:label "commentaires ou avis d'utilisateurs"@fr ,
                           "user notes or reviews"@en ;
-               prov:wasInfluencedBy "FAIR principle: F4, A1.1, A1.2" ;
+               prov:wasInfluencedBy fair:A1.1 ,
+                                    fair:A1.2 ,
+                                    fair:F4 ;
                schema:domainIncludes schema:CreativeWork ;
                schema:rangeIncludes schema:Comment .
 
@@ -3509,8 +3826,10 @@ schema:includedInDataCatalog dcterms:description "SCHEMA: A data catalog which c
                              rdfs:isDefinedBy <http://schema.org/> ;
                              rdfs:label "indexed or included in catalog or repository"@en ,
                                         "indexé ou inclus dans un catalogue ou un entrepôt"@fr ;
-                             prov:wasInfluencedBy "FAIR principle: F4, A1.1, A1.2" ,
-                                                  "FAIRsFAIR profile: OPTIONAL" ;
+                             prov:wasInfluencedBy fair:A1.1 ,
+                                                  fair:A1.2 ,
+                                                  fair:F4 ,
+                                                  mod:FAIRsFAIR-Profile-OPTIONAL ;
                              schema:domainIncludes schema:Dataset ;
                              schema:inverseOf schema:dataset ;
                              schema:rangeIncludes schema:DataCatalog .
