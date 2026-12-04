@@ -215,6 +215,24 @@
                        mod:knownUsage "MOD is used for instance in AgroPortal (https://agroportal.eu) to provide equivalences in AgroPortal's ontology metadata model."@en ,
                                       "MOD est utilisée par exemple dans AgroPortal (https://agroportal.eu) pour fournir des equivalences au sein du modèle de métadonnées d'ontologies."@fr ,
                                       "MOD se utiliza, por ejemplo, en AgroPortal (https://agroportal.eu) para proporcionar equivalencias en el modelo de metadatos de ontología de AgroPortal."@es ;
+                       mod:metadataVoc <http://creativecommons.org/ns> ,
+                                       idot: ,
+                                       <http://omv.ontoware.org/2005/05/ontology> ,
+                                       dcterms: ,
+                                       pav: ,
+                                       vann: ,
+                                       doap: ,
+                                       <http://vocab.deri.ie/void> ,
+                                       <http://www.w3.org/1999/02/22-rdf-syntax-ns> ,
+                                       <http://www.w3.org/2000/01/rdf-schema> ,
+                                       <http://www.w3.org/2001/XMLSchema> ,
+                                       <http://www.w3.org/2002/07/owl> ,
+                                       <http://www.w3.org/2004/02/skos/core> ,
+                                       <http://www.w3.org/XML/1998/namespace> ,
+                                       <http://www.w3.org/ns/prov-o#> ,
+                                       <http://www.w3.org/ns/sparql-service-description> ,
+                                       foaf: ,
+                                       schema: ;
                        mod:modifiedProperty "http://purl.org/pav/importedOn"^^xsd:anyURI ;
                        mod:numberOfAgents "15"^^xsd:integer ;
                        mod:numberOfAxioms "2549"^^xsd:integer ;
@@ -249,25 +267,7 @@
                                          <https://fair-impact.eu> ,
                                          <https://industryportal.enit.fr> ,
                                          <https://www.fairsfair.eu> ,
-                                         <https://www.lirmm.fr/sifr> ;
-                       mod:vocabularyUsed <http://creativecommons.org/ns> ,
-                                          idot: ,
-                                          <http://omv.ontoware.org/2005/05/ontology> ,
-                                          dcterms: ,
-                                          pav: ,
-                                          vann: ,
-                                          doap: ,
-                                          <http://vocab.deri.ie/void> ,
-                                          <http://www.w3.org/1999/02/22-rdf-syntax-ns> ,
-                                          <http://www.w3.org/2000/01/rdf-schema> ,
-                                          <http://www.w3.org/2001/XMLSchema> ,
-                                          <http://www.w3.org/2002/07/owl> ,
-                                          <http://www.w3.org/2004/02/skos/core> ,
-                                          <http://www.w3.org/XML/1998/namespace> ,
-                                          <http://www.w3.org/ns/prov-o#> ,
-                                          <http://www.w3.org/ns/sparql-service-description> ,
-                                          foaf: ,
-                                          schema: .
+                                         <https://www.lirmm.fr/sifr> .
 
 #################################################################
 #    MOD Datatypes
@@ -3154,14 +3154,6 @@ schema:translationOfWork
                     schema:rangeIncludes    schema:CreativeWork .
 
 
-###  https://w3id.org/mod#vocabularyUsed
-mod:vocabularyUsed  rdf:type                owl:ObjectProperty ;
-                    rdfs:subPropertyOf      mod:reliesOn ;
-                    rdfs:label              "vocabulary used"@en ,
-                                            "vocabulaire utilisé"@fr ;
-                    dcterms:description     "MOD: A vocabulary used or reused by the semantic artefact."@en .
-
-
 ##########################################
 ########### Content properties ###########
 ##########################################
@@ -3288,12 +3280,12 @@ mod:metadataVoc     rdf:type                owl:ObjectProperty ;
                     rdfs:label              "metadata vocabulary used"@en ,
                                             "vocabulaires de métadonnées utilisés"@fr ;
                     rdfs:domain             [ rdf:type owl:Class ;
-                                              owl:unionOf ( mod:SemanticArtefactCatalog
-                                                            mod:SemanticArtefactDistribution
+                                              owl:unionOf ( mod:SemanticArtefact
+                                                            mod:SemanticArtefactCatalog
                                                           )
                                             ] ;
                     rdfs:range              mod:SemanticArtefact ;
-                    dcterms:description     "VOAF: Indicates that the subject vocabulary uses the object vocabulary in metadata at vocabulary or element level. SCHEMA: Indicates (by URL or string) a particular version of a schema used in some CreativeWork. MOD: A vocabulary(ies) that is used and/or referred to create the current ontology."@en ;
+                    dcterms:description     "VOAF: Indicates that the subject vocabulary uses the object vocabulary in metadata at vocabulary or element level. SCHEMA: Indicates (by URL or string) a particular version of a schema used in some CreativeWork. MOD: A metadata vocabulary used by the semantic artefact or by the semantic artefact catalog to describe itself."@en ;
                     rdfs:isDefinedBy        <http://purl.org/vocommons/voaf> ;
                     dcterms:issued          "2013-05-23"^^xsd:date ;
                     dcterms:relation        voaf:metadataVoc ,
