@@ -1135,7 +1135,10 @@ mod:acronym rdf:type owl:AnnotationProperty ;
 
 
 ###  https://w3id.org/mod#vocabularyUsed
-mod:vocabularyUsed rdf:type owl:AnnotationProperty .
+mod:vocabularyUsed rdf:type owl:AnnotationProperty ;
+                   dcterms:description "MOD: A vocabulary used or reused by the semantic artefact."@en ;
+                   rdfs:label "vocabulaire utilisé"@fr ,
+                              "vocabulary used"@en .
 
 
 #################################################################
@@ -2723,8 +2726,8 @@ mod:numberOfLabels rdf:type owl:DatatypeProperty ;
                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
                    pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
-                   rdfs:label "nombre de propriétés de données"@fr ,
-                              "number of data properties"@en ;
+                   rdfs:label "nombre de labels"@fr ,
+                              "number of labels"@en ;
                    prov:wasInfluencedBy fair:F2 ,
                                         mod:MIRO-Guideline-E.3 .
 
