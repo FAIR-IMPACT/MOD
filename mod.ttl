@@ -99,8 +99,7 @@
                                      "Metadatos para la Descripción y Publicación de Ontologías"@es ,
                                      "Metadonnées pour la Description et la publication d'Ontologies"@fr ;
                        dcterms:type omv:TaskOntology ;
-                       pav:createdWith "Protégé" ,
-                                       "Text editor" ;
+                       pav:createdWith <https://protege.stanford.edu/> ;
                        pav:curatedBy <https://orcid.org/0000-0002-2404-1582> ,
                                      <https://orcid.org/0000-0003-0463-0854> ,
                                      <https://orcid.org/0000-0003-3499-8262> ;
@@ -3605,6 +3604,11 @@ dcat: rdf:type owl:NamedIndividual .
 <https://orcid.org/0000-0003-3499-8262> rdf:type owl:NamedIndividual ,
                                                  foaf:Person ;
                                         foaf:name "Alejandra Gonzalez-Beltran" .
+
+
+###  https://protege.stanford.edu/
+<https://protege.stanford.edu/> rdf:type owl:NamedIndividual ;
+                                rdfs:label "Protégé" .
 
 
 ###  https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl
