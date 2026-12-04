@@ -211,9 +211,9 @@
                        mod:hasRepresentationLanguage omv:OWL ;
                        mod:hasSyntax <http://www.w3.org/ns/formats/Turtle> ;
                        mod:hierarchyProperty rdfs:subClassOf ;
-                       mod:knownUsage "MOD est utilisée par exemple dans AgroPortal (http://agroportal.lirmm.fr) pour fournir des equivalences au sein du modèle de métadonnées d'ontologies."@fr ,
-                                      "MOD is used for instance in AgroPortal (http://agroportal.lirmm.fr) to provide equivalences in AgroPortal's ontology metadata model."@en ,
-                                      "MOD se utiliza, por ejemplo, en AgroPortal (http://agroportal.lirmm.fr) para proporcionar equivalencias en el modelo de metadatos de ontología de AgroPortal."@es ;
+                       mod:knownUsage "MOD est utilisée par exemple dans AgroPortal (https://agroportal.eu) pour fournir des equivalences au sein du modèle de métadonnées d'ontologies."@fr ,
+                                      "MOD is used for instance in AgroPortal (https://agroportal.eu) to provide equivalences in AgroPortal's ontology metadata model."@en ,
+                                      "MOD se utiliza, por ejemplo, en AgroPortal (https://agroportal.eu) para proporcionar equivalencias en el modelo de metadatos de ontología de AgroPortal."@es ;
                        mod:modifiedProperty pav:importedOn ;
                        mod:numberOfAgents "15"^^xsd:integer ;
                        mod:numberOfAxioms "2549"^^xsd:integer ;
@@ -243,7 +243,7 @@
                                                       "MOD 1 ha sido diseñado revisando un total de 23 vocabularios de metadatos estándar existentes (por ejemplo, Dublin Core, OMV, DCAT, VoID) y seleccionando propiedades relevantes para describir ontologías. Luego, estudiamos el análisis del uso de metadatos dentro de las ontologías y los repositorios de ontologías. MOD 2 abandona el enfoque de integración de MOD 1, pero reincorpora propiedades de varios vocabularios de metadatos obsoletos dentro de su propio espacio de nombres (DOOR, OMV, VOAF). MOD 2 está diseñado como una extensión del vocabulario de metadatos DCAT 2. MOD3 se construyó como una consolidación del perfil DCAT 2 e incluye múltiples otras propiedades para diferentes objetos (no solo mod:SemanticArtefact y mod:SemanticArtefactDistribution)."@es ,
                                                       "MOD 1 has been designed by reviewing in total 23 standard existing metadata vocabularies (e.g., Dublin Core, OMV, DCAT, VoID) and selecting relevant properties for describing ontologies. Then, we studied metadata usage analytics within ontologies and ontology repositories. MOD 2 abandons the integration approach of MOD 1 but re-incorporates properties of several obsolete metadata vocabularies inside its own namespace (DOOR, OMV, VOAF). MOD 2 is designed as an extension of the DCAT 2 metadata vocabulary. MOD3 was built as a consolidation of the DCAT 2 profile and includes multiple other properties for different objects (not only mod:SemanticArtefact and mod:SemanticArtefactDistribution)."@en ;
                        mod:usedInProject <http://www.d2kab.org> ,
-                                         <https://agroportal.lirmm.fr> ,
+                                         <https://agroportal.eu> ,
                                          <https://biodivportal.gfbio.org> ,
                                          <https://earthportal.eu> ,
                                          <https://ecoportal.lifewatch.eu> ,
@@ -3670,10 +3670,10 @@ dcat: rdf:type owl:NamedIndividual .
 foaf: rdf:type owl:NamedIndividual .
 
 
-###  https://agroportal.lirmm.fr
-<https://agroportal.lirmm.fr> rdf:type owl:NamedIndividual ,
-                                       foaf:Project ;
-                              rdfs:label "AgroPortal" .
+###  https://agroportal.eu
+<https://agroportal.eu> rdf:type owl:NamedIndividual ,
+                                 foaf:Project ;
+                        rdfs:label "AgroPortal" .
 
 
 ###  https://biodivportal.gfbio.org
