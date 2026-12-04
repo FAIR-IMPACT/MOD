@@ -3175,7 +3175,8 @@ schema:translationOfWork
 
 
 ###  https://w3id.org/mod#vocabularyUsed
-mod:vocabularyUsed  rdf:type                owl:AnnotationProperty ;
+mod:vocabularyUsed  rdf:type                owl:ObjectProperty ;
+                    rdfs:subPropertyOf      mod:reliesOn ;
                     rdfs:label              "vocabulary used"@en ,
                                             "vocabulaire utilisé"@fr ;
                     dcterms:description     "MOD: A vocabulary used or reused by the semantic artefact."@en .
