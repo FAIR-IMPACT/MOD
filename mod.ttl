@@ -458,6 +458,22 @@ doap:mailing-list rdf:type owl:AnnotationProperty ;
                                        mod:MIRO-Guideline-C.3 .
 
 
+###  http://www.w3.org/2000/01/rdf-schema#comment
+rdfs:comment rdf:type owl:AnnotationProperty ;
+             rdfs:domain rdfs:Resource ;
+             rdfs:range rdfs:Literal ;
+             dcterms:description "RDFS: A description of the subject resource. OMV: Additional information about the ontology that is not included somewhere else (e.g. information that you do not want to include in the documentation). ADMS: A description of changes between this version and the previous version of the Asset."@en ;
+             dcterms:domainIncludes mod:SemanticArtefact ,
+                                    mod:SemanticArtefactCatalog ;
+             dcterms:issued "2002-04-30"^^xsd:date ;
+             pav:derivedFrom <https://w3id.org/mod/1.2> ;
+             pav:importedOn "2017-07-06"^^xsd:date ;
+             rdfs:isDefinedBy rdfs: ;
+             rdfs:label "notes or comments"@en ,
+                        "notes ou commentaires"@fr ;
+             prov:wasInfluencedBy fair:F2 .
+
+
 ###  http://www.w3.org/2002/07/owl#backwardCompatibleWith
 owl:backwardCompatibleWith rdf:type owl:AnnotationProperty ;
                            rdfs:domain owl:Ontology ;
@@ -644,8 +660,41 @@ schema:award rdf:type owl:AnnotationProperty ;
              schema:rangeIncludes schema:Text .
 
 
+###  https://schema.org/comment
+schema:comment rdf:type owl:AnnotationProperty ;
+               dcterms:description "SCHEMA: Comments, typically from users."@en ;
+               dcterms:domainIncludes mod:SemanticArtefact ,
+                                      mod:SemanticArtefactCatalog ;
+               dcterms:issued "2012-04-21"^^xsd:date ;
+               pav:derivedFrom <https://w3id.org/mod/1.4> ;
+               pav:importedOn "2018-08-02"^^xsd:date ;
+               rdfs:isDefinedBy <http://schema.org/> ;
+               rdfs:label "commentaires ou avis d'utilisateurs"@fr ,
+                          "user notes or reviews"@en ;
+               prov:wasInfluencedBy fair:A1.1 ,
+                                    fair:A1.2 ,
+                                    fair:F4 ;
+               schema:domainIncludes schema:CreativeWork ;
+               schema:rangeIncludes schema:Comment .
+
+
 ###  https://schema.org/domainIncludes
 schema:domainIncludes rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/featureList
+schema:featureList rdf:type owl:AnnotationProperty ;
+                   dcterms:description "SCHEMA: Features or modules provided by this application (and possibly required by other applications)."@en ;
+                   dcterms:domainIncludes mod:SemanticArtefactCatalog ;
+                   dcterms:issued "2012-04-21"^^xsd:date ;
+                   pav:derivedFrom <https://w3id.org/mod/3.2> ;
+                   pav:importedOn "2024-06-25"^^xsd:date ;
+                   rdfs:isDefinedBy <http://schema.org/> ;
+                   rdfs:label "feature list"@en ,
+                              "liste des fonctionalités"@fr ;
+                   schema:domainIncludes schema:SoftwareApplication ;
+                   schema:rangeIncludes schema:Text ,
+                                        schema:URL .
 
 
 ###  https://schema.org/funding
@@ -668,6 +717,23 @@ schema:inverseOf rdf:type owl:AnnotationProperty .
 
 ###  https://schema.org/isPartOf
 schema:isPartOf rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/publishingPrinciples
+schema:publishingPrinciples rdf:type owl:AnnotationProperty ;
+                            dcterms:description "SCHEMA: The publishingPrinciples property indicates (typically via URL) a document describing the editorial principles of an Organization (or individual, e.g. a Person writing a blog) that relate to their activities as a publisher, e.g. ethics or diversity policies."@en ;
+                            dcterms:domainIncludes mod:SemanticArtefactCatalog ;
+                            dcterms:issued "2012-04-21"^^xsd:date ;
+                            pav:derivedFrom <https://w3id.org/mod/3.2> ;
+                            pav:importedOn "2024-06-25"^^xsd:date ;
+                            rdfs:isDefinedBy <http://schema.org/> ;
+                            rdfs:label "principes de publication"@fr ,
+                                       "publishing principles"@en ;
+                            schema:domainIncludes schema:CreativeWork ,
+                                                  schema:Organization ,
+                                                  schema:Person ;
+                            schema:rangeIncludes schema:CreativeWork ,
+                                                 schema:URL .
 
 
 ###  https://schema.org/rangeIncludes
@@ -868,6 +934,20 @@ dcterms:hasPart rdf:type owl:AnnotationProperty ,
                 rdfs:label "a pour partie (vue)"@fr ,
                            "has part (has view)"@en ;
                 prov:wasInfluencedBy fair:F2 .
+
+
+###  http://purl.org/dc/terms/hasVersion
+dcterms:hasVersion rdf:type owl:ObjectProperty ;
+                   dcterms:description "DCTERMS: a related resource that is a version, edition, or adaptation of the described resource. MOD: A related ontology that is a version, edition, or adaptation of the described ontology. PAV: This resource has a more specific, versioned resource."@en ;
+                   dcterms:domainIncludes mod:SemanticArtefact ;
+                   dcterms:issued "2000-07-11"^^xsd:date ;
+                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                   pav:importedOn "2017-07-06"^^xsd:date ;
+                   rdfs:isDefinedBy dcterms: ;
+                   rdfs:label "a pour version"@fr ,
+                              "has version"@en ;
+                   prov:wasInfluencedBy fair:A2 ,
+                                        fair:R1.2 .
 
 
 ###  http://purl.org/dc/terms/isFormatOf
@@ -1465,6 +1545,59 @@ foaf:primaryTopic rdf:type owl:FunctionalProperty ,
                   rdfs:label "classes principales"@fr ,
                              "key classes"@en ;
                   prov:wasInfluencedBy fair:F2 .
+
+
+###  https://schema.org/includedInDataCatalog
+schema:includedInDataCatalog rdf:type owl:ObjectProperty ;
+                             dcterms:description "SCHEMA: A data catalog which contains this dataset."@en ;
+                             dcterms:domainIncludes mod:SemanticArtefact ;
+                             dcterms:issued "2016-05-04"^^xsd:date ;
+                             pav:derivedFrom <https://w3id.org/mod/1.4> ;
+                             pav:importedOn "2014-07-28"^^xsd:date ;
+                             rdfs:isDefinedBy <http://schema.org/> ;
+                             rdfs:label "indexed or included in catalog or repository"@en ,
+                                        "indexé ou inclus dans un catalogue ou un entrepôt"@fr ;
+                             prov:wasInfluencedBy fair:A1.1 ,
+                                                  fair:A1.2 ,
+                                                  fair:F4 ,
+                                                  mod:FAIRsFAIR-Profile-OPTIONAL ;
+                             schema:domainIncludes schema:Dataset ;
+                             schema:inverseOf schema:dataset ;
+                             schema:rangeIncludes schema:DataCatalog .
+
+
+###  https://schema.org/translationOfWork
+schema:translationOfWork rdf:type owl:ObjectProperty ;
+                         dcterms:description "SCHEMA: The work that this work has been translated from. ADMS: Links Assets that are translations of each other."@en ;
+                         dcterms:domainIncludes mod:SemanticArtefact ;
+                         dcterms:issued "2012-04-21"^^xsd:date ;
+                         dcterms:rangeIncludes mod:SemanticArtefact ;
+                         pav:derivedFrom <https://w3id.org/mod/1.4> ;
+                         pav:importedOn "2018-08-02"^^xsd:date ;
+                         rdfs:isDefinedBy <http://schema.org/> ;
+                         rdfs:label "traduction de"@fr ,
+                                    "translation of"@en ;
+                         schema:domainIncludes schema:CreativeWork ;
+                         schema:inverseOf schema:workTranslation ;
+                         schema:isPartOf <https://bib.schema.org> ;
+                         schema:rangeIncludes schema:CreativeWork .
+
+
+###  https://schema.org/workTranslation
+schema:workTranslation rdf:type owl:ObjectProperty ;
+                       dcterms:description "MOD: A pointer to the translated ontology(ies) for an existing ontology. SCHEMA: A work that is a translation of the content of this work. ADMS: Links Assets that are translations of each other."@en ;
+                       dcterms:domainIncludes mod:SemanticArtefact ;
+                       dcterms:issued "2012-04-21"^^xsd:date ;
+                       dcterms:rangeIncludes mod:SemanticArtefact ;
+                       pav:derivedFrom <https://w3id.org/mod/1.0> ;
+                       pav:importedOn "2015-08-05"^^xsd:date ;
+                       rdfs:isDefinedBy <http://schema.org/> ;
+                       rdfs:label "a pour traduction"@fr ,
+                                  "work translation"@en ;
+                       schema:domainIncludes schema:CreativeWork ;
+                       schema:inverseOf schema:translationOfWork ;
+                       schema:isPartOf <https://bib.schema.org> ;
+                       schema:rangeIncludes schema:CreativeWork .
 
 
 ###  https://w3id.org/mod#analytics
@@ -3748,132 +3881,3 @@ mod:MIRO-Guideline-G.4 rdf:type owl:NamedIndividual ,
 mod:MIRO-Guideline-G.5 rdf:type owl:NamedIndividual ,
                                 prov:Entity ;
                        rdfs:label "MIRO guideline: G.5"@en .
-
-
-#################################################################
-#    Annotations
-#################################################################
-
-###  http://purl.org/dc/terms/hasVersion
-dcterms:hasVersion dcterms:description "DCTERMS: a related resource that is a version, edition, or adaptation of the described resource. MOD: A related ontology that is a version, edition, or adaptation of the described ontology. PAV: This resource has a more specific, versioned resource."@en ;
-                   dcterms:domainIncludes mod:SemanticArtefact ;
-                   dcterms:issued "2000-07-11"^^xsd:date ;
-                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                   pav:importedOn "2017-07-06"^^xsd:date ;
-                   rdfs:isDefinedBy dcterms: ;
-                   rdfs:label "a pour version"@fr ,
-                              "has version"@en ;
-                   prov:wasInfluencedBy fair:A2 ,
-                                        fair:R1.2 .
-
-
-###  http://www.w3.org/2000/01/rdf-schema#comment
-rdfs:comment rdfs:domain rdfs:Resource ;
-             rdfs:range rdfs:Literal ;
-             dcterms:description "RDFS: A description of the subject resource. OMV: Additional information about the ontology that is not included somewhere else (e.g. information that you do not want to include in the documentation). ADMS: A description of changes between this version and the previous version of the Asset."@en ;
-             dcterms:domainIncludes mod:SemanticArtefact ,
-                                    mod:SemanticArtefactCatalog ;
-             dcterms:issued "2002-04-30"^^xsd:date ;
-             pav:derivedFrom <https://w3id.org/mod/1.2> ;
-             pav:importedOn "2017-07-06"^^xsd:date ;
-             rdfs:isDefinedBy rdfs: ;
-             rdfs:label "notes or comments"@en ,
-                        "notes ou commentaires"@fr ;
-             prov:wasInfluencedBy fair:F2 .
-
-
-###  https://schema.org/comment
-schema:comment dcterms:description "SCHEMA: Comments, typically from users."@en ;
-               dcterms:domainIncludes mod:SemanticArtefact ,
-                                      mod:SemanticArtefactCatalog ;
-               dcterms:issued "2012-04-21"^^xsd:date ;
-               pav:derivedFrom <https://w3id.org/mod/1.4> ;
-               pav:importedOn "2018-08-02"^^xsd:date ;
-               rdfs:isDefinedBy <http://schema.org/> ;
-               rdfs:label "commentaires ou avis d'utilisateurs"@fr ,
-                          "user notes or reviews"@en ;
-               prov:wasInfluencedBy fair:A1.1 ,
-                                    fair:A1.2 ,
-                                    fair:F4 ;
-               schema:domainIncludes schema:CreativeWork ;
-               schema:rangeIncludes schema:Comment .
-
-
-###  https://schema.org/featureList
-schema:featureList dcterms:description "SCHEMA: Features or modules provided by this application (and possibly required by other applications)."@en ;
-                   dcterms:domainIncludes mod:SemanticArtefactCatalog ;
-                   dcterms:issued "2012-04-21"^^xsd:date ;
-                   pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                   pav:importedOn "2024-06-25"^^xsd:date ;
-                   rdfs:isDefinedBy <http://schema.org/> ;
-                   rdfs:label "feature list"@en ,
-                              "liste des fonctionalités"@fr ;
-                   schema:domainIncludes schema:SoftwareApplication ;
-                   schema:rangeIncludes schema:Text ,
-                                        schema:URL .
-
-
-###  https://schema.org/includedInDataCatalog
-schema:includedInDataCatalog dcterms:description "SCHEMA: A data catalog which contains this dataset."@en ;
-                             dcterms:domainIncludes mod:SemanticArtefact ;
-                             dcterms:issued "2016-05-04"^^xsd:date ;
-                             pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                             pav:importedOn "2014-07-28"^^xsd:date ;
-                             rdfs:isDefinedBy <http://schema.org/> ;
-                             rdfs:label "indexed or included in catalog or repository"@en ,
-                                        "indexé ou inclus dans un catalogue ou un entrepôt"@fr ;
-                             prov:wasInfluencedBy fair:A1.1 ,
-                                                  fair:A1.2 ,
-                                                  fair:F4 ,
-                                                  mod:FAIRsFAIR-Profile-OPTIONAL ;
-                             schema:domainIncludes schema:Dataset ;
-                             schema:inverseOf schema:dataset ;
-                             schema:rangeIncludes schema:DataCatalog .
-
-
-###  https://schema.org/publishingPrinciples
-schema:publishingPrinciples dcterms:description "SCHEMA: The publishingPrinciples property indicates (typically via URL) a document describing the editorial principles of an Organization (or individual, e.g. a Person writing a blog) that relate to their activities as a publisher, e.g. ethics or diversity policies."@en ;
-                            dcterms:domainIncludes mod:SemanticArtefactCatalog ;
-                            dcterms:issued "2012-04-21"^^xsd:date ;
-                            pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                            pav:importedOn "2024-06-25"^^xsd:date ;
-                            rdfs:isDefinedBy <http://schema.org/> ;
-                            rdfs:label "principes de publication"@fr ,
-                                       "publishing principles"@en ;
-                            schema:domainIncludes schema:CreativeWork ,
-                                                  schema:Organization ,
-                                                  schema:Person ;
-                            schema:rangeIncludes schema:CreativeWork ,
-                                                 schema:URL .
-
-
-###  https://schema.org/translationOfWork
-schema:translationOfWork dcterms:description "SCHEMA: The work that this work has been translated from. ADMS: Links Assets that are translations of each other."@en ;
-                         dcterms:domainIncludes mod:SemanticArtefact ;
-                         dcterms:issued "2012-04-21"^^xsd:date ;
-                         dcterms:rangeIncludes mod:SemanticArtefact ;
-                         pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                         pav:importedOn "2018-08-02"^^xsd:date ;
-                         rdfs:isDefinedBy <http://schema.org/> ;
-                         rdfs:label "traduction de"@fr ,
-                                    "translation of"@en ;
-                         schema:domainIncludes schema:CreativeWork ;
-                         schema:inverseOf schema:workTranslation ;
-                         schema:isPartOf <https://bib.schema.org> ;
-                         schema:rangeIncludes schema:CreativeWork .
-
-
-###  https://schema.org/workTranslation
-schema:workTranslation dcterms:description "MOD: A pointer to the translated ontology(ies) for an existing ontology. SCHEMA: A work that is a translation of the content of this work. ADMS: Links Assets that are translations of each other."@en ;
-                       dcterms:domainIncludes mod:SemanticArtefact ;
-                       dcterms:issued "2012-04-21"^^xsd:date ;
-                       dcterms:rangeIncludes mod:SemanticArtefact ;
-                       pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                       pav:importedOn "2015-08-05"^^xsd:date ;
-                       rdfs:isDefinedBy <http://schema.org/> ;
-                       rdfs:label "a pour traduction"@fr ,
-                                  "work translation"@en ;
-                       schema:domainIncludes schema:CreativeWork ;
-                       schema:inverseOf schema:translationOfWork ;
-                       schema:isPartOf <https://bib.schema.org> ;
-                       schema:rangeIncludes schema:CreativeWork .
