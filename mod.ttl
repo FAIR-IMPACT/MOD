@@ -515,26 +515,6 @@ mod:Thesaurus       rdf:type                owl:Class ;
                     dcterms:modified        "2024-05-31"^^xsd:date .
 
 
-###  https://w3id.org/mod#Analytics
-mod:Analytics       rdf:type                owl:Class ;
-                    owl:disjointWith        mod:SemanticArtefact ,
-                                            mod:SemanticArtefactCatalog ,
-                                            mod:SemanticArtefactCatalogRecord ,
-                                            mod:SemanticArtefactDistribution ,
-                                            mod:SemanticArtefactService ;
-                    rdfs:label              "Analytics"@en ,
-                                            "Analytique"@fr ,
-                                            "Analítica"@es ;
-                    dcterms:description     "(to come)"@en ,
-                                            "(to come)"@fr ,
-                                            "(to come)"@es ;
-                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
-                    dcterms:issued          "2018-08-02"^^xsd:date ;
-                    pav:derivedFrom         <https://w3id.org/mod/1.4> ;
-                    pav:importedOn          "2018-08-02T00:00:00"^^xsd:dateTime ;
-                    dcterms:modified        "2024-05-31"^^xsd:date .
-
-
 ###  https://w3id.org/mod#EngineeringMethodology
 mod:EngineeringMethodology
                     rdf:type                owl:Class ;
@@ -1883,15 +1863,13 @@ schema:publishingPrinciples
 
 
 ###  https://w3id.org/mod#analytics
-mod:analytics       rdf:type                owl:ObjectProperty ;
+mod:analytics       rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "analytics"@en ,
                                             "analytique"@fr ;
-                    rdfs:domain             [ rdf:type owl:Class ;
-                                              owl:unionOf ( mod:SemanticArtefact
-                                                            mod:SemanticArtefactCatalog
-                                                          )
-                                            ] ;
-                    rdfs:range              mod:Analytics ;
+                    dcam:domainIncludes     mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      rdfs:Literal ,
+                                            xsd:anyURI ;
                     dcterms:description     "MOD: This property shall be used to store any analytics for an ontology. E.g., number of visits an ontology received in a portal, number of downloads, etc. The number of interactions for the CreativeWork using the WebSite or SoftwareApplication. The most specific child type of InteractionCounter should be used."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
@@ -5133,8 +5111,7 @@ mod:OWL-Ontology rdf:type owl:NamedIndividual ,
 #################################################################
 
 [ rdf:type owl:AllDisjointClasses ;
-  owl:members ( mod:Analytics
-                mod:EngineeringMethodology
+  owl:members ( mod:EngineeringMethodology
                 mod:Evaluation
                 mod:Group
                 mod:KnowledgeRepresentationParadigm
