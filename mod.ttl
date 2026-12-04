@@ -900,7 +900,7 @@ mod:hasRepresentationLanguage
 ###  https://w3id.org/mod#hasFormalityLevel
 mod:hasFormalityLevel
                     rdf:type                owl:DatatypeProperty ;
-                    rdfs:label              "formality level"@en ,
+                    rdfs:label              "has formality level"@en ,
                                             "niveau de formalisme"@fr ;
                     rdfs:domain             mod:SemanticArtefact ;
                     rdfs:range              mod:FormalityLevel ;
