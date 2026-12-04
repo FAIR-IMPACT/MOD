@@ -1815,7 +1815,7 @@ sd:endpoint rdf:type owl:InverseFunctionalProperty ,
             dcterms:issued "2013-03-21"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.2> ;
             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-            rdfs:isDefinedBy <ttp://www.w3.org/ns/sparql-service-description> ;
+            rdfs:isDefinedBy <http://www.w3.org/ns/sparql-service-description> ;
             rdfs:label "SPARQL endpoint"@en ,
                        "point de requêtage SPARQL"@fr ;
             prov:wasInfluencedBy fair:A1 .
