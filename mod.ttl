@@ -462,6 +462,38 @@ pav:derivedFrom rdf:type owl:AnnotationProperty .
 pav:importedOn rdf:type owl:AnnotationProperty .
 
 
+###  http://rdfs.org/ns/void#classPartition
+void:classPartition rdf:type owl:AnnotationProperty ;
+                    rdfs:subPropertyOf void:subset ;
+                    rdfs:domain void:Dataset ;
+                    rdfs:range void:Dataset ;
+                    dcterms:description "VOID: A subset of a void:Dataset that contains only the entities of a certain rdfs:Class."@en ;
+                    dcterms:domainIncludes mod:SemanticArtefact ;
+                    dcterms:issued "2010-01-26"^^xsd:date ;
+                    pav:derivedFrom <https://w3id.org/mod/1.4> ;
+                    pav:importedOn "2018-08-02"^^xsd:date ;
+                    rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
+                    rdfs:label "class partition"@en ,
+                               "partition des classes"@fr ;
+                    prov:wasInfluencedBy fair:F2 .
+
+
+###  http://rdfs.org/ns/void#propertyPartition
+void:propertyPartition rdf:type owl:AnnotationProperty ;
+                       rdfs:subPropertyOf void:subset ;
+                       rdfs:domain void:Dataset ;
+                       rdfs:range void:Dataset ;
+                       dcterms:description "VOID: A subset of a void:Dataset that contains only the triples of a certain rdf:Property."@en ;
+                       dcterms:domainIncludes mod:SemanticArtefact ;
+                       dcterms:issued "2010-01-26"^^xsd:date ;
+                       pav:derivedFrom <https://w3id.org/mod/1.4> ;
+                       pav:importedOn "2018-08-02"^^xsd:date ;
+                       rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
+                       rdfs:label "partition des propriétés"@fr ,
+                                  "property partition"@en ;
+                       prov:wasInfluencedBy fair:F2 .
+
+
 ###  http://rdfs.org/ns/void#subset
 void:subset rdf:type owl:AnnotationProperty .
 
@@ -1101,23 +1133,6 @@ pav:curatedBy rdf:type owl:ObjectProperty ;
 pav:curates rdf:type owl:ObjectProperty .
 
 
-###  http://rdfs.org/ns/void#classPartition
-void:classPartition rdf:type owl:AnnotationProperty ,
-                             owl:ObjectProperty ;
-                    rdfs:subPropertyOf void:subset ;
-                    rdfs:domain void:Dataset ;
-                    rdfs:range void:Dataset ;
-                    dcterms:description "VOID: A subset of a void:Dataset that contains only the entities of a certain rdfs:Class."@en ;
-                    dcterms:domainIncludes mod:SemanticArtefact ;
-                    dcterms:issued "2010-01-26"^^xsd:date ;
-                    pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                    pav:importedOn "2018-08-02"^^xsd:date ;
-                    rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
-                    rdfs:label "class partition"@en ,
-                               "partition des classes"@fr ;
-                    prov:wasInfluencedBy fair:F2 .
-
-
 ###  http://rdfs.org/ns/void#openSearchDescription
 void:openSearchDescription rdf:type owl:ObjectProperty ;
                            rdfs:domain void:Dataset ;
@@ -1132,23 +1147,6 @@ void:openSearchDescription rdf:type owl:ObjectProperty ;
                            rdfs:label "free-text search endpoint"@en ,
                                       "service de requêtage en texte libre"@fr ;
                            prov:wasInfluencedBy fair:F2 .
-
-
-###  http://rdfs.org/ns/void#propertyPartition
-void:propertyPartition rdf:type owl:AnnotationProperty ,
-                                owl:ObjectProperty ;
-                       rdfs:subPropertyOf void:subset ;
-                       rdfs:domain void:Dataset ;
-                       rdfs:range void:Dataset ;
-                       dcterms:description "VOID: A subset of a void:Dataset that contains only the triples of a certain rdf:Property."@en ;
-                       dcterms:domainIncludes mod:SemanticArtefact ;
-                       dcterms:issued "2010-01-26"^^xsd:date ;
-                       pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                       pav:importedOn "2018-08-02"^^xsd:date ;
-                       rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
-                       rdfs:label "partition des propriétés"@fr ,
-                                  "property partition"@en ;
-                       prov:wasInfluencedBy fair:F2 .
 
 
 ###  http://rdfs.org/ns/void#rootResource
