@@ -81,7 +81,7 @@
                                         <http://lexvo.org/id/iso639-1/es> ,
                                         <http://lexvo.org/id/iso639-1/fr> ;
                        dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
-                       dcterms:modified "2026-05-28" ;
+                       dcterms:modified "2026-12-04" ;
                        dcterms:publisher "Indian Statistical Institute, Bangalore Centre, India (https://www.isibang.ac.in)" ,
                                          "LIRMM, University of Montpellier, France (http://www.lirmm.fr)" ;
                        dcterms:relation dcat: ,
@@ -127,8 +127,11 @@
                                         <https://w3id.org/mod/1.2> ,
                                         <https://w3id.org/mod/1.4> ,
                                         <https://w3id.org/mod/2.0> ,
-                                        <https://w3id.org/mod/3.0> ;
-                       owl:versionInfo "3.2.5" ;
+                                        <https://w3id.org/mod/3.0> ,
+                                        <https://w3id.org/mod/3.1> ,
+                                        <https://w3id.org/mod/3.2> ;
+                       owl:versionIRI <https://w3id.org/mod/3.3> ;
+                       owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
                        dcat:byteSize "286Ko" ;
