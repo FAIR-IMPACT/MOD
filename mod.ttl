@@ -164,7 +164,7 @@
                                          "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
                        mod:URI "https://w3id.org/mod"^^xsd:anyURI ;
                        mod:acronym "MOD" ;
-                       mod:authorProperty pav:importedBy ;
+                       mod:authorProperty "http://purl.org/pav/importedBy"^^xsd:anyURI ;
                        mod:classesWithMoreThan25Children "0"^^xsd:integer ;
                        mod:classesWithNoLabel "0"^^xsd:integer ;
                        mod:comesFromTheSameDomain <http://omv.ontoware.org/2005/05/ontology> ,
@@ -180,8 +180,8 @@
                                               "How can one systematically and semantically capture the description of an ontology while relying on other existing metadata vocabularies?"@en ,
                                               "¿Cómo capturar de forma estandarizada y semántica la descripción de una ontología apoyándose en otros vocabularios de metadatos existentes?"@es ;
                        mod:conformsToKnowledgeRepresentationParadigm "OWL Ontology" ;
-                       mod:createdProperty dcterms:issued ;
-                       mod:definitionProperty dcterms:description ;
+                       mod:createdProperty "http://purl.org/dc/terms/issued"^^xsd:anyURI ;
+                       mod:definitionProperty "http://purl.org/dc/terms/description"^^xsd:anyURI ;
                        mod:designedForTask omv:ConfigurationTask ;
                        mod:endorsedBy <https://ontoportal.org> ;
                        mod:generalizes <http://kannel.open.ac.uk/ontology> ,
@@ -210,11 +210,11 @@
                        mod:hasFormalityLevel omv:Vocabulary ;
                        mod:hasRepresentationLanguage omv:OWL ;
                        mod:hasSyntax "http://www.w3.org/ns/formats/Turtle"^^xsd:anyURI ;
-                       mod:hierarchyProperty rdfs:subClassOf ;
+                       mod:hierarchyProperty "http://www.w3.org/2000/01/rdf-schema#subClassOf"^^xsd:anyURI ;
                        mod:knownUsage "MOD est utilisée par exemple dans AgroPortal (https://agroportal.eu) pour fournir des equivalences au sein du modèle de métadonnées d'ontologies."@fr ,
                                       "MOD is used for instance in AgroPortal (https://agroportal.eu) to provide equivalences in AgroPortal's ontology metadata model."@en ,
                                       "MOD se utiliza, por ejemplo, en AgroPortal (https://agroportal.eu) para proporcionar equivalencias en el modelo de metadatos de ontología de AgroPortal."@es ;
-                       mod:modifiedProperty pav:importedOn ;
+                       mod:modifiedProperty "http://purl.org/pav/importedOn"^^xsd:anyURI ;
                        mod:numberOfAgents "15"^^xsd:integer ;
                        mod:numberOfAxioms "2549"^^xsd:integer ;
                        mod:numberOfClasses "42"^^xsd:integer ;
@@ -225,8 +225,8 @@
                        mod:numberOfObjectProperties "70"^^xsd:integer ;
                        mod:numberOfProperties "141"^^xsd:integer ;
                        mod:numberOfUsingProjects "5"^^xsd:integer ;
-                       mod:obsoleteProperty owl:deprecated ;
-                       mod:prefLabelProperty rdfs:label ;
+                       mod:obsoleteProperty "http://www.w3.org/2002/07/owl#deprecated"^^xsd:anyURI ;
+                       mod:prefLabelProperty "http://www.w3.org/2000/01/rdf-schema#label"^^xsd:anyURI ;
                        mod:reliesOn <http://www.w3.org/ns/dcat> ;
                        mod:sampleQueries "For sample SPARQL queries to query MOD OWL knowledge base, see here: https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@en ,
                                          "Para ver ejemplos de consultas SPARQL para consultar la base de conocimiento MOD OWL, consulte aquí: https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@es ,
@@ -237,7 +237,7 @@
                                    <http://vocab.deri.ie/void> ;
                        mod:specializes <http://www.w3.org/ns/dcat> ;
                        mod:status "alpha" ;
-                       mod:synonymProperty skos:altLabel ;
+                       mod:synonymProperty "http://www.w3.org/2004/02/skos/core#altLabel"^^xsd:anyURI ;
                        mod:toDoList <https://github.com/FAIR-IMPACT/MOD/issues> ;
                        mod:usedEngineeringMethodology "MOD 1 a été conçu en examinant au total 23 vocabulaires de métadonnées standard existants (par exemple, Dublin Core, OMV, DCAT, VoID) et en sélectionnant les propriétés pertinentes pour décrire les ontologies. Ensuite, nous avons étudié l'analyse de l'utilisation des métadonnées au sein des ontologies et des référentiels d'ontologies. MOD 2 abandonne l'approche d'intégration de MOD 1 mais réintègre les propriétés de plusieurs vocabulaires de métadonnées obsolètes dans son propre espace de noms (DOOR, OMV, VOAF). MOD 2 est conçu comme une extension du vocabulaire de métadonnées DCAT 2. MOD3 a été construit comme une consolidation du profil DCAT 2 et inclut plusieurs autres propriétés pour différents objets (pas seulement mod:SemanticArtefact et mod:SemanticArtefactDistribution)."@fr ,
                                                       "MOD 1 ha sido diseñado revisando un total de 23 vocabularios de metadatos estándar existentes (por ejemplo, Dublin Core, OMV, DCAT, VoID) y seleccionando propiedades relevantes para describir ontologías. Luego, estudiamos el análisis del uso de metadatos dentro de las ontologías y los repositorios de ontologías. MOD 2 abandona el enfoque de integración de MOD 1, pero reincorpora propiedades de varios vocabularios de metadatos obsoletos dentro de su propio espacio de nombres (DOOR, OMV, VOAF). MOD 2 está diseñado como una extensión del vocabulario de metadatos DCAT 2. MOD3 se construyó como una consolidación del perfil DCAT 2 e incluye múltiples otras propiedades para diferentes objetos (no solo mod:SemanticArtefact y mod:SemanticArtefactDistribution)."@es ,
