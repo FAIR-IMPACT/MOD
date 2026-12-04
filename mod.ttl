@@ -2869,6 +2869,7 @@ dcterms:relation    rdf:type                owl:AnnotationProperty ;
                                             "relation"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "DCTERMS: A related resource. SCHEMA: A pointer to another, somehow related product (or multiple products)."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2008-01-14"^^xsd:date ;
