@@ -302,6 +302,7 @@ cc:useGuidelines rdf:type owl:AnnotationProperty ;
                                      mod:SemanticArtefactDistribution ;
                  dcterms:description "CC: A related resource which defines non-binding use guidelines for the work. SCHEMA: The schema.org usageInfo property indicates further information about a CreativeWork. This property is applicable both to works that are freely available and to those that require payment or other transactions. It can reference additional information, e.g. community expectations on preferred linking and citation conventions, as well as purchasing details. For something that can be commercially licensed, usageInfo can provide detailed, resource-specific information about licensing options."@en ;
                  dcterms:issued "2008-03-03"^^xsd:date ;
+                 dcterms:relation schema:usageInfo ;
                  pav:derivedFrom <https://w3id.org/mod/1.4> ;
                  pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy <http://creativecommons.org/ns> ;
@@ -386,6 +387,7 @@ dcterms:abstract rdf:type owl:AnnotationProperty ;
                                      mod:SemanticArtefactCatalog ;
                  dcterms:description "DCTERMS: A summary of the resource. SCHEMA: An abstract is a short description that summarizes a CreativeWork."@en ;
                  dcterms:issued "2000-07-11"^^xsd:date ;
+                 dcterms:relation schema:abstract ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
@@ -403,6 +405,8 @@ dcterms:accessRights rdf:type owl:AnnotationProperty ;
                      dcam:rangeIncludes dcterms:RightsStatement ;
                      dcterms:description "DCTERMS: Information about who access the resource or an indication of its security status. Access Rights may include information regarding access or restrictions based on privacy, security, or other policies. MOD: Information on access (i.e., read, download) to an ontology. SCHEMA: Conditions that affect the availability of, or method(s) of access to, an item. Typically used for real world items such as an ArchiveComponent held by an ArchiveOrganization. This property is not suitable for use as a general Web access control mechanism. It is expressed only in natural language."@en ;
                      dcterms:issued "2003-02-15"^^xsd:date ;
+                     dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/accessibility> ,
+                                      schema:conditionsOfAccess ;
                      pav:derivedFrom <https://w3id.org/mod/1.0> ;
                      pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy dcterms: ;
@@ -439,6 +443,7 @@ dcterms:accrualPeriodicity rdf:type owl:AnnotationProperty ;
                            dcam:rangeIncludes dcterms:Frequency ;
                            dcterms:description "DCTERMS: The frequency with which items are added to a collection. Recommended practice is to use a value from the Collection Description Frequency Vocabulary. SCHEMA: Defines the frequency at which Events will occur according to a schedule Schedule. The intervals between events should be defined as a Duration of time."@en ;
                            dcterms:issued "2005-06-13"^^xsd:date ;
+                           dcterms:relation schema:repeatFrequency ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
                            pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy dcterms: ;
@@ -476,6 +481,9 @@ dcterms:alternative rdf:type owl:AnnotationProperty ;
                                         mod:SemanticArtefactCatalog ;
                     dcterms:description "DCTERMS: An alternative name for the resource. The distinction between titles and alternative titles is application-specific. SKOS: The preferred and alternative labels are useful when generating or creating human-readable representations of a knowledge organization system. SCHEMA: An alias for the item. A short label that is used by some communities to refer to a dataset (see 'preferredPrefix')."@en ;
                     dcterms:issued "2000-07-11"^^xsd:date ;
+                    dcterms:relation idot:alternatePrefix ,
+                                     skos:altLabel ,
+                                     schema:alternateName ;
                     pav:derivedFrom <https://w3id.org/mod/1.2> ;
                     pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy dcterms: ;
@@ -493,6 +501,8 @@ dcterms:audience rdf:type owl:AnnotationProperty ;
                  dcam:rangeIncludes dcterms:AgentClass ;
                  dcterms:description "DCTERMS: a class of entity for whom the resource is intended or useful (public visé ou recommandé pour la ressource). DOAP: Description of target user base. SCHEMA: An intended audience, i.e. a group for whom something was created."@en ;
                  dcterms:issued "2001-05-21"^^xsd:date ;
+                 dcterms:relation doap:audience ,
+                                  schema:audience ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
@@ -511,6 +521,9 @@ dcterms:bibliographicCitation rdf:type owl:AnnotationProperty ;
                                                   mod:SemanticArtefactCatalog ;
                               dcterms:description "DCTERMS: A bibliographic reference for the resource. Recommended practice is to include sufficient bibliographic detail to identify the resource as unambiguously as possible. OMV: List of bibliographic references describing the ontology and its applications. FOAF: A document that this thing is the primary topic of"@en ;
                               dcterms:issued "2003-02-15"^^xsd:date ;
+                              dcterms:relation omv:reference ,
+                                               foaf:isPrimaryTopicOf ,
+                                               schema:citation ;
                               pav:derivedFrom <https://w3id.org/mod/1.2> ;
                               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                               rdfs:isDefinedBy dcterms: ;
@@ -543,6 +556,13 @@ dcterms:contributor rdf:type owl:AnnotationProperty ;
                     dcam:rangeIncludes dcterms:Agent ;
                     dcterms:description "DCTERMS: An entity responsible for making contributions to the resource. OMV: Contributors to the creation of the ontology. PAV: The resource was contributed to by the given agent. SCHEMA: A secondary contributor to the CreativeWork or Event. DOAP: Project contributor."@en ;
                     dcterms:issued "2008-01-14"^^xsd:date ;
+                    dcterms:relation omv:hasContributor ,
+                                     pav:contributedBy ,
+                                     doap:developer ,
+                                     doap:helper ,
+                                     <http://www.geneontology.org/formats/oboInOwl#saved-by> ,
+                                     <http://www.geneontology.org/formats/oboInOwl#savedBy> ,
+                                     schema:contributor ;
                     pav:derivedFrom <https://w3id.org/mod/1.0> ;
                     pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy dcterms: ;
@@ -563,6 +583,8 @@ dcterms:coverage rdf:type owl:AnnotationProperty ;
                                     dcterms:Period ;
                  dcterms:description "DCTERMS: The spatial or temporal topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant. Spatial topic and spatial applicability may be a named place or a location specified by its geographic coordinates. Temporal topic may be a named period, date, or date range. SCHEMA: The spatialCoverage of a CreativeWork indicates the place(s) which are the focus of the content. SCHEMA: The temporalCoverage of a CreativeWork indicates the period that the content applies to, i.e. that it describes, either as a DateTime or as a textual string indicating a time period in ISO 8601 time interval format."@en ;
                  dcterms:issued "2008-01-14"^^xsd:date ;
+                 dcterms:relation schema:spatialCoverage ,
+                                  schema:temporalCoverage ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
@@ -583,6 +605,16 @@ dcterms:created rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactDistribution ;
                 dcterms:description "DCTERMS:date: A point or period of time associated with an event in the lifecycle of the resource. DCTERMS:created: Date of creation of the resource. PROV: Generation is the completion of production of a new entity by an activity. This entity did not exist before generation and becomes available for usage after this generation. PAV: The date this resource was authored. PAV: The date this resource was contributed to. PAV: The date of creation of the resource representation. DOAP: Date when something was created, in YYYY-MM-DD form. e.g. 2004-04-05. SCHEMA: The date on which the CreativeWork was created or the item was added to a DataFeed. DOAP: Date when something was created, in YYYY-MM-DD form. e.g. 2004-04-05."@en ;
                 dcterms:issued "2000-07-11"^^xsd:date ;
+                dcterms:relation omv:creationDate ,
+                                 pav:authoredOn ,
+                                 pav:contributedOn ,
+                                 pav:createdOn ,
+                                 doap:created ,
+                                 <http://www.geneontology.org/formats/oboInOwl#date> ,
+                                 <http://www.geneontology.org/formats/oboInOwl#hasDate> ,
+                                 <http://www.isibang.ac.in/ns/mod/1.1/creationDate> ,
+                                 prov:generatedAtTime ,
+                                 schema:dateCreated ;
                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
@@ -601,6 +633,14 @@ dcterms:creator rdf:type owl:AnnotationProperty ;
                 dcam:rangeIncludes dcterms:Agent ;
                 dcterms:description "OMV: Main responsible for the creation of the ontology. DCTERMS: An entity primarily responsible for making the resource. FOAF: An agent that made this thing. PROV: Attribution is the ascribing of an entity to an agent. PAV:authoredBy: An agent that originated or gave existence to the work that is expressed by the digital resource. PAV:createdBy: An agent primary responsible for making the digital artifact or resource representation. DOAP: Maintainer of a project, a project leader. SCHEMA:author: The author of this content or rating. SCHEMA:creator: The creator/author of this CreativeWork. This is the same as the Author property for CreativeWork. DCAT: The entity responsible for producing the resource."@en ;
                 dcterms:issued "2008-01-14"^^xsd:date ;
+                dcterms:relation omv:creator ,
+                                 pav:authoredBy ,
+                                 pav:createdBy ,
+                                 doap:maintainer ,
+                                 prov:wasAttributedTo ,
+                                 foaf:maker ,
+                                 schema:author ,
+                                 schema:creator ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
@@ -624,6 +664,8 @@ dcterms:dateSubmitted rdf:type owl:AnnotationProperty ;
                                           mod:SemanticArtefactDistribution ;
                       dcterms:description "DCTERMS:submitted: Date of submission of the resource. DCTERMS:issued: Date of formal issuance (e.g., publication) of the resource. SCHEMA: Date of first broadcast/publication. "@en ;
                       dcterms:issued "2002-07-13"^^xsd:date ;
+                      dcterms:relation dcterms:issued ,
+                                       schema:datePublished ;
                       pav:derivedFrom <https://w3id.org/mod/1.2> ;
                       pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy dcterms: ;
@@ -640,6 +682,9 @@ dcterms:description rdf:type owl:AnnotationProperty ;
                                         mod:SemanticArtefactDistribution ;
                     dcterms:description "DCTERMS: An account of the resource. Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource. OMV: Free text description of an ontology. SCHEMA: A description of the item. DOAP: Plain text description of a project, of 2-4 sentences in length. DCAT: A free-text account of the item."@en ;
                     dcterms:issued "2008-01-14"^^xsd:date ;
+                    dcterms:relation omv:description ,
+                                     doap:description ,
+                                     schema:description ;
                     pav:derivedFrom <https://w3id.org/mod/1.0> ;
                     pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy dcterms: ;
@@ -657,6 +702,8 @@ dcterms:hasFormat rdf:type owl:AnnotationProperty ;
                   dcam:domainIncludes mod:SemanticArtefact ;
                   dcterms:description "DCTERMS: A related resource that is substantially the same as the pre-existing described resource, but in another format."@en ;
                   dcterms:issued "2000-07-11"^^xsd:date ;
+                  dcterms:relation <http://www.isibang.ac.in/ns/mod/1.2/syntax> ,
+                                   schema:hasPart ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy dcterms: ;
@@ -674,6 +721,9 @@ dcterms:hasPart rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
                 dcterms:description "DCTERMS: A related resource that is included either physically or logically in the described resource. SCHEMA: Indicates an item or CreativeWork that is part of this item, or CreativeWork (in some sense). ADMS: Links to a sample of an Asset (which is itself an Asset)."@en ;
                 dcterms:issued "2000-07-11"^^xsd:date ;
+                dcterms:relation <http://www.geneontology.org/formats/oboInOwl#hasSubset> ,
+                                 adms:sample ,
+                                 schema:hasPart ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
@@ -690,6 +740,9 @@ dcterms:identifier rdf:type owl:AnnotationProperty ;
                                        mod:SemanticArtefactCatalog ;
                    dcterms:description "DCTERMS: An unambiguous reference to the resource within a given context. Recommended practice is to identify the resource by means of a string conforming to an identification system. Examples include International Standard Book Number (ISBN), Digital Object Identifier (DOI), and Uniform Resource Name (URN).  Persistent identifiers should be provided as HTTP URIs. SKOS: A notation is a string of characters such as 'T58.5' or '303.4833' used to uniquely identify a concept within the scope of a given concept scheme. ADMS: adms:identifier is used to link any resource to an instance of adms:Identifier which is its range. N.B. it is not appropriate to use dcterms:identifer to link to the Identifier class as its range is rdfs:Literal. ADMS uses this to provide any identifier for the Asset. SCHEMA: The identifier property represents any kind of identifier for any kind of Thing, such as ISBNs, GTIN codes, UUIDs etc. Schema.org provides dedicated properties for representing many of these, either as textual strings or as URL (URI) links. DCAT: A unique identifier of the item."@en ;
                    dcterms:issued "2008-01-14"^^xsd:date ;
+                   dcterms:relation skos:notation ,
+                                    adms:identifier ,
+                                    schema:identifier ;
                    pav:derivedFrom <https://w3id.org/mod/1.0> ;
                    pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy dcterms: ;
@@ -707,6 +760,8 @@ dcterms:isFormatOf rdf:type owl:AnnotationProperty ;
                    dcam:domainIncludes mod:SemanticArtefact ;
                    dcterms:description "DCTERMS: A related resource that is substantially the same as the described resource, but in another format."@en ;
                    dcterms:issued "2000-07-11"^^xsd:date ;
+                   dcterms:relation <http://www.isibang.ac.in/ns/mod/1.2/syntax> ,
+                                    schema:hasPart ;
                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
                    pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy dcterms: ;
@@ -723,6 +778,10 @@ dcterms:isPartOf rdf:type owl:AnnotationProperty ;
                                      mod:SemanticArtefactCatalog ;
                  dcterms:description "DCTERMS: A related resource in which the described resource is physically or logically included. MOD: Shall be used to identify a subset or a view of an ontology. DOOR: An ontology is included in another if its model is contained in the one of the other ontology. SCHEMA: Indicates an item or CreativeWork that this item, or CreativeWork (in some sense), is part of."@en ;
                  dcterms:issued "2000-07-11"^^xsd:date ;
+                 dcterms:relation door:includedIn ,
+                                  void:subset ,
+                                  <http://www.isibang.ac.in/ns/mod/1.1/module> ,
+                                  schema:isPartOf ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
@@ -759,6 +818,9 @@ dcterms:language rdf:type owl:AnnotationProperty ;
                  dcam:rangeIncludes dcterms:LinguisticSystem ;
                  dcterms:description "DCTERMS: A language of the resource. Recommended practice is to use either a non-literal value representing a language from a controlled vocabulary such as ISO 639-2 or ISO 639-3, or a literal value consisting of an IETF Best Current Practice 47 [[IETF-BCP47](https://tools.ietf.org/html/bcp47)] language tag. OMV: The language of the content of the ontology, i.e. English, French, etc. DOAP: ISO language code a project has been translated into."@en ;
                  dcterms:issued "2008-01-14"^^xsd:date ;
+                 dcterms:relation omv:naturalLanguage ,
+                                  doap:language ,
+                                  schema:inLanguage ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
@@ -777,6 +839,9 @@ dcterms:license rdf:type owl:AnnotationProperty ;
                 dcam:rangeIncludes dcterms:LicenseDocument ;
                 dcterms:description "DCTERMS: A legal document giving official permission to do something with the resource. Recommended practice is to identify the license document with a URI. If this is not possible or feasible, a literal value that identifies the license may be provided. DCTERMS:rights Information about rights held in and over the resource. OMV: Underlying license model. SCHEMA: A license document that applies to this content, typically indicated by URL."@en ;
                 dcterms:issued "2004-06-14"^^xsd:date ;
+                dcterms:relation cc:license ,
+                                 omv:license ,
+                                 schema:license ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
@@ -797,6 +862,10 @@ dcterms:modified rdf:type owl:AnnotationProperty ;
                                      mod:SemanticArtefactDistribution ;
                  dcterms:description "OMV: Date of the last modification made to the ontology. DCTERMS:Date on which the resource was changed. PAV: The date of the last update of the resource. An update is a change which did not warrant making a new resource related using pav:previousVersion, for instance correcting a spelling mistake. SCHEMA: The date on which the CreativeWork was most recently modified or when the item's entry was modified within a DataFeed."@en ;
                  dcterms:issued "2000-07-11"^^xsd:date ;
+                 dcterms:relation omv:modificationDate ,
+                                  pav:lastUpdateOn ,
+                                  <http://www.isibang.ac.in/ns/mod/1.1/creationDate> ,
+                                  schema:dateModified ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
@@ -814,6 +883,10 @@ dcterms:publisher rdf:type owl:AnnotationProperty ;
                   dcam:rangeIncludes dcterms:Agent ;
                   dcterms:description "DCTERMS: An entity responsible for making the resource available. SCHEMA:publisher: The publisher of creative work. SCHEMA:sourceOrganization: The Organization on whose behalf the creator was working. SCHEMA:provider The service provider, service operator, or service performer; the goods producer. Another party (a seller) may offer those services or goods on behalf of the provider. A provider may also serve as the seller. ADMS: The name of the agency that issued the identifier. DCAT: The entity responsible for making the item available."@en ;
                   dcterms:issued "2008-01-14"^^xsd:date ;
+                  dcterms:relation adms:schemaAgency ,
+                                   schema:provider ,
+                                   schema:publisher ,
+                                   schema:sourceOrganization ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
                   pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy dcterms: ;
@@ -831,6 +904,7 @@ dcterms:relation rdf:type owl:AnnotationProperty ;
                                      mod:SemanticArtefactCatalog ;
                  dcterms:description "DCTERMS: A related resource. SCHEMA: A pointer to another, somehow related product (or multiple products)."@en ;
                  dcterms:issued "2008-01-14"^^xsd:date ;
+                 dcterms:relation schema:isRelatedTo ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
@@ -850,6 +924,7 @@ dcterms:rightsHolder rdf:type owl:AnnotationProperty ;
                      dcam:rangeIncludes dcterms:Agent ;
                      dcterms:description "DCTERMS: A person or organization owning or managing rights over the resource. MOD: The person who can be contacted to enquire about an ontology. SCHEMA: The party holding the legal copyright to the CreativeWork. DCAT: Relevant contact information for the cataloged resource. Use of vCard is recommended."@en ;
                      dcterms:issued "2004-06-14"^^xsd:date ;
+                     dcterms:relation schema:copyrightHolder ;
                      pav:derivedFrom <https://w3id.org/mod/1.2> ;
                      pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy dcterms: ;
@@ -868,6 +943,12 @@ dcterms:source rdf:type owl:AnnotationProperty ;
                                    mod:SemanticArtefactCatalog ;
                dcterms:description "DCTERMS: A related resource from which the described resource is derived. MOD: The ontology(ies) referred to while creating the present ontology. PROV: Influence is the capacity of an entity, activity, or agent to have an effect on the character, development, or behavior of another by means of usage, start, end, generation, invalidation, communication, derivation, attribution, association, or delegation. PROV: A derivation is a transformation of an entity into another, an update of an entity resulting in a new one, or the construction of a new entity based on a pre-existing entity. PAV: Derived from a different resource. NKOS: A resource used as the source for a derivative resource."@en ;
                dcterms:issued "2008-01-14"^^xsd:date ;
+               dcterms:relation pav:derivedFrom ,
+                                <http://w3id.org/nkos#basedOn> ,
+                                <http://www.isibang.ac.in/ns/mod/1.0/sourceOntology> ,
+                                prov:wasDerivedFrom ,
+                                prov:wasInfluencedBy ,
+                                schema:isBasedOn ;
                pav:derivedFrom <https://w3id.org/mod/1.0> ;
                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy dcterms: ;
@@ -884,6 +965,10 @@ dcterms:subject rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
                 dcterms:description "DCTERMS: The topic of the resource. OMV: Typically, the domain can refer to established topic hierarchies such as the general purpose topic hierarchy DMOZ or the domain specific topic hierarchy ACM for the computer science domain. SCHEMA: The subject matter of the content. DCAT: A main category of the resource. A resource can have multiple themes. FOAF: A topic of some page or document."@en ;
                 dcterms:issued "2008-01-14"^^xsd:date ;
+                dcterms:relation omv:hasDomain ,
+                                 dcat:theme ,
+                                 foaf:topic ,
+                                 schema:about ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
@@ -903,6 +988,12 @@ dcterms:title rdf:type owl:AnnotationProperty ;
                                   mod:SemanticArtefactDistribution ;
               dcterms:description "DCTERMS: A name given to the resource. OMV: The name by which an ontology is formally known. RDFS: A human-readable name for the subject. FOAF: A name for some thing. SKOS: The preferred and alternative labels are useful when generating or creating human-readable representations of a knowledge organization system. SCHEMA: The name of the item."@en ;
               dcterms:issued "2008-01-14"^^xsd:date ;
+              dcterms:relation cc:attributionName ,
+                               omv:name ,
+                               rdfs:label ,
+                               skos:prefLabel ,
+                               foaf:name ,
+                               schema:name ;
               pav:derivedFrom <https://w3id.org/mod/1.2> ;
               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy dcterms: ;
@@ -920,6 +1011,8 @@ dcterms:type rdf:type owl:AnnotationProperty ;
                                  mod:SemanticArtefactCatalog ;
              dcterms:description "DCTERMS: The nature or genre of the resource. Recommended practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [[DCMI-TYPE](http://dublincore.org/documents/dcmi-type-vocabulary/)]. To describe the file format, physical medium, or dimensions of the resource, use the property Format. OMV: The nature of the content of the ontology. SCHEMA: An additional type for the item, typically used for adding more specific types from external vocabularies in microdata syntax."@en ;
              dcterms:issued "2008-01-14"^^xsd:date ;
+             dcterms:relation omv:isOfType ,
+                              schema:additionalType ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy dcterms: ;
@@ -937,6 +1030,8 @@ dcterms:valid rdf:type owl:AnnotationProperty ;
               dcam:domainIncludes mod:SemanticArtefactDistribution ;
               dcterms:description "DCTERMS: Date (often a range) of validity of a resource. PROV: Invalidation is the start of the destruction, cessation, or expiry of an existing entity by an activity. The entity is no longer available for use (or further invalidation) after invalidation. Any generation or usage of an entity precedes its invalidation. SCHEMA: The end date and time of the item (in ISO 8601 date format)."@en ;
               dcterms:issued "2000-07-11"^^xsd:date ;
+              dcterms:relation prov:invalidatedAtTime ,
+                               schema:endDate ;
               pav:derivedFrom <https://w3id.org/mod/1.2> ;
               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy dcterms: ;
@@ -952,6 +1047,7 @@ vann:changes rdf:type owl:AnnotationProperty ;
                                  mod:SemanticArtefactCatalog ;
              dcterms:description "VANN: A reference to a resource that describes changes between this version of a vocabulary and the previous. SCHEMA: Description of what changed in this version."@en ;
              dcterms:issued "2005-04-01"^^xsd:date ;
+             dcterms:relation schema:releaseNotes ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy vann: ;
@@ -967,6 +1063,7 @@ vann:example rdf:type owl:AnnotationProperty ;
                                  mod:SemanticArtefactCatalog ;
              dcterms:description "VANN: A reference to a resource that provides an example of how this resource can be used. SCHEMA: Example/instance/realization/derivation of the concept of this creative work. eg. The paperback edition, first edition, or eBook."@en ;
              dcterms:issued "2005-04-01"^^xsd:date ;
+             dcterms:relation schema:workExample ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy vann: ;
@@ -982,6 +1079,9 @@ vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty ;
                                                   mod:SemanticArtefactCatalog ;
                               dcterms:description "VANN: The preferred namespace prefix to use when using terms from this vocabulary in an XML document. IDOT: Short label that is commonly used to refer to the dataset. Often utilised to identify the dataset in IRIs for specific items (or records). This may also stand in place of the base IRI of the dataset (e.g. see http://prefix.cc)."@en ;
                               dcterms:issued "2005-04-01"^^xsd:date ;
+                              dcterms:relation idot:preferredPrefix ,
+                                               <http://www.geneontology.org/formats/oboInOwl#default-namespace> ,
+                                               <http://www.geneontology.org/formats/oboInOwl#hasDefaultNamespace> ;
                               pav:derivedFrom <https://w3id.org/mod/1.2> ;
                               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                               rdfs:isDefinedBy vann: ;
@@ -997,6 +1097,7 @@ vann:preferredNamespaceUri rdf:type owl:AnnotationProperty ;
                                                mod:SemanticArtefactCatalog ;
                            dcterms:description "VANN: The preferred namespace URI to use when using terms from this vocabulary in an XML document. VOID: A URI that is a common string prefix of all the entity URIs in a void:Dataset."@en ;
                            dcterms:issued "2005-04-01"^^xsd:date ;
+                           dcterms:relation void:uriSpace ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
                            pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy vann: ;
@@ -1049,6 +1150,7 @@ void:uriRegexPattern rdf:type owl:AnnotationProperty ;
                                          mod:SemanticArtefactCatalog ;
                      dcterms:description "VOID: A regular expression that matches the URIs of a void:Dataset's entities. IDOT: Regular expression describing alphanumeric strings used to identify items (or records) in a dataset."@en ;
                      dcterms:issued "2010-01-26"^^xsd:date ;
+                     dcterms:relation idot:identifierPattern ;
                      pav:derivedFrom <https://w3id.org/mod/1.4> ;
                      pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
@@ -1098,6 +1200,9 @@ rdfs:comment rdf:type owl:AnnotationProperty ;
                                  mod:SemanticArtefactCatalog ;
              dcterms:description "RDFS: A description of the subject resource. OMV: Additional information about the ontology that is not included somewhere else (e.g. information that you do not want to include in the documentation). ADMS: A description of changes between this version and the previous version of the Asset."@en ;
              dcterms:issued "2002-04-30"^^xsd:date ;
+             dcterms:relation omv:notes ,
+                              dcterms:description ,
+                              adms:versionNotes ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://www.w3.org/2000/01/rdf-schema> ;
@@ -1113,6 +1218,8 @@ owl:backwardCompatibleWith rdf:type owl:AnnotationProperty ;
                            dcam:domainIncludes mod:SemanticArtefact ;
                            dcterms:description "OWL: This identifies the specified ontology as a prior version of the containing ontology, and further indicates that it is backward compatible with it. OMV: The ontology metadata instance which describes an ontology that is a compatible prior version of the ontology described by this ontology metadata Instance. DOOR: The relation of being a compatible new version from owl."@en ;
                            dcterms:issued "2004-02-10"^^xsd:date ;
+                           dcterms:relation door:backwardCompatibleWith ,
+                                            omv:isBackwardCompatibleWith ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
                            pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
@@ -1132,6 +1239,8 @@ owl:deprecated rdf:type owl:AnnotationProperty ;
                                    mod:SemanticArtefactDistribution ;
                dcterms:description "OWL: The annotation property that indicates that a given entity has been deprecated. IDOT: Indicates if the current dataset is obsolete (not provided any more to the public community). Value can either be 'true' or 'false' (xsd:boolean). The statement is usually omitted if 'false'."@en ;
                dcterms:issued "2004-02-10"^^xsd:date ;
+               dcterms:relation idot:obsolete ,
+                                <http://www.isibang.ac.in/ns/mod/1.1/deprecated> ;
                pav:derivedFrom <https://w3id.org/mod/1.1> ;
                pav:importedOn "2016-09-02T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
@@ -1147,6 +1256,8 @@ owl:incompatibleWith rdf:type owl:AnnotationProperty ;
                      dcam:domainIncludes mod:SemanticArtefact ;
                      dcterms:description "OWL: This indicates that the containing ontology is a later version of the referenced ontology, but is not backward compatible with it. OMV: The described ontology is a later version of the ontology described by the metadata specified, but is not backward compatible with it. It can be used to explicitly state that ontology cannot upgrade to use the new version without checking whether changes are required. "@en ;
                      dcterms:issued "2004-02-10"^^xsd:date ;
+                     dcterms:relation door:owlIncompatibleWith ,
+                                      omv:isIncompatibleWith ;
                      pav:derivedFrom <https://w3id.org/mod/1.2> ;
                      pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
@@ -1162,6 +1273,11 @@ owl:priorVersion rdf:type owl:AnnotationProperty ;
                  dcam:domainIncludes mod:SemanticArtefact ;
                  dcterms:description "OWL: This identifies the specified ontology as a prior version of the containing ontology. OMV: Contains a reference to another ontology metadata instance. DCTERMS: A related resource of which the described resource is a version, edition, or adaptation. PROV: A revision is a derivation for which the resulting entity is a revised version of some original. The implication here is that the resulting entity contains substantial content from the original. DOOR: Prior version relation from OWL. ADMS: A link to the previous version of the Asset."@en ;
                  dcterms:issued "2004-02-10"^^xsd:date ;
+                 dcterms:relation door:priorVersion ,
+                                  omv:hasPriorVersion ,
+                                  dcterms:isVersionOf ,
+                                  adms:prev ,
+                                  prov:wasRevisionOf ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
@@ -1179,6 +1295,14 @@ owl:versionInfo rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
                 dcterms:description "MOD: The version of the released ontology. OMV: The version information of the ontology. OWL: The annotation property that provides version information for an ontology or another OWL construct. PAV: The version number of a resource. This is a freetext string, typical values are '1.5' or '21'. DOAP: A project release. DCAT: The version indicator (name or identifier) of a resource."@en ;
                 dcterms:issued "2004-02-10"^^xsd:date ;
+                dcterms:relation omv:version ,
+                                 pav:version ,
+                                 doap:release ,
+                                 <http://www.geneontology.org/formats/oboInOwl#data-version> ,
+                                 <http://www.geneontology.org/formats/oboInOwl#hasVersion> ,
+                                 <http://www.isibang.ac.in/ns/mod/1.0/version> ,
+                                 dcat:version ,
+                                 schema:version ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
@@ -1300,6 +1424,8 @@ schema:funding rdf:type owl:AnnotationProperty ;
                                    mod:SemanticArtefactCatalog ;
                dcterms:description "SCHEMA: A Grant that directly or indirectly provide funding or sponsorship for this item."@en ;
                dcterms:issued "2022-03-17"^^xsd:date ;
+               dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/sponsoredBy> ,
+                                schema:funder ;
                pav:derivedFrom <https://w3id.org/mod/3.1> ;
                pav:importedOn "2024-06-02T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy schema: ;
@@ -1362,6 +1488,7 @@ mod:acronym rdf:type owl:AnnotationProperty ;
             rdfs:range xsd:string ;
             dcterms:description "MOD: Short acronym label, often used as an identifier within some ontology platforms such as BioPortal or OBO Foundry. OMV: A short name by which an ontology is formally known."@en ;
             dcterms:issued "2009-12-24"^^xsd:date ;
+            dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/acronym> ;
             pav:derivedFrom <https://w3id.org/mod/1.0> ;
             pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -1402,6 +1529,8 @@ dcterms:hasVersion rdf:type owl:ObjectProperty ;
                    dcam:domainIncludes mod:SemanticArtefact ;
                    dcterms:description "DCTERMS: a related resource that is a version, edition, or adaptation of the described resource. MOD: A related ontology that is a version, edition, or adaptation of the described ontology. PAV: This resource has a more specific, versioned resource."@en ;
                    dcterms:issued "2000-07-11"^^xsd:date ;
+                   dcterms:relation pav:hasVersion ,
+                                    <http://www.isibang.ac.in/ns/mod/1.2/version> ;
                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
                    pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy dcterms: ;
@@ -1422,6 +1551,10 @@ pav:createdWith rdf:type owl:ObjectProperty ;
                                     mod:SemanticArtefactCatalog ;
                 dcterms:description "PAV: The software/tool used by the creator (pav:createdBy) when making the digital resource, for instance a word processor or an annotation tool. MOD: The tool used for the creation of an ontology. OMV: Information about the tool used to create the ontology. SCHEMA: The object that helped the agent perform the action. E.g. John wrote a book with a pen."@en ;
                 dcterms:issued "2014-08-28"^^xsd:date ;
+                dcterms:relation omv:usedOntologyEngineeringTool ,
+                                 <http://www.geneontology.org/formats/oboInOwl#auto-generated-by> ,
+                                 <http://www.isibang.ac.in/ns/mod/1.0/toolUsed> ,
+                                 schema:instrument ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy pav: ;
@@ -1441,6 +1574,7 @@ pav:curatedBy rdf:type owl:ObjectProperty ;
                                   mod:SemanticArtefactCatalogRecord ;
               dcterms:description "PAV: Specifies an agent specialist responsible for shaping the expression in an appropriate format. Often the primary agent responsible for ensuring the quality of the representation. MOD: A curator who restructures the previously authored content and shapes it to be appropriate for the intended representation (e.g. by normalizing the fields for being represented in a spreadsheet). SCHEMA: A maintainer of a Dataset, software package (SoftwareApplication), or other Project. A maintainer is a Person or Organization that manages contributions to, and/or publication of, some (typically complex) artifact. It is common for distributions of software and data to be based on 'upstream' sources."@en ;
               dcterms:issued "2014-08-28"^^xsd:date ;
+              dcterms:relation schema:maintainer ;
               pav:derivedFrom <https://w3id.org/mod/1.2> ;
               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy pav: ;
@@ -1467,6 +1601,7 @@ void:exampleResource rdf:type owl:ObjectProperty ;
                      dcam:domainIncludes mod:SemanticArtefact ;
                      dcterms:description "VOID: Example resource of dataset. IDOT: An example identifier used by one item (or record) from a dataset."@en ;
                      dcterms:issued "2010-01-26"^^xsd:date ;
+                     dcterms:relation idot:exampleIdentifier ;
                      pav:derivedFrom <https://w3id.org/mod/1.4> ;
                      pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
@@ -1499,6 +1634,8 @@ void:rootResource rdf:type owl:ObjectProperty ;
                   dcam:domainIncludes mod:SemanticArtefact ;
                   dcterms:description "VOID: A top concept or entry point for a void:Dataset that is structured in a tree-like fashion. All resources in a dataset can be reached by following links from its root resources in a small number of steps. MOD: This property is to provide the root class(es) of an ontology. This is automatically populated by taking the direct subclasses of owl:Thing. If the ontology is also defined as a unique skos:ConceptScheme, then this property should become equivalent of skos:hasTopConcept. SKOS: The property skos:hasTopConcept is, by convention, used to link a concept scheme to the SKOS concept(s) which are topmost in the hierarchical relations for that scheme."@en ;
                   dcterms:issued "2010-01-26"^^xsd:date ;
+                  dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/rootClasses> ,
+                                   skos:hasTopConcept ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
                   pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
@@ -1515,6 +1652,7 @@ doap:repository rdf:type owl:ObjectProperty ;
                                     mod:SemanticArtefactCatalog ;
                 dcterms:description "DOAP: Source code repository. SCHEMA: Link to the repository where the un-compiled, human readable code and related code is located (SVN, GitHub, CodePlex)."@en ;
                 dcterms:issued "2004"^^xsd:gYear ;
+                dcterms:relation schema:codeRepository ;
                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy doap: ;
@@ -1534,6 +1672,7 @@ adms:supportedSchema rdf:type owl:ObjectProperty ;
                      dcam:domainIncludes mod:SemanticArtefactCatalog ;
                      dcterms:description "ADMS: A schema according to which the Asset Repository can provide data about its content. SCHEMA: Media type, typically MIME format (see IANA site) of the content."@en ;
                      dcterms:issued "2013-08-01"^^xsd:date ;
+                     dcterms:relation schema:fileFormat ;
                      pav:derivedFrom <https://w3id.org/mod/3.2> ;
                      pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <http://www.w3.org/ns/adms> ;
@@ -1549,6 +1688,9 @@ dcat:accessURL rdf:type owl:ObjectProperty ;
                                    mod:SemanticArtefactDistribution ;
                dcterms:description "DCAT: A URL of a resource that gives access to a distribution of the dataset. E.g. landing page, feed, SPARQL endpoint. Use for all cases except a simple download link, in which case downloadURL is preferred. OMV: The location where the ontology can be found. It should be accessible via a URL. It can be the same as the value for URI property. DOAP: Web page from which the project software can be downloaded. SCHEMA: Actual bytes of the media object, for example the image file or video file."@en ;
                dcterms:issued "2014-01-16"^^xsd:date ;
+               dcterms:relation omv:resourceLocator ,
+                                doap:download-page ,
+                                schema:contentUrl ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -1586,6 +1728,7 @@ dcat:contactPoint rdf:type owl:ObjectProperty ;
                                       mod:SemanticArtefactCatalog ;
                   dcterms:description "DCAT: Relevant contact information for the cataloged resource. Use of vCard is recommended. SCHEMA: A maintainer of a Dataset, software package (SoftwareApplication), or other Project. A maintainer is a Person or Organization that manages contributions to, and/or publication of, some (typically complex) artifact. It is common for distributions of software and data to be based on 'upstream' sources." ;
                   dcterms:issued "2014-01-16"^^xsd:date ;
+                  dcterms:relation schema:contactPoint ;
                   pav:derivedFrom <https://w3id.org/mod/3.1> ;
                   pav:importedOn "2014-05-30T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -1604,6 +1747,7 @@ dcat:dataset rdf:type owl:ObjectProperty ;
              dcam:domainIncludes mod:SemanticArtefactCatalog ;
              dcterms:description "DCAT: A collection of data that is listed in the catalog. SCHEMA: A dataset contained in this catalog."@en ;
              dcterms:issued "2014-01-16"^^xsd:date ;
+             dcterms:relation schema:dataset ;
              pav:derivedFrom <https://w3id.org/mod/3.2> ;
              pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -1618,6 +1762,7 @@ dcat:distribution rdf:type owl:ObjectProperty ;
                   dcam:domainIncludes mod:SemanticArtefactCatalog ;
                   dcterms:description "DCAT: An available distribution of the dataset. SCHEMA: A downloadable form of this dataset, at a specific location, in a specific format."@en ;
                   dcterms:issued "2014-01-16"^^xsd:date ;
+                  dcterms:relation schema:distribution ;
                   pav:derivedFrom <https://w3id.org/mod/3.2> ;
                   pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -1632,6 +1777,9 @@ dcat:downloadURL rdf:type owl:ObjectProperty ;
                  dcam:domainIncludes mod:SemanticArtefactDistribution ;
                  dcterms:description "DCAT: The URL of the downloadable file in a given format. E.g. CSV file or RDF file. The format is indicated by the distribution's dct:format and/or dcat:mediaType. VOID: An RDF dump, partial or complete, of a void:Dataset. DOAP: Mirror of software download web page. SCHEMA: Actual bytes of the media object, for example the image file or video file."@en ;
                  dcterms:issued "2014-01-16"^^xsd:date ;
+                 dcterms:relation void:dataDump ,
+                                  doap:download-mirror ,
+                                  schema:contentUrl ;
                  pav:derivedFrom <https://w3id.org/mod/1.4> ;
                  pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -1650,6 +1798,13 @@ dcat:landingPage rdf:type owl:ObjectProperty ;
                                      mod:SemanticArtefactCatalog ;
                  dcterms:description "DCAT: A Web page that can be navigated to in a Web browser to gain access to the dataset, its distributions and/or additional information. MOD: A link to the documentation page on a thing. OMV: URL for further documentation. RDFS: Further information about the subject resource. DOAP: URL of Wiki for collaborative discussion of project. VANN: A reference to a resource that provides information on how this resource is to be used. SCHEMA: Further documentation describing the Web API in more detail. SCHEMA: URL of the item."@en ;
                  dcterms:issued "2014-01-16"^^xsd:date ;
+                 dcterms:relation omv:documentation ,
+                                  doap:wiki ,
+                                  <http://www.isibang.ac.in/ns/mod/1.0/document> ,
+                                  rdfs:seeAlso ,
+                                  schema:documentation ,
+                                  schema:url ,
+                                  <https://vocab.org/vann/usageNote> ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -1671,6 +1826,7 @@ dcat:qualifiedRelation rdf:type owl:ObjectProperty ;
                                            mod:SemanticArtefactCatalog ;
                        dcterms:description "DCAT: Link to a description of a relationship with another resource. PROV: Influence is the capacity of an entity, activity, or agent to have an effect on the character, development, or behavior of another by means of usage, start, end, generation, invalidation, communication, derivation, attribution, association, or delegation."@en ;
                        dcterms:issued "2020-02-20"^^xsd:date ;
+                       dcterms:relation schema:hasPart ;
                        pav:derivedFrom <https://w3id.org/mod/3.2> ;
                        pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -1814,6 +1970,7 @@ sd:endpoint rdf:type owl:InverseFunctionalProperty ,
                                 mod:SemanticArtefactDistribution ;
             dcterms:description "SD: Relates an instance of sd:Service to a SPARQL endpoint that implements the SPARQL Protocol service for the service. The object of the sd:endpoint property is an IRI. VOID: A SPARQL protocol endpoint that allows SPARQL query access to a void:Dataset."@en ;
             dcterms:issued "2013-03-21"^^xsd:date ;
+            dcterms:relation void:sparqlEndpoint ;
             pav:derivedFrom <https://w3id.org/mod/1.2> ;
             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <http://www.w3.org/ns/sparql-service-description> ;
@@ -1831,6 +1988,8 @@ foaf:depiction rdf:type owl:ObjectProperty ;
                                    mod:SemanticArtefactCatalog ;
                dcterms:description "FOAF: A depiction of some thing. DOAP: Web page with screenshots of project. An image of the item. This can be a URL or a fully described ImageObject."@en ;
                dcterms:issued "2014-01-14"^^xsd:date ;
+               dcterms:relation doap:screenshots ,
+                                schema:image ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy foaf: ;
@@ -1851,6 +2010,8 @@ foaf:fundedBy rdf:type owl:ObjectProperty ;
                                   mod:SemanticArtefactCatalog ;
               dcterms:description "MOD: An ontology that is sponsored by and developed under a project. FOAF: An organization funding a project or person. SCHEMA: A person or organization that supports (sponsors) something through some kind of financial contribution."@en ;
               dcterms:issued "2014-01-14"^^xsd:date ;
+              dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/sponsoredBy> ,
+                               schema:funder ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy foaf: ;
@@ -1871,6 +2032,10 @@ foaf:homepage rdf:type owl:InverseFunctionalProperty ,
                                   mod:SemanticArtefactCatalogRecord ;
               dcterms:description "FOAF: A homepage for some thing. MOD: An unambiguous reference to the resource within a given context. DOAP: URI of a blog related to a project. CC: The URL the creator of a Work would like used when attributing re-use. SCHEMA: Indicates a page (or other CreativeWork) for which this thing is the main entity being described."@en ;
               dcterms:issued "2014-01-14"^^xsd:date ;
+              dcterms:relation cc:attributionURL ,
+                               doap:blog ,
+                               <http://www.isibang.ac.in/ns/mod/1.0/homepage> ,
+                               schema:mainEntityOfPage ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy foaf: ;
@@ -1894,6 +2059,7 @@ foaf:logo rdf:type owl:InverseFunctionalProperty ,
                               mod:SemanticArtefactCatalog ;
           dcterms:description "FOAF: A logo representing some thing. SCHEMA: An associated logo."@en ;
           dcterms:issued "2014-01-14"^^xsd:date ;
+          dcterms:relation schema:logo ;
           pav:derivedFrom <https://w3id.org/mod/1.2> ;
           pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
           rdfs:isDefinedBy foaf: ;
@@ -1918,6 +2084,8 @@ foaf:primaryTopic rdf:type owl:FunctionalProperty ,
                   dcam:domainIncludes mod:SemanticArtefact ;
                   dcterms:description ""@en ;
                   dcterms:issued "2014-01-14"^^xsd:date ;
+                  dcterms:relation omv:keyClasses ,
+                                   schema:mainEntity ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy foaf: ;
@@ -1951,6 +2119,7 @@ schema:translationOfWork rdf:type owl:ObjectProperty ;
                          dcam:rangeIncludes mod:SemanticArtefact ;
                          dcterms:description "SCHEMA: The work that this work has been translated from. ADMS: Links Assets that are translations of each other."@en ;
                          dcterms:issued "2012-04-21"^^xsd:date ;
+                         dcterms:relation adms:translation ;
                          pav:derivedFrom <https://w3id.org/mod/1.4> ;
                          pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                          rdfs:isDefinedBy schema: ;
@@ -1968,6 +2137,8 @@ schema:workTranslation rdf:type owl:ObjectProperty ;
                        dcam:rangeIncludes mod:SemanticArtefact ;
                        dcterms:description "MOD: A pointer to the translated ontology(ies) for an existing ontology. SCHEMA: A work that is a translation of the content of this work. ADMS: Links Assets that are translations of each other."@en ;
                        dcterms:issued "2012-04-21"^^xsd:date ;
+                       dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/translation> ,
+                                        adms:translation ;
                        pav:derivedFrom <https://w3id.org/mod/1.0> ;
                        pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy schema: ;
@@ -1989,6 +2160,7 @@ mod:analytics rdf:type owl:ObjectProperty ;
               rdfs:range mod:Analytics ;
               dcterms:description "MOD: This property shall be used to store any analytics for an ontology. E.g., number of visits an ontology received in a portal, number of downloads, etc. The number of interactions for the CreativeWork using the WebSite or SoftwareApplication. The most specific child type of InteractionCounter should be used."@en ;
               dcterms:issued "2018-08-02"^^xsd:date ;
+              dcterms:relation schema:interactionStatistic ;
               pav:derivedFrom <https://w3id.org/mod/1.4> ;
               pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy <https://w3id.org/mod> ;
@@ -2005,6 +2177,7 @@ mod:comesFromTheSameDomain rdf:type owl:ObjectProperty ,
                            rdfs:subPropertyOf mod:semanticArtefactRelation ;
                            dcterms:description "DOOR: If the two ontologies come from the same domain (without any other details)."@en ;
                            dcterms:issued "2009-10-06"^^xsd:date ;
+                           dcterms:relation <http://kannel.open.ac.uk/ontology/comesFromTheSameDomain> ;
                            pav:derivedFrom <https://w3id.org/mod/1.4> ;
                            pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy <http://kannel.open.ac.uk/ontology> ;
@@ -2021,6 +2194,9 @@ mod:conformsToKnowledgeRepresentationParadigm rdf:type owl:ObjectProperty ;
                                               rdfs:range mod:KnowledgeRepresentationParadigm ;
                                               dcterms:description "MOD: A representation formalism that is followed to describe knowledge in an ontology. Examples include description logics, first order logic, etc. OMV: Information about the paradigm model used to create the ontology. DCTERMS: An established standard to which the described resource conforms."@en ;
                                               dcterms:issued "2009-12-24"^^xsd:date ;
+                                              dcterms:relation omv:conformsToKnowledgeRepresentationParadigm ,
+                                                               dcterms:conformsTo ,
+                                                               <http://www.isibang.ac.in/ns/mod/1.0/knowledgeRepresentationFormalism> ;
                                               pav:derivedFrom <https://w3id.org/mod/1.0> ;
                                               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                                               rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2057,6 +2233,7 @@ mod:endorsedBy rdf:type owl:ObjectProperty ;
                rdfs:range foaf:Agent ;
                dcterms:description "MOD: An ontology endorsed by an agent. OMV: The parties that have expressed support or approval to this ontology."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
+               dcterms:relation omv:endorsedBy ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2089,6 +2266,8 @@ mod:generalizes rdf:type owl:ObjectProperty ;
                 owl:inverseOf mod:specializes ;
                 dcterms:description "VOAF: Indicates that the subject vocabulary generalizes by some superclasses or superproperties the object vocabulary. PROV: Inverse property of specializationOf."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
+                dcterms:relation voaf:generalizes ,
+                                 prov:generalizationOf ;
                 pav:derivedFrom <https://w3id.org/mod/1.4> ;
                 pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2121,6 +2300,7 @@ mod:hasDisjunctionsWith rdf:type owl:ObjectProperty ;
                         rdfs:subPropertyOf mod:semanticArtefactRelation ;
                         dcterms:description "VOAF: Indicates that the subject vocabulary declares some disjunct classes with the object vocabulary."@en ;
                         dcterms:issued "2013-05-23"^^xsd:date ;
+                        dcterms:relation voaf:hasDisjunctionsWith ;
                         pav:derivedFrom <https://w3id.org/mod/1.4> ;
                         pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2137,6 +2317,7 @@ mod:hasDisparateModelling rdf:type owl:ObjectProperty ;
                                              mod:semanticArtefactRelation ;
                           dcterms:description "DOOR: Disagreements related to the conceptualization of the ontologies. Two ontologies are considered to have disparate modeling if they represent corresponding entities in different ways, e.g.  as an instance in one case and a class in the other."@en ;
                           dcterms:issued "2009-10-06"^^xsd:date ;
+                          dcterms:relation <http://kannel.open.ac.uk/ontology/hasDisparateModelling> ;
                           pav:derivedFrom <https://w3id.org/mod/1.4> ;
                           pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                           rdfs:isDefinedBy <http://kannel.open.ac.uk/ontology> ;
@@ -2152,6 +2333,9 @@ mod:hasEquivalencesWith rdf:type owl:ObjectProperty ;
                         rdfs:subPropertyOf mod:reliesOn ;
                         dcterms:description "VOAF: Indicates that the subject vocabulary declares some equivalent classes or properties with the object vocabulary. DOOR: Links two ontologies if there exists an alignment which covers a substantial part of the vocabulary (i.e., a proportion greater than a threshold). NKOS: A related resource with which the described resource is aligned."@en ;
                         dcterms:issued "2013-05-23"^^xsd:date ;
+                        dcterms:relation door:isAlignedTo ,
+                                         voaf:hasEquivalencesWith ,
+                                         <http://w3id.org/nkos#alignedWith> ;
                         pav:derivedFrom <https://w3id.org/mod/1.4> ;
                         pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2168,6 +2352,7 @@ mod:hasEvaluation rdf:type owl:ObjectProperty ;
                   rdfs:range mod:Evaluation ;
                   dcterms:description "MOD: This property makes a relationship between an ontology and its evaluation result."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
+                  dcterms:relation schema:review ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
                   pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
@@ -2187,6 +2372,9 @@ mod:metadataVoc rdf:type owl:ObjectProperty ;
                 rdfs:range mod:SemanticArtefact ;
                 dcterms:description "VOAF: Indicates that the subject vocabulary uses the object vocabulary in metadata at vocabulary or element level. SCHEMA: Indicates (by URL or string) a particular version of a schema used in some CreativeWork. MOD: A vocabulary(ies) that is used and/or referred to create the current ontology."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
+                dcterms:relation voaf:metadataVoc ,
+                                 <http://www.isibang.ac.in/ns/mod/1.0/vocabularyUsed> ,
+                                 schema:schemaVersion ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2204,6 +2392,8 @@ mod:reliesOn rdf:type owl:ObjectProperty ;
              owl:inverseOf mod:usedBy ;
              dcterms:description "MOD: A general property for different kind of case when a semantic resource relies or reuses another one. VOAF: Indicates that the subject vocabulary uses or extends some class or property of the object vocabulary. VOID: A vocabulary that is used in the dataset."@en ;
              dcterms:issued "2013-05-24"^^xsd:date ;
+             dcterms:relation voaf:reliesOn ,
+                              void:vocabulary ;
              pav:derivedFrom <https://w3id.org/mod/2.0> ;
              pav:importedOn "2021-12-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2219,6 +2409,7 @@ mod:semanticArtefactRelation rdf:type owl:ObjectProperty ;
                              rdfs:range mod:SemanticArtefact ;
                              dcterms:description "MOD: A general property for semantic artefact relations. DOOR: An ontology is related to another if one of the DOOR relations is satisfied."@en ;
                              dcterms:issued "2021-12-06"^^xsd:date ;
+                             dcterms:relation door:ontologyRelatedTo ;
                              pav:derivedFrom <https://w3id.org/mod/2.0> ;
                              pav:importedOn "2021-12-06T00:00:00"^^xsd:dateTime ;
                              rdfs:isDefinedBy <https://w3id.org/mod/2.0> ;
@@ -2233,6 +2424,8 @@ mod:similar rdf:type owl:ObjectProperty ;
             rdfs:subPropertyOf mod:semanticArtefactRelation ;
             dcterms:description "VOAF: Used to assert that two vocabularies are similar in scope and objectives, independently of the fact that they otherwise refer to each other. DOOR: Represents the meaning of 'how an ontology overlap/cover parts of the same area of interest of another ontology.'"@en ;
             dcterms:issued "2013-05-23"^^xsd:date ;
+            dcterms:relation <http://kannel.open.ac.uk/ontology/similarTo> ,
+                             voaf:similar ;
             pav:derivedFrom <https://w3id.org/mod/1.4> ;
             pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2248,6 +2441,9 @@ mod:specializes rdf:type owl:ObjectProperty ;
                 rdfs:subPropertyOf mod:semanticArtefactRelation ;
                 dcterms:description "DOOR: Evolution which involves a change only at the syntactic level. PROV: An entity that is a specialization of another shares all aspects of the latter, and additionally presents more specific aspects of the same thing as the latter. VOAF:Indicates that the subject vocabulary defines some subclasses or subproperties of the object vocabulary, or local restrictions on those."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
+                dcterms:relation door:explanationEvolution ,
+                                 voaf:specializes ,
+                                 prov:specializationOf ;
                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2264,6 +2460,8 @@ mod:toDoList rdf:type owl:ObjectProperty ;
                                  mod:SemanticArtefactCatalog ;
              dcterms:description "VOID: Describes future tasks planned by a resource curator. This property is primarily intended to be used for vocabularies or datasets, but the domain is left open, it can be used for any resource. Use iCalendar Vtodo class and its properties to further describe the task calendar, priorities etc. MOD: List of things to do (in the future) on the Semantic Artefact or Catalogue. SCHEMA: Indicates a potential Action, which describes an idealized action in which this thing would play an 'object' role."@en ;
              dcterms:issued "2013-05-23"^^xsd:date ;
+             dcterms:relation voaf:toDoList ,
+                              schema:potentialAction ;
              pav:derivedFrom <https://w3id.org/mod/1.4> ;
              pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2278,6 +2476,8 @@ mod:usedBy rdf:type owl:ObjectProperty ;
            rdfs:subPropertyOf mod:semanticArtefactRelation ;
            dcterms:description "VOAF: Indicates that the subject vocabulary is used by the object vocabulary. NKOS: Agent using the described KOS."@en ;
            dcterms:issued "2013-05-23"^^xsd:date ;
+           dcterms:relation voaf:usedBy ,
+                            <http://w3id.org/nkos#usedBy> ;
            pav:derivedFrom <https://w3id.org/mod/1.4> ;
            pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
            rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
@@ -2293,6 +2493,9 @@ mod:usedEngineeringMethodology rdf:type owl:ObjectProperty ;
                                rdfs:range mod:EngineeringMethodology ;
                                dcterms:description "MOD: A methodology following which an ontology is created. OMV: Information about the method model used to create the ontology."@en ;
                                dcterms:issued "2009-12-24"^^xsd:date ;
+                               dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/methodologyUsed> ,
+                                                adms:representationTechnique ,
+                                                schema:publishingPrinciples ;
                                pav:derivedFrom <https://w3id.org/mod/1.0> ;
                                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                                rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2314,6 +2517,7 @@ mod:usedInProject rdf:type owl:ObjectProperty ;
                   rdfs:range foaf:Project ;
                   dcterms:description "MOD: An ontology that is used in a project."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
+                  dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/ontologyInUse> ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
                   pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
@@ -2378,6 +2582,9 @@ dcat:byteSize rdf:type owl:DatatypeProperty ;
               rdfs:range rdfs:Literal ;
               dcterms:description "DCAT: The size of a distribution in bytes. MOD: The byte size of an ontology. SCHEMA: File size in (mega/kilo)bytes."@en ;
               dcterms:issued "2014-01-16"^^xsd:date ;
+              dcterms:relation <http://www.isibang.ac.in/ns/mod/1.0/byteSize> ,
+                               <http://www.isibang.ac.in/ns/mod/1.0/size> ,
+                               schema:contentSize ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -2396,6 +2603,9 @@ dcat:keyword rdf:type owl:DatatypeProperty ;
                                  mod:SemanticArtefactCatalog ;
              dcterms:description "DCAT: A keyword or tag describing a resource. MOD: A keyword(s) is used to describe the content of an ontology. OMV: List of keywords related to an ontology. SCHEMA: Keywords or tags used to describe this content. Multiple entries in a keywords list are typically delimited by commas."@en ;
              dcterms:issued "2014-01-16"^^xsd:date ;
+             dcterms:relation omv:keywords ,
+                              <http://www.isibang.ac.in/ns/mod/1.1/keyword> ,
+                              schema:keywords ;
              pav:derivedFrom <https://w3id.org/mod/1.0> ;
              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
@@ -2416,6 +2626,7 @@ mod:URI rdf:type owl:DatatypeProperty ;
         rdfs:range xsd:anyURI ;
         dcterms:description "OMV: The URI of the ontology which is described by this metadata."@en ;
         dcterms:issued "2009-12-24"^^xsd:date ;
+        dcterms:relation omv:URI ;
         pav:derivedFrom <https://w3id.org/mod/1.2> ;
         pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
         rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2649,6 +2860,9 @@ mod:hasFormalityLevel rdf:type owl:DatatypeProperty ;
                       rdfs:range xsd:string ;
                       dcterms:description "MOD: The level of formality of an ontology. OMV: Level of formality of the ontology."@en ;
                       dcterms:issued "2009-12-24"^^xsd:date ;
+                      dcterms:relation omv:hasFormalityLevel ,
+                                       <http://www.isibang.ac.in/ns/mod/1.0/formalityLevel> ,
+                                       schema:fileFormat ;
                       pav:derivedFrom <https://w3id.org/mod/1.0> ;
                       pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2665,6 +2879,9 @@ mod:hasRepresentationLanguage rdf:type owl:DatatypeProperty ;
                               rdfs:range xsd:string ;
                               dcterms:description "MOD: A language that is used to create an ontology. OMV: The ontology language."@en ;
                               dcterms:issued "2009-12-24"^^xsd:date ;
+                              dcterms:relation omv:hasOntologyLanguage ,
+                                               <http://www.isibang.ac.in/ns/mod/1.0/ontologyDesignLanguage> ,
+                                               schema:fileFormat ;
                               pav:derivedFrom <https://w3id.org/mod/1.0> ;
                               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                               rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2682,6 +2899,10 @@ mod:hasSyntax rdf:type owl:DatatypeProperty ;
               rdfs:range xsd:anyURI ;
               dcterms:description "MOD: The syntax followed in the creation of an ontology. OMV: The presentation syntax for the ontology langage. SCHEMA: Media type typically expressed using a MIME format (see IANA site and MDN reference), e.g. application/zip for a SoftwareApplication binary, audio/mpeg for .mp3 etc."@en ;
               dcterms:issued "2009-12-24"^^xsd:date ;
+              dcterms:relation omv:hasOntologySyntax ,
+                               dcterms:format ,
+                               <http://www.isibang.ac.in/ns/mod/1.0/syntax> ,
+                               schema:encodingFormat ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2718,6 +2939,7 @@ mod:knownUsage rdf:type owl:DatatypeProperty ;
                rdfs:range rdf:langString ;
                dcterms:description "OMV: The applications where the ontology is being used."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
+               dcterms:relation omv:knownUsage ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2838,6 +3060,8 @@ mod:numberOfAxioms rdf:type owl:DatatypeProperty ;
                    rdfs:range xsd:nonNegativeInteger ;
                    dcterms:description "MOD: The total number of axioms in an ontology. OMV: Number of axioms in the ontology."@en ;
                    dcterms:issued "2009-12-24"^^xsd:date ;
+                   dcterms:relation omv:numberOfAxioms ,
+                                    <http://www.isibang.ac.in/ns/mod/1.0/noOfAxioms> ;
                    pav:derivedFrom <https://w3id.org/mod/1.0> ;
                    pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2859,6 +3083,10 @@ mod:numberOfClasses rdf:type owl:DatatypeProperty ;
                     rdfs:range xsd:nonNegativeInteger ;
                     dcterms:description "MOD: The total number of classes in an ontology. OMV: Number of classes in the ontology. VOAF: The number of classes defined in the vocabulary namespace. Classes imported from other namespaces are not taken into account. VOID: The total number of distinct classes in a void:Dataset. In other words, the number of distinct resources occuring as objects of rdf:type."@en ;
                     dcterms:issued "2009-12-24"^^xsd:date ;
+                    dcterms:relation omv:numberOfClasses ,
+                                     voaf:classNumber ,
+                                     void:classes ,
+                                     <http://www.isibang.ac.in/ns/mod/1.0/noOfClasses> ;
                     pav:derivedFrom <https://w3id.org/mod/1.0> ;
                     pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -2954,6 +3182,9 @@ mod:numberOfIndividuals rdf:type owl:DatatypeProperty ;
                         rdfs:range xsd:nonNegativeInteger ;
                         dcterms:description "MOD: The total number of individuals in an ontology. OMV: Number of individuals in the ontology. VOID: The total number of entities that are described in a void:Dataset."@en ;
                         dcterms:issued "2009-12-24"^^xsd:date ;
+                        dcterms:relation omv:numberOfIndividuals ,
+                                         void:entities ,
+                                         <http://www.isibang.ac.in/ns/mod/1.0/noOfIndividuals> ;
                         pav:derivedFrom <https://w3id.org/mod/1.0> ;
                         pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -3010,6 +3241,7 @@ mod:numberOfNotes rdf:type owl:DatatypeProperty ;
                   rdfs:range xsd:nonNegativeInteger ;
                   dcterms:description "MOD: Number of notes or comments (maybe represented with schema:comment) related to the ontologies."@en ;
                   dcterms:issued "2024-05-30"^^xsd:date ;
+                  dcterms:relation schema:commentCount ;
                   pav:derivedFrom <https://w3id.org/mod/3.1> ;
                   pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
@@ -3049,6 +3281,10 @@ mod:numberOfProperties rdf:type owl:DatatypeProperty ;
                        rdfs:range xsd:nonNegativeInteger ;
                        dcterms:description "MOD: The total number of properties in an ontology. OMV: Number of properties in the ontology. VOAF: The number of properties defined in the vocabulary namespace. Properties imported from other namespaces are not taken into account. VOID: The total number of distinct properties in a void:Dataset. In other words, the number of distinct resources that occur in the predicate position of triples in the dataset."@en ;
                        dcterms:issued "2009-12-24"^^xsd:date ;
+                       dcterms:relation omv:numberOfProperties ,
+                                        voaf:propertyNumber ,
+                                        void:properties ,
+                                        <http://www.isibang.ac.in/ns/mod/1.0/noOfProperties> ;
                        pav:derivedFrom <https://w3id.org/mod/1.0> ;
                        pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -3170,6 +3406,9 @@ mod:status rdf:type owl:DatatypeProperty ;
            rdfs:range xsd:string ;
            dcterms:description "OMV: It specifies the tracking information for the contents of the ontology. Pre-defined values. IDOT: State of a resource (physical location providing access to data or information about the identified entity). This is should be based on a recent manual or automatic check of the resource. Possible values are: 'up', 'down', 'probably up', 'obsolete resource', 'restricted access' and 'unknown'. SCHEMA: The status of a creative work in terms of its stage in a lifecycle. Example terms include Incomplete, Draft, Published, Obsolete. Some organizations define a set of terms for the stages of their publication lifecycle."@en ;
            dcterms:issued "2009-12-24"^^xsd:date ;
+           dcterms:relation idot:state ,
+                            adms:adms-status ,
+                            schema:creativeWorkStatus ;
            pav:derivedFrom <https://w3id.org/mod/1.0> ;
            pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
            rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
@@ -3186,6 +3425,8 @@ mod:synonymProperty rdf:type owl:DatatypeProperty ;
                     rdfs:range xsd:anyURI ;
                     dcterms:description "MOD: Property used to specify object's synonym."@en ;
                     dcterms:issued "2018-08-02"^^xsd:date ;
+                    dcterms:relation <http://www.geneontology.org/formats/oboInOwl#hasSynonymType> ,
+                                     <http://www.geneontology.org/formats/oboInOwl#synonymtypedef> ;
                     pav:derivedFrom <https://w3id.org/mod/1.4> ;
                     pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <https://w3id.org/mod> ;
@@ -4162,6 +4403,10 @@ owl:imports rdfs:domain owl:Ontology ;
             dcam:domainIncludes mod:SemanticArtefactDistribution ;
             dcterms:description "OWL: References another OWL ontology containing definitions, whose meaning is considered to be part of the meaning of the importing ontology. OMV: References another ontology metadata instance that describes an ontology containing definitions, whose meaning is considered to be part of the meaning of the ontology described by this ontology metadata instance. DCTERMS: A related resource that is required by the described resource to support its function, delivery, or coherence. VOAF: Indicates that the subject vocabulary extends the expressivity of the object vocabulary by declaring subsumption relationships, using object vocabulary class as domain or range of a subject vocabulary property, defining local restrictions etc . ADMS: An Asset that is contained in the Asset being described, e.g. when there are several vocabularies defined in a single document."@en ;
             dcterms:issued "2004-02-10"^^xsd:date ;
+            dcterms:relation omv:useImports ,
+                             dcterms:requires ,
+                             voaf:extends ,
+                             adms:includedAsset ;
             pav:derivedFrom <https://w3id.org/mod/1.2> ;
             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
