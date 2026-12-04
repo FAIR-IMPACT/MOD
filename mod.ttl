@@ -1542,7 +1542,11 @@ dcat:catalog rdf:type owl:ObjectProperty ;
 
 ###  http://www.w3.org/ns/dcat#contactPoint
 dcat:contactPoint rdf:type owl:ObjectProperty ;
-                  rdfs:range vcard:Kind ;
+                  rdfs:range [ rdf:type owl:Class ;
+                               owl:unionOf ( vcard:Kind
+                                             foaf:Agent
+                                           )
+                             ] ;
                   dcam:domainIncludes mod:SemanticArtefact ,
                                       mod:SemanticArtefactCatalog ;
                   dcterms:description "DCAT: Relevant contact information for the cataloged resource. Use of vCard is recommended. SCHEMA: A maintainer of a Dataset, software package (SoftwareApplication), or other Project. A maintainer is a Person or Organization that manages contributions to, and/or publication of, some (typically complex) artifact. It is common for distributions of software and data to be based on 'upstream' sources." ;
