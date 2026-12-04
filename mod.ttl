@@ -149,9 +149,7 @@
                                      <https://ror.org/00rbzpz17> ,
                                      <https://ror.org/051escj72> ;
                        foaf:homepage <https://github.com/FAIR-IMPACT/MOD> ;
-                       foaf:primaryTopic "artefact sémantique, ontologie, vocabulaire, terminologie, thésaurus"@fr ,
-                                         "artefacto semántico, ontología, vocabulario, terminología, tesauro"@es ,
-                                         "semantic artefact, ontology, vocabulary, terminology, thesaurus"@en ;
+                       foaf:primaryTopic mod:SemanticArtefact ;
                        schema:associatedMedia <https://drive.google.com/drive/folders/1kSF0XuSr9mwBk-daR6RYut_1Dzzko33v> ;
                        schema:award "Published at MTSR 2017"@en ,
                                     "Publiée a MTSR 2017"@fr ;
