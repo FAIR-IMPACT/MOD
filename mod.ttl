@@ -2830,7 +2830,7 @@ mod:prefLabelProperty rdf:type owl:DatatypeProperty ;
 mod:sampleQueries rdf:type owl:DatatypeProperty ;
                   rdfs:domain mod:SemanticArtefactCatalog ,
                               mod:SemanticArtefactDistribution ;
-                  rdfs:range mod:string ;
+                  rdfs:range rdf:langString ;
                   dcterms:description "MOD: A set of queries (may be SPARQL, DL Queries) that are provided along with an ontology."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
