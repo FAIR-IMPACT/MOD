@@ -208,8 +208,8 @@
                                                <http://www.w3.org/ns/sparql-service-description> ,
                                                foaf: ,
                                                schema: ;
-                       mod:hasFormalityLevel omv:Vocabulary ;
-                       mod:hasRepresentationLanguage omv:OWL ;
+                       mod:hasFormalityLevel "Vocabulary" ;
+                       mod:hasRepresentationLanguage "OWL" ;
                        mod:hasSyntax "http://www.w3.org/ns/formats/Turtle"^^xsd:anyURI ;
                        mod:hierarchyProperty "http://www.w3.org/2000/01/rdf-schema#subClassOf"^^xsd:anyURI ;
                        mod:knownUsage "MOD is used for instance in AgroPortal (https://agroportal.eu) to provide equivalences in AgroPortal's ontology metadata model."@en ,
@@ -270,6 +270,57 @@
                                           <http://www.w3.org/ns/sparql-service-description> ,
                                           foaf: ,
                                           schema: .
+
+#################################################################
+#    MOD Datatypes
+#################################################################
+
+
+###  https://w3id.org/mod#FormalityLevel
+mod:FormalityLevel  rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "Schema"
+                                                          "Taxonomy"
+                                                          "Terminology"
+                                                          "Thesaurus"
+                                                          "Vocabulary"
+                                                        )
+                                            ] ;
+                    rdfs:label              "formality level"@en ,
+                                            "niveau de formalité"@fr ,
+                                            "nivel de formalidad"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:hasFormalityLevel, taken from the OMV class omv:FormalityLevel."@en ;
+                    rdfs:seeAlso            omv:FormalityLevel .
+
+
+###  https://w3id.org/mod#RepresentationLanguage
+mod:RepresentationLanguage
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "DAML-OIL"
+                                                          "OWL"
+                                                          "OWL-DL"
+                                                          "OWL-Full"
+                                                          "OWL-Lite"
+                                                          "RDF-S"
+                                                        )
+                                            ] ;
+                    rdfs:label              "representation language"@en ,
+                                            "langage de représentation"@fr ,
+                                            "lenguaje de representación"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:hasRepresentationLanguage, taken from the OMV class omv:OntologyLanguage."@en ;
+                    rdfs:seeAlso            omv:OntologyLanguage .
+
+
+#################################################################
+#    End of MOD Datatypes
+#################################################################
 
 #################################################################
 #    MOD Classes
@@ -851,7 +902,7 @@ mod:hasRepresentationLanguage
                     rdfs:label              "representation language"@en ,
                                             "language de représentation"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:string ;
+                    rdfs:range              mod:RepresentationLanguage ;
                     dcterms:description     "MOD: A language that is used to create an ontology. OMV: The ontology language."@en ;
                     rdfs:isDefinedBy        <http://omv.ontoware.org/2005/05/ontology> ;
                     dcterms:issued          "2009-12-24"^^xsd:date ;
@@ -874,7 +925,7 @@ mod:hasFormalityLevel
                     rdfs:label              "formality level"@en ,
                                             "niveau de formalisme"@fr ;
                     rdfs:domain             mod:SemanticArtefact ;
-                    rdfs:range              xsd:string ;
+                    rdfs:range              mod:FormalityLevel ;
                     dcterms:description     "MOD: The level of formality of an ontology. OMV: Level of formality of the ontology."@en ;
                     rdfs:isDefinedBy        <http://omv.ontoware.org/2005/05/ontology> ;
                     dcterms:issued          "2009-12-24"^^xsd:date ;
