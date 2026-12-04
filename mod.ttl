@@ -24,7 +24,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sioc: <http://rdfs.org/sioc/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix vann: <https://vocab.org/vann/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
 @prefix voaf: <http://purl.org/vocommons/voaf#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
@@ -709,6 +709,67 @@ dcterms:valid rdf:type owl:AnnotationProperty ;
               prov:wasInfluencedBy fair:F2 .
 
 
+###  http://purl.org/vocab/vann/changes
+vann:changes rdf:type owl:AnnotationProperty ;
+             rdfs:subPropertyOf rdfs:seeAlso ;
+             dcterms:description "VANN: A reference to a resource that describes changes between this version of a vocabulary and the previous. SCHEMA: Description of what changed in this version."@en ;
+             dcterms:domainIncludes mod:SemanticArtefact ,
+                                    mod:SemanticArtefactCatalog ;
+             dcterms:issued "2005-04-01"^^xsd:date ;
+             pav:derivedFrom <https://w3id.org/mod/1.2> ;
+             pav:importedOn "2017-07-06"^^xsd:date ;
+             rdfs:isDefinedBy vann: ;
+             rdfs:label "changements"@fr ,
+                        "changes"@en ;
+             prov:wasInfluencedBy fair:R1.2 .
+
+
+###  http://purl.org/vocab/vann/example
+vann:example rdf:type owl:AnnotationProperty ;
+             rdfs:subPropertyOf rdfs:seeAlso ;
+             dcterms:description "VANN: A reference to a resource that provides an example of how this resource can be used. SCHEMA: Example/instance/realization/derivation of the concept of this creative work. eg. The paperback edition, first edition, or eBook."@en ;
+             dcterms:domainIncludes mod:SemanticArtefact ,
+                                    mod:SemanticArtefactCatalog ;
+             dcterms:issued "2005-04-01"^^xsd:date ;
+             pav:derivedFrom <https://w3id.org/mod/1.2> ;
+             pav:importedOn "2017-07-06"^^xsd:date ;
+             rdfs:isDefinedBy vann: ;
+             rdfs:label "example"@en ,
+                        "exemple"@fr ;
+             prov:wasInfluencedBy fair:F2 ,
+                                  mod:MIRO-Guideline-G.3 .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty ;
+                              dcterms:description "VANN: The preferred namespace prefix to use when using terms from this vocabulary in an XML document. IDOT: Short label that is commonly used to refer to the dataset. Often utilised to identify the dataset in IRIs for specific items (or records). This may also stand in place of the base IRI of the dataset (e.g. see http://prefix.cc)."@en ;
+                              dcterms:domainIncludes mod:SemanticArtefact ,
+                                                     mod:SemanticArtefactCatalog ;
+                              dcterms:issued "2005-04-01"^^xsd:date ;
+                              pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                              pav:importedOn "2017-07-06"^^xsd:date ;
+                              rdfs:isDefinedBy vann: ;
+                              rdfs:label "preferred namespace prefix"@en ,
+                                         "préfixe d'espace de nom préféré"@fr ;
+                              prov:wasInfluencedBy fair:F2 ,
+                                                   mod:MIRO-Guideline-E.11 .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+vann:preferredNamespaceUri rdf:type owl:AnnotationProperty ;
+                           dcterms:description "VANN: The preferred namespace URI to use when using terms from this vocabulary in an XML document. VOID: A URI that is a common string prefix of all the entity URIs in a void:Dataset."@en ;
+                           dcterms:domainIncludes mod:SemanticArtefact ,
+                                                  mod:SemanticArtefactCatalog ;
+                           dcterms:issued "2005-04-01"^^xsd:date ;
+                           pav:derivedFrom <https://w3id.org/mod/1.2> ;
+                           pav:importedOn "2017-07-06"^^xsd:date ;
+                           rdfs:isDefinedBy vann: ;
+                           rdfs:label "URI préféré d'espace de nom"@fr ,
+                                      "preferred namespace URI"@en ;
+                           prov:wasInfluencedBy fair:F2 ,
+                                                mod:MIRO-Guideline-E.5 .
+
+
 ###  http://rdfs.org/ns/void#classPartition
 void:classPartition rdf:type owl:AnnotationProperty ;
                     rdfs:subPropertyOf void:subset ;
@@ -1057,67 +1118,6 @@ schema:translator rdf:type owl:AnnotationProperty ;
                                         schema:Event ;
                   schema:rangeIncludes schema:Organization ,
                                        schema:Person .
-
-
-###  https://vocab.org/vann/changes
-vann:changes rdf:type owl:AnnotationProperty ;
-             rdfs:subPropertyOf rdfs:seeAlso ;
-             dcterms:description "VANN: A reference to a resource that describes changes between this version of a vocabulary and the previous. SCHEMA: Description of what changed in this version."@en ;
-             dcterms:domainIncludes mod:SemanticArtefact ,
-                                    mod:SemanticArtefactCatalog ;
-             dcterms:issued "2005-04-01"^^xsd:date ;
-             pav:derivedFrom <https://w3id.org/mod/1.2> ;
-             pav:importedOn "2017-07-06"^^xsd:date ;
-             rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
-             rdfs:label "changements"@fr ,
-                        "changes"@en ;
-             prov:wasInfluencedBy fair:R1.2 .
-
-
-###  https://vocab.org/vann/example
-vann:example rdf:type owl:AnnotationProperty ;
-             rdfs:subPropertyOf rdfs:seeAlso ;
-             dcterms:description "VANN: A reference to a resource that provides an example of how this resource can be used. SCHEMA: Example/instance/realization/derivation of the concept of this creative work. eg. The paperback edition, first edition, or eBook."@en ;
-             dcterms:domainIncludes mod:SemanticArtefact ,
-                                    mod:SemanticArtefactCatalog ;
-             dcterms:issued "2005-04-01"^^xsd:date ;
-             pav:derivedFrom <https://w3id.org/mod/1.2> ;
-             pav:importedOn "2017-07-06"^^xsd:date ;
-             rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
-             rdfs:label "example"@en ,
-                        "exemple"@fr ;
-             prov:wasInfluencedBy fair:F2 ,
-                                  mod:MIRO-Guideline-G.3 .
-
-
-###  https://vocab.org/vann/preferredNamespacePrefix
-vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty ;
-                              dcterms:description "VANN: The preferred namespace prefix to use when using terms from this vocabulary in an XML document. IDOT: Short label that is commonly used to refer to the dataset. Often utilised to identify the dataset in IRIs for specific items (or records). This may also stand in place of the base IRI of the dataset (e.g. see http://prefix.cc)."@en ;
-                              dcterms:domainIncludes mod:SemanticArtefact ,
-                                                     mod:SemanticArtefactCatalog ;
-                              dcterms:issued "2005-04-01"^^xsd:date ;
-                              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                              pav:importedOn "2017-07-06"^^xsd:date ;
-                              rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
-                              rdfs:label "preferred namespace prefix"@en ,
-                                         "préfixe d'espace de nom préféré"@fr ;
-                              prov:wasInfluencedBy fair:F2 ,
-                                                   mod:MIRO-Guideline-E.11 .
-
-
-###  https://vocab.org/vann/preferredNamespaceUri
-vann:preferredNamespaceUri rdf:type owl:AnnotationProperty ;
-                           dcterms:description "VANN: The preferred namespace URI to use when using terms from this vocabulary in an XML document. VOID: A URI that is a common string prefix of all the entity URIs in a void:Dataset."@en ;
-                           dcterms:domainIncludes mod:SemanticArtefact ,
-                                                  mod:SemanticArtefactCatalog ;
-                           dcterms:issued "2005-04-01"^^xsd:date ;
-                           pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                           pav:importedOn "2017-07-06"^^xsd:date ;
-                           rdfs:isDefinedBy <http://purl.org/vocab/vann/> ;
-                           rdfs:label "URI préféré d'espace de nom"@fr ,
-                                      "preferred namespace URI"@en ;
-                           prov:wasInfluencedBy fair:F2 ,
-                                                mod:MIRO-Guideline-E.5 .
 
 
 ###  https://w3id.org/mod#acronym
@@ -3461,6 +3461,14 @@ mod: rdf:type owl:NamedIndividual ,
      pav:curatedBy "Alejandra Gonzalez-Beltran (https://orcid.org/0000-0003-3499-8262)" ,
                    "Anne Toulet (https://orcid.org/0000-0003-0463-0854)" ,
                    "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
+     vann:changes "De MOD 1.2: (i) descripción de propiedades añadida, (ii) número extendido de propiedades (de 88 a 128), (iii) separación de archivos de perfil y ontología, (iv) nuevo esquema de URI. De MOD2.0: (i) uso de URI w3id, (ii) integración de propiedades DOOR, OMV, VOAF dentro del espacio de nombres MOD, (iii) cumplimiento con DCAT2. Después, visite: https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@es ,
+                  "Depuis MOD 1.2 : (i) ajout de la description des propriétés, (ii) nombre étendu de propriétés (de 88 à 128), (iii) séparation des fichiers de profil et d’ontologie, (iv) nouveaux URI. Depuis MOD2.O : (i) utilisation de w3id pour les URIs, (ii) intégration des propriétés de DOOR, OMV et VOAF dans l'espace de nommage de MOD, (iii) compatible avec DCAT2. Après, visitez : https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@fr ,
+                  "From MOD 1.2: (i) added description of properties, (ii) extended number of properties (from 88 to 128), (iii) separation of profile and ontology files, (iv) new URIs scheme. From MOD2.0: (i) use of w3id URIs, (ii) integration of DOOR, OMV, VOAF properties within MOD namespace, (iii) compliant with DCAT2. After, visit: https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@en ;
+     vann:example "MOD1.4 est utilisée dans AgroPortal, depuis 2017. MOD2 est réutilisée par le profil de métadonnées minimale pour les artefacts sémanttique du projet H2020 FAIRsFAIR."@fr ,
+                  "MOD1.4 is used within AgroPortal, since 2017. MOD2 is the baseline for H2020 project FAIRsFAIR semantic artefact minimum metadata profile."@en ,
+                  "MOD1.4 se utiliza en AgroPortal desde 2017. MOD2 es la base para el perfil mínimo de metadatos del artefacto semántico FAIRsFAIR del proyecto H2020."@es ;
+     vann:preferredNamespacePrefix "mod" ;
+     vann:preferredNamespaceUri <https://w3id.org/mod> ;
      void:exampleResource mod:acronym ;
      void:uriRegexPattern "OriginalURI | BaseURI+ShortName" ;
      doap:bug-database <https://github.com/FAIR-IMPACT/MOD/issues> ;
@@ -3503,14 +3511,6 @@ mod: rdf:type owl:NamedIndividual ,
      schema:funding "French ANR: ANR-10-LABX-20, ANR-11-BINF-0002, ANR-19-DATA-0019, European Union: No 701771, No 831558, No 101057344."@en ;
      schema:translator "Alejandra Gonzalez-Beltran (https://orcid.org/0000-0003-3499-8262)" ,
                        "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
-     vann:changes "De MOD 1.2: (i) descripción de propiedades añadida, (ii) número extendido de propiedades (de 88 a 128), (iii) separación de archivos de perfil y ontología, (iv) nuevo esquema de URI. De MOD2.0: (i) uso de URI w3id, (ii) integración de propiedades DOOR, OMV, VOAF dentro del espacio de nombres MOD, (iii) cumplimiento con DCAT2. Después, visite: https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@es ,
-                  "Depuis MOD 1.2 : (i) ajout de la description des propriétés, (ii) nombre étendu de propriétés (de 88 à 128), (iii) séparation des fichiers de profil et d’ontologie, (iv) nouveaux URI. Depuis MOD2.O : (i) utilisation de w3id pour les URIs, (ii) intégration des propriétés de DOOR, OMV et VOAF dans l'espace de nommage de MOD, (iii) compatible avec DCAT2. Après, visitez : https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@fr ,
-                  "From MOD 1.2: (i) added description of properties, (ii) extended number of properties (from 88 to 128), (iii) separation of profile and ontology files, (iv) new URIs scheme. From MOD2.0: (i) use of w3id URIs, (ii) integration of DOOR, OMV, VOAF properties within MOD namespace, (iii) compliant with DCAT2. After, visit: https://github.com/FAIR-IMPACT/MOD/commits/main/mod.ttl"@en ;
-     vann:example "MOD1.4 est utilisée dans AgroPortal, depuis 2017. MOD2 est réutilisée par le profil de métadonnées minimale pour les artefacts sémanttique du projet H2020 FAIRsFAIR."@fr ,
-                  "MOD1.4 is used within AgroPortal, since 2017. MOD2 is the baseline for H2020 project FAIRsFAIR semantic artefact minimum metadata profile."@en ,
-                  "MOD1.4 se utiliza en AgroPortal desde 2017. MOD2 es la base para el perfil mínimo de metadatos del artefacto semántico FAIRsFAIR del proyecto H2020."@es ;
-     vann:preferredNamespacePrefix "mod" ;
-     vann:preferredNamespaceUri <https://w3id.org/mod> ;
      mod:URI <https://w3id.org/mod> ;
      mod:acronym "MOD" ;
      mod:authorProperty pav:importedBy ;
@@ -3577,7 +3577,7 @@ mod: rdf:type owl:NamedIndividual ,
                         omv: ,
                         dcterms: ,
                         pav: ,
-                        <http://purl.org/vocab/vann/> ,
+                        vann: ,
                         void: ,
                         <http://usefulinc.com/ns/doap/> ,
                         rdf: ,
