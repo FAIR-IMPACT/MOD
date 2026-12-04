@@ -87,6 +87,10 @@ dc:rights rdf:type owl:AnnotationProperty .
 dc:source rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/elements/1.1/subject
+dc:subject rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/dc/elements/1.1/title
 dc:title rdf:type owl:AnnotationProperty .
 
@@ -380,6 +384,23 @@ dcterms:rightsHolder rdf:type owl:AnnotationProperty ;
                      prov:wasInfluencedBy fair:R1.1 ,
                                           mod:FAIRsFAIR-Profile-MANDATORY ,
                                           mod:MIRO-Guideline-A.2 .
+
+
+###  http://purl.org/dc/terms/subject
+dcterms:subject rdf:type owl:AnnotationProperty ;
+                rdfs:subPropertyOf dc:subject ;
+                dcterms:description "DCTERMS: The topic of the resource. OMV: Typically, the domain can refer to established topic hierarchies such as the general purpose topic hierarchy DMOZ or the domain specific topic hierarchy ACM for the computer science domain. SCHEMA: The subject matter of the content. DCAT: A main category of the resource. A resource can have multiple themes. FOAF: A topic of some page or document."@en ;
+                dcterms:domainIncludes mod:SemanticArtefact ,
+                                       mod:SemanticArtefactCatalog ;
+                dcterms:issued "2008-01-14"^^xsd:date ;
+                pav:derivedFrom <https://w3id.org/mod/1.0> ;
+                pav:importedOn "2015-08-05"^^xsd:date ;
+                rdfs:isDefinedBy dcterms: ;
+                rdfs:label "subject"@en ,
+                           "sujet"@fr ;
+                prov:wasInfluencedBy fair:F2 ,
+                                     mod:FAIRsFAIR-Profile-MANDATORY ,
+                                     mod:MIRO-Guideline-C.1 .
 
 
 ###  http://purl.org/dc/terms/type
@@ -1938,10 +1959,6 @@ mod:usedInProject rdf:type owl:ObjectProperty ;
 #    Data properties
 #################################################################
 
-###  http://purl.org/dc/elements/1.1/subject
-dc:subject rdf:type owl:DatatypeProperty .
-
-
 ###  http://purl.org/dc/terms/alternative
 dcterms:alternative rdf:type owl:AnnotationProperty ,
                              owl:DatatypeProperty ;
@@ -2056,23 +2073,6 @@ dcterms:modified rdf:type owl:AnnotationProperty ,
                             "modification date"@en ;
                  prov:wasInfluencedBy fair:F2 ,
                                       mod:FAIRsFAIR-Profile-MANDATORY .
-
-
-###  http://purl.org/dc/terms/subject
-dcterms:subject rdf:type owl:DatatypeProperty ;
-                rdfs:subPropertyOf dc:subject ;
-                dcterms:description "DCTERMS: The topic of the resource. OMV: Typically, the domain can refer to established topic hierarchies such as the general purpose topic hierarchy DMOZ or the domain specific topic hierarchy ACM for the computer science domain. SCHEMA: The subject matter of the content. DCAT: A main category of the resource. A resource can have multiple themes. FOAF: A topic of some page or document."@en ;
-                dcterms:domainIncludes mod:SemanticArtefact ,
-                                       mod:SemanticArtefactCatalog ;
-                dcterms:issued "2008-01-14"^^xsd:date ;
-                pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
-                rdfs:isDefinedBy dcterms: ;
-                rdfs:label "subject"@en ,
-                           "sujet"@fr ;
-                prov:wasInfluencedBy fair:F2 ,
-                                     mod:FAIRsFAIR-Profile-MANDATORY ,
-                                     mod:MIRO-Guideline-C.1 .
 
 
 ###  http://purl.org/dc/terms/title
