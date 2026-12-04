@@ -44,7 +44,7 @@ cc:morePermissions rdf:type owl:AnnotationProperty ;
                                           mod:SemanticArtefactCatalog ;
                    dcterms:issued "2008-03-03"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                   pav:importedOn "2018-08-02"^^xsd:date ;
+                   pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy cc: ;
                    rdfs:label "droits d'accès détaillés"@fr ,
                               "more permissions"@en ;
@@ -62,7 +62,7 @@ cc:useGuidelines rdf:type owl:AnnotationProperty ;
                                         mod:SemanticArtefactDistribution ;
                  dcterms:issued "2008-03-03"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                 pav:importedOn "2018-08-02"^^xsd:date ;
+                 pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy cc: ;
                  rdfs:label "guide d'utilisation"@fr ,
                             "use guidelines"@en ;
@@ -138,7 +138,7 @@ dcterms:abstract rdf:type owl:AnnotationProperty ;
                                         mod:SemanticArtefactCatalog ;
                  dcterms:issued "2000-07-11"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                 pav:importedOn "2017-07-06"^^xsd:date ;
+                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "abstract"@en ,
                             "résumé"@fr ;
@@ -155,7 +155,7 @@ dcterms:accessRights rdf:type owl:AnnotationProperty ;
                      dcterms:issued "2003-02-15"^^xsd:date ;
                      dcterms:rangeIncludes dcterms:RightsStatement ;
                      pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                     pav:importedOn "2015-08-05"^^xsd:date ;
+                     pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy dcterms: ;
                      rdfs:label "access rights"@en ,
                                 "droits d'accès"@fr ;
@@ -172,7 +172,7 @@ dcterms:accrualMethod rdf:type owl:AnnotationProperty ;
                       dcterms:issued "2005-06-13"^^xsd:date ;
                       dcterms:rangeIncludes dcterms:MethodOfAccrual ;
                       pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                      pav:importedOn "2017-07-06"^^xsd:date ;
+                      pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy dcterms: ;
                       rdfs:label "accrual method"@en ,
                                  "méthode d'ajout"@fr ;
@@ -191,7 +191,7 @@ dcterms:accrualPeriodicity rdf:type owl:AnnotationProperty ;
                            dcterms:issued "2005-06-13"^^xsd:date ;
                            dcterms:rangeIncludes dcterms:Frequency ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                           pav:importedOn "2017-07-06"^^xsd:date ;
+                           pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy dcterms: ;
                            rdfs:label "accrual periodicity"@en ,
                                       "fréquence des ajouts"@fr ;
@@ -209,7 +209,7 @@ dcterms:accrualPolicy rdf:type owl:AnnotationProperty ;
                       dcterms:issued "2005-06-13"^^xsd:date ;
                       dcterms:rangeIncludes dcterms:Policy ;
                       pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                      pav:importedOn "2017-07-06"^^xsd:date ;
+                      pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy dcterms: ;
                       rdfs:label "accrual policy"@en ,
                                  "politique des ajouts"@fr ;
@@ -228,7 +228,7 @@ dcterms:alternative rdf:type owl:AnnotationProperty ;
                                            mod:SemanticArtefactCatalog ;
                     dcterms:issued "2000-07-11"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                    pav:importedOn "2017-07-06"^^xsd:date ;
+                    pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy dcterms: ;
                     rdfs:label "alternative name"@en ,
                                "nom alternatif"@fr ;
@@ -245,7 +245,7 @@ dcterms:audience rdf:type owl:AnnotationProperty ;
                  dcterms:issued "2001-05-21"^^xsd:date ;
                  dcterms:rangeIncludes dcterms:AgentClass ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                 pav:importedOn "2017-07-06"^^xsd:date ;
+                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "audience cible"@fr ,
                             "target audience"@en ;
@@ -263,7 +263,7 @@ dcterms:bibliographicCitation rdf:type owl:AnnotationProperty ;
                                                      mod:SemanticArtefactCatalog ;
                               dcterms:issued "2003-02-15"^^xsd:date ;
                               pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                              pav:importedOn "2017-07-06"^^xsd:date ;
+                              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                               rdfs:isDefinedBy dcterms: ;
                               rdfs:label "bibliographic reference"@en ,
                                          "référence bibliographique" ;
@@ -280,7 +280,7 @@ dcterms:conformsTo rdf:type owl:AnnotationProperty ;
                    dcterms:issued "2001-05-21"^^xsd:date ;
                    dcterms:rangeIncludes dcterms:Standard ;
                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                   pav:importedOn "2017-07-06"^^xsd:date ;
+                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy dcterms: ;
                    rdfs:label "conforme à"@fr ,
                               "conforms to"@en .
@@ -295,7 +295,7 @@ dcterms:contributor rdf:type owl:AnnotationProperty ;
                     dcterms:issued "2008-01-14"^^xsd:date ;
                     dcterms:rangeIncludes dcterms:Agent ;
                     pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                    pav:importedOn "2015-08-05"^^xsd:date ;
+                    pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy dcterms: ;
                     rdfs:label "contributeur"@fr ,
                                "contributor"@en ;
@@ -315,7 +315,7 @@ dcterms:coverage rdf:type owl:AnnotationProperty ;
                                        dcterms:Location ,
                                        dcterms:Period ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                 pav:importedOn "2017-07-06"^^xsd:date ;
+                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "couverture"@fr ,
                             "coverage"@en ;
@@ -335,7 +335,7 @@ dcterms:created rdf:type owl:AnnotationProperty ;
                                        mod:SemanticArtefactDistribution ;
                 dcterms:issued "2000-07-11"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                pav:importedOn "2017-07-06"^^xsd:date ;
+                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "creation date"@en ,
                            "date de création"@fr ;
@@ -353,7 +353,7 @@ dcterms:creator rdf:type owl:AnnotationProperty ;
                 dcterms:issued "2008-01-14"^^xsd:date ;
                 dcterms:rangeIncludes dcterms:Agent ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
+                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "creator"@en ,
                            "créateur"@fr ;
@@ -376,7 +376,7 @@ dcterms:dateSubmitted rdf:type owl:AnnotationProperty ;
                                              mod:SemanticArtefactDistribution ;
                       dcterms:issued "2002-07-13"^^xsd:date ;
                       pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                      pav:importedOn "2017-07-06"^^xsd:date ;
+                      pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy dcterms: ;
                       rdfs:label "date de soumission"@fr ,
                                  "submission date"@en ;
@@ -392,7 +392,7 @@ dcterms:description rdf:type owl:AnnotationProperty ;
                                            mod:SemanticArtefactDistribution ;
                     dcterms:issued "2008-01-14"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                    pav:importedOn "2015-08-05"^^xsd:date ;
+                    pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy dcterms: ;
                     rdfs:label "description"@en ,
                                "description"@fr ;
@@ -413,7 +413,7 @@ dcterms:hasFormat rdf:type owl:AnnotationProperty ;
                   dcterms:domainIncludes mod:SemanticArtefact ;
                   dcterms:issued "2000-07-11"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                  pav:importedOn "2017-07-06"^^xsd:date ;
+                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy dcterms: ;
                   rdfs:label "a pour format"@fr ,
                              "has format"@en ;
@@ -430,7 +430,7 @@ dcterms:hasPart rdf:type owl:AnnotationProperty ;
                                        mod:SemanticArtefactCatalog ;
                 dcterms:issued "2000-07-11"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
+                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "a pour partie (vue)"@fr ,
                            "has part (has view)"@en ;
@@ -446,7 +446,7 @@ dcterms:identifier rdf:type owl:AnnotationProperty ;
                                           mod:SemanticArtefactCatalog ;
                    dcterms:issued "2008-01-14"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                   pav:importedOn "2015-08-05"^^xsd:date ;
+                   pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy dcterms: ;
                    rdfs:label "autre identifiant"@fr ,
                               "other identifier"@en ;
@@ -463,7 +463,7 @@ dcterms:isFormatOf rdf:type owl:AnnotationProperty ;
                    dcterms:domainIncludes mod:SemanticArtefact ;
                    dcterms:issued "2000-07-11"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                   pav:importedOn "2017-07-06"^^xsd:date ;
+                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy dcterms: ;
                    rdfs:label "est le format de"@fr ,
                               "is format of"@en ;
@@ -479,7 +479,7 @@ dcterms:isPartOf rdf:type owl:AnnotationProperty ;
                                         mod:SemanticArtefactCatalog ;
                  dcterms:issued "2000-07-11"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                 pav:importedOn "2015-08-05"^^xsd:date ;
+                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "est partie (une vue) de"@fr ,
                             "is part of (view of)"@en ;
@@ -495,7 +495,7 @@ dcterms:isReferencedBy rdf:type owl:AnnotationProperty ;
                                               mod:SemanticArtefactCatalog ;
                        dcterms:issued "2000-07-11"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                       pav:importedOn "2024-06-25"^^xsd:date ;
+                       pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy dcterms: ;
                        rdfs:label "est référencé par" ,
                                   "is referenced by"@en ;
@@ -515,7 +515,7 @@ dcterms:language rdf:type owl:AnnotationProperty ;
                  dcterms:issued "2008-01-14"^^xsd:date ;
                  dcterms:rangeIncludes dcterms:LinguisticSystem ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                 pav:importedOn "2015-08-05"^^xsd:date ;
+                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "langage naturel"@fr ,
                             "natural language"@en ;
@@ -533,7 +533,7 @@ dcterms:license rdf:type owl:AnnotationProperty ;
                 dcterms:issued "2004-06-14"^^xsd:date ;
                 dcterms:rangeIncludes dcterms:LicenseDocument ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
+                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "licence"@fr ,
                            "license"@en ;
@@ -553,7 +553,7 @@ dcterms:modified rdf:type owl:AnnotationProperty ;
                                         mod:SemanticArtefactDistribution ;
                  dcterms:issued "2000-07-11"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                 pav:importedOn "2017-07-06"^^xsd:date ;
+                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "date de modification"@fr ,
                             "modification date"@en ;
@@ -570,7 +570,7 @@ dcterms:publisher rdf:type owl:AnnotationProperty ;
                   dcterms:issued "2008-01-14"^^xsd:date ;
                   dcterms:rangeIncludes dcterms:Agent ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                  pav:importedOn "2015-08-05"^^xsd:date ;
+                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy dcterms: ;
                   rdfs:label "publisher"@en ,
                              "éditeur"@fr ;
@@ -591,7 +591,7 @@ dcterms:relation rdf:type owl:AnnotationProperty ;
                                         mod:SemanticArtefactCatalog ;
                  dcterms:issued "2008-01-14"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                 pav:importedOn "2015-08-05"^^xsd:date ;
+                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy dcterms: ;
                  rdfs:label "relation"@en ,
                             "relation"@fr ;
@@ -610,7 +610,7 @@ dcterms:rightsHolder rdf:type owl:AnnotationProperty ;
                      dcterms:issued "2004-06-14"^^xsd:date ;
                      dcterms:rangeIncludes dcterms:Agent ;
                      pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                     pav:importedOn "2017-07-06"^^xsd:date ;
+                     pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy dcterms: ;
                      rdfs:label "détenteur des droits"@fr ,
                                 "rights holder"@en ;
@@ -628,7 +628,7 @@ dcterms:source rdf:type owl:AnnotationProperty ;
                                       mod:SemanticArtefactCatalog ;
                dcterms:issued "2008-01-14"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.0> ;
-               pav:importedOn "2015-08-05"^^xsd:date ;
+               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy dcterms: ;
                rdfs:label "source"@en ,
                           "source"@fr ;
@@ -644,7 +644,7 @@ dcterms:subject rdf:type owl:AnnotationProperty ;
                                        mod:SemanticArtefactCatalog ;
                 dcterms:issued "2008-01-14"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
+                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy dcterms: ;
                 rdfs:label "subject"@en ,
                            "sujet"@fr ;
@@ -663,7 +663,7 @@ dcterms:title rdf:type owl:AnnotationProperty ;
                                      mod:SemanticArtefactDistribution ;
               dcterms:issued "2008-01-14"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.2> ;
-              pav:importedOn "2017-07-06"^^xsd:date ;
+              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy dcterms: ;
               rdfs:label "name"@en ,
                          "nom"@fr ;
@@ -680,7 +680,7 @@ dcterms:type rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
              dcterms:issued "2008-01-14"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-             pav:importedOn "2017-07-06"^^xsd:date ;
+             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy dcterms: ;
              rdfs:label "generic type"@en ,
                         "type générique"@fr ;
@@ -697,7 +697,7 @@ dcterms:valid rdf:type owl:AnnotationProperty ;
               dcterms:domainIncludes mod:SemanticArtefactDistribution ;
               dcterms:issued "2000-07-11"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.2> ;
-              pav:importedOn "2017-07-06"^^xsd:date ;
+              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy dcterms: ;
               rdfs:label "date de validité"@fr ,
                          "validity date"@en ;
@@ -712,7 +712,7 @@ vann:changes rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
              dcterms:issued "2005-04-01"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-             pav:importedOn "2017-07-06"^^xsd:date ;
+             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy vann: ;
              rdfs:label "changements"@fr ,
                         "changes"@en ;
@@ -727,7 +727,7 @@ vann:example rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
              dcterms:issued "2005-04-01"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-             pav:importedOn "2017-07-06"^^xsd:date ;
+             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy vann: ;
              rdfs:label "example"@en ,
                         "exemple"@fr ;
@@ -742,7 +742,7 @@ vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty ;
                                                      mod:SemanticArtefactCatalog ;
                               dcterms:issued "2005-04-01"^^xsd:date ;
                               pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                              pav:importedOn "2017-07-06"^^xsd:date ;
+                              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                               rdfs:isDefinedBy vann: ;
                               rdfs:label "preferred namespace prefix"@en ,
                                          "préfixe d'espace de nom préféré"@fr ;
@@ -757,7 +757,7 @@ vann:preferredNamespaceUri rdf:type owl:AnnotationProperty ;
                                                   mod:SemanticArtefactCatalog ;
                            dcterms:issued "2005-04-01"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                           pav:importedOn "2017-07-06"^^xsd:date ;
+                           pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy vann: ;
                            rdfs:label "URI préféré d'espace de nom"@fr ,
                                       "preferred namespace URI"@en ;
@@ -774,7 +774,7 @@ void:classPartition rdf:type owl:AnnotationProperty ;
                     dcterms:domainIncludes mod:SemanticArtefact ;
                     dcterms:issued "2010-01-26"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                    pav:importedOn "2018-08-02"^^xsd:date ;
+                    pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                     rdfs:label "class partition"@en ,
                                "partition des classes"@fr ;
@@ -790,7 +790,7 @@ void:propertyPartition rdf:type owl:AnnotationProperty ;
                        dcterms:domainIncludes mod:SemanticArtefact ;
                        dcterms:issued "2010-01-26"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                       pav:importedOn "2018-08-02"^^xsd:date ;
+                       pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                        rdfs:label "partition des propriétés"@fr ,
                                   "property partition"@en ;
@@ -809,7 +809,7 @@ void:uriRegexPattern rdf:type owl:AnnotationProperty ;
                                             mod:SemanticArtefactCatalog ;
                      dcterms:issued "2010-01-26"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                     pav:importedOn "2018-08-02"^^xsd:date ;
+                     pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                      rdfs:label "identifier pattern"@en ,
                                 "patron d'identifiant"@fr ;
@@ -825,7 +825,7 @@ doap:bug-database rdf:type owl:AnnotationProperty ;
                                          mod:SemanticArtefactCatalog ;
                   dcterms:issued "2004"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                  pav:importedOn "2017-07-06"^^xsd:date ;
+                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy doap: ;
                   rdfs:label "bug database"@en ,
                              "repertoire de bogues"@fr ;
@@ -841,7 +841,7 @@ doap:mailing-list rdf:type owl:AnnotationProperty ;
                                          mod:SemanticArtefactCatalog ;
                   dcterms:issued "2004"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                  pav:importedOn "2017-07-06"^^xsd:date ;
+                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy doap: ;
                   rdfs:label "liste de diffusion"@fr ,
                              "mailing list"@en ;
@@ -858,7 +858,7 @@ rdfs:comment rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
              dcterms:issued "2002-04-30"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-             pav:importedOn "2017-07-06"^^xsd:date ;
+             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy rdfs: ;
              rdfs:label "notes or comments"@en ,
                         "notes ou commentaires"@fr ;
@@ -873,7 +873,7 @@ owl:backwardCompatibleWith rdf:type owl:AnnotationProperty ;
                            dcterms:domainIncludes mod:SemanticArtefact ;
                            dcterms:issued "2004-02-10"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                           pav:importedOn "2017-07-06"^^xsd:date ;
+                           pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy owl: ;
                            rdfs:label "backward compatible"@en ,
                                       "rétrocompatible"@fr ;
@@ -892,7 +892,7 @@ owl:deprecated rdf:type owl:AnnotationProperty ;
                                       mod:SemanticArtefactDistribution ;
                dcterms:issued "2004-02-10"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.1> ;
-               pav:importedOn "2016-09-02"^^xsd:date ;
+               pav:importedOn "2016-09-02T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy owl: ;
                rdfs:label "deprecated"@en ,
                           "obsolète"@fr ;
@@ -907,7 +907,7 @@ owl:incompatibleWith rdf:type owl:AnnotationProperty ;
                      dcterms:domainIncludes mod:SemanticArtefact ;
                      dcterms:issued "2004-02-10"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                     pav:importedOn "2017-07-06"^^xsd:date ;
+                     pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy owl: ;
                      rdfs:label "incomaptible"@fr ,
                                 "incompatible"@en ;
@@ -922,7 +922,7 @@ owl:priorVersion rdf:type owl:AnnotationProperty ;
                  dcterms:domainIncludes mod:SemanticArtefact ;
                  dcterms:issued "2004-02-10"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                 pav:importedOn "2017-07-06"^^xsd:date ;
+                 pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy owl: ;
                  rdfs:label "prior version"@en ,
                             "version précédente"@fr ;
@@ -939,7 +939,7 @@ owl:versionInfo rdf:type owl:AnnotationProperty ;
                                        mod:SemanticArtefactCatalog ;
                 dcterms:issued "2004-02-10"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
+                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy owl: ;
                 rdfs:label "information de version"@fr ,
                            "version information"@en ;
@@ -958,7 +958,7 @@ skos:hiddenLabel rdf:type rdfs:Property ,
                                         mod:SemanticArtefactCatalog ;
                  dcterms:issued "2009-08-18"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                 pav:importedOn "2018-08-02"^^xsd:date ;
+                 pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                  rdfs:comment "S12 (not formally stated): The range of skos:hiddenLabel is the class of RDF plain literals. S13 (not formally stated): skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise disjoint properties."@en ;
                  rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
                  rdfs:label "hidden label"@en ,
@@ -986,7 +986,7 @@ schema:associatedMedia rdf:type owl:AnnotationProperty ;
                                               mod:SemanticArtefactCatalog ;
                        dcterms:issued "2012-04-21"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                       pav:importedOn "2014-07-28"^^xsd:date ;
+                       pav:importedOn "2014-07-28T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://schema.org/> ;
                        rdfs:label "associated media"@en ,
                                   "média associé"@fr ;
@@ -1004,7 +1004,7 @@ schema:award rdf:type owl:AnnotationProperty ;
                                     mod:SemanticArtefactCatalog ;
              dcterms:issued "2012-04-21"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.4> ;
-             pav:importedOn "2018-08-02"^^xsd:date ;
+             pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://schema.org/> ;
              rdfs:label "award"@en ,
                         "prix"@fr ;
@@ -1024,7 +1024,7 @@ schema:comment rdf:type owl:AnnotationProperty ;
                                       mod:SemanticArtefactCatalog ;
                dcterms:issued "2012-04-21"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.4> ;
-               pav:importedOn "2018-08-02"^^xsd:date ;
+               pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://schema.org/> ;
                rdfs:label "commentaires ou avis d'utilisateurs"@fr ,
                           "user notes or reviews"@en ;
@@ -1045,7 +1045,7 @@ schema:featureList rdf:type owl:AnnotationProperty ;
                    dcterms:domainIncludes mod:SemanticArtefactCatalog ;
                    dcterms:issued "2012-04-21"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                   pav:importedOn "2024-06-25"^^xsd:date ;
+                   pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <http://schema.org/> ;
                    rdfs:label "feature list"@en ,
                               "liste des fonctionalités"@fr ;
@@ -1061,7 +1061,7 @@ schema:funding rdf:type owl:AnnotationProperty ;
                                       mod:SemanticArtefactCatalog ;
                dcterms:issued "2022-03-17"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/3.1> ;
-               pav:importedOn "2024-06-2"^^xsd:date ;
+               pav:importedOn "2024-06-02T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://schema.org/> ;
                rdfs:label "financement"@fr ,
                           "funding"@en ;
@@ -1082,7 +1082,7 @@ schema:publishingPrinciples rdf:type owl:AnnotationProperty ;
                             dcterms:domainIncludes mod:SemanticArtefactCatalog ;
                             dcterms:issued "2012-04-21"^^xsd:date ;
                             pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                            pav:importedOn "2024-06-25"^^xsd:date ;
+                            pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                             rdfs:isDefinedBy <http://schema.org/> ;
                             rdfs:label "principes de publication"@fr ,
                                        "publishing principles"@en ;
@@ -1104,7 +1104,7 @@ schema:translator rdf:type owl:AnnotationProperty ;
                                          mod:SemanticArtefactCatalog ;
                   dcterms:issued "2012-04-21"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                  pav:importedOn "2018-08-02"^^xsd:date ;
+                  pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <http://schema.org/> ;
                   rdfs:label "traducteur"@fr ,
                              "translator"@en ;
@@ -1123,7 +1123,7 @@ mod:acronym rdf:type owl:AnnotationProperty ;
             dcterms:description "MOD: Short acronym label, often used as an identifier within some ontology platforms such as BioPortal or OBO Foundry. OMV: A short name by which an ontology is formally known."@en ;
             dcterms:issued "2009-12-24"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.0> ;
-            pav:importedOn "2015-08-05"^^xsd:date ;
+            pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
             rdfs:label "acronym"@en ,
                        "acronyme"@fr ,
@@ -1160,7 +1160,7 @@ dcterms:hasVersion rdf:type owl:ObjectProperty ;
                    dcterms:domainIncludes mod:SemanticArtefact ;
                    dcterms:issued "2000-07-11"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                   pav:importedOn "2017-07-06"^^xsd:date ;
+                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy dcterms: ;
                    rdfs:label "a pour version"@fr ,
                               "has version"@en ;
@@ -1180,7 +1180,7 @@ pav:createdWith rdf:type owl:ObjectProperty ;
                                        mod:SemanticArtefactCatalog ;
                 dcterms:issued "2014-08-28"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
+                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy pav: ;
                 rdfs:label "created with"@en ,
                            "crée avec"@fr ;
@@ -1199,7 +1199,7 @@ pav:curatedBy rdf:type owl:ObjectProperty ;
                                      mod:SemanticArtefactCatalogRecord ;
               dcterms:issued "2014-08-28"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.2> ;
-              pav:importedOn "2017-07-06"^^xsd:date ;
+              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy pav: ;
               rdfs:label "curateur"@fr ,
                          "curator"@en ;
@@ -1226,7 +1226,7 @@ void:openSearchDescription rdf:type owl:ObjectProperty ;
                                                   mod:SemanticArtefactCatalog ;
                            dcterms:issued "2010-01-26"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                           pav:importedOn "2018-08-02"^^xsd:date ;
+                           pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                            rdfs:label "free-text search endpoint"@en ,
                                       "service de requêtage en texte libre"@fr ;
@@ -1241,7 +1241,7 @@ void:rootResource rdf:type owl:ObjectProperty ;
                   dcterms:domainIncludes mod:SemanticArtefact ;
                   dcterms:issued "2010-01-26"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                  pav:importedOn "2015-08-05"^^xsd:date ;
+                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                   rdfs:label "ressource racine"@fr ,
                              "root resource"@en ;
@@ -1257,7 +1257,7 @@ doap:repository rdf:type owl:ObjectProperty ;
                                        mod:SemanticArtefactCatalog ;
                 dcterms:issued "2004"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                pav:importedOn "2017-07-06"^^xsd:date ;
+                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy doap: ;
                 rdfs:label "entrepôt"@fr ,
                            "repository"@en ;
@@ -1276,7 +1276,7 @@ adms:supportedSchema rdf:type owl:ObjectProperty ;
                      dcterms:domainIncludes mod:SemanticArtefactCatalog ;
                      dcterms:issued "2013-08-01"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                     pav:importedOn "2024-06-25"^^xsd:date ;
+                     pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <http://www.w3.org/TR/vocab-adms> ;
                      rdfs:label "schema/format supporté"@fr ,
                                 "supported schema/format"@en .
@@ -1291,7 +1291,7 @@ dcat:accessURL rdf:type owl:ObjectProperty ;
                                       mod:SemanticArtefactDistribution ;
                dcterms:issued "2014-01-16"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
-               pav:importedOn "2017-07-06"^^xsd:date ;
+               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                rdfs:label "URL d'accès"@fr ,
                           "access URL"@en ;
@@ -1310,7 +1310,7 @@ dcat:catalog rdf:type owl:ObjectProperty ;
              dcterms:domainIncludes mod:SemanticArtefactCatalog ;
              dcterms:issued "2020-02-20"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/3.2> ;
-             pav:importedOn "2024-06-25"^^xsd:date ;
+             pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
              rdfs:label "catalog"@en ,
                         "catalogue"@fr .
@@ -1324,7 +1324,7 @@ dcat:contactPoint rdf:type owl:ObjectProperty ;
                                          mod:SemanticArtefactCatalog ;
                   dcterms:issued "2014-01-16"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                  pav:importedOn "2014-05-30"^^xsd:date ;
+                  pav:importedOn "2014-05-30T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                   rdfs:label "contact"@fr ,
                              "contact point"@en ;
@@ -1342,7 +1342,7 @@ dcat:dataset rdf:type owl:ObjectProperty ;
              dcterms:domainIncludes mod:SemanticArtefactCatalog ;
              dcterms:issued "2014-01-16"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/3.2> ;
-             pav:importedOn "2024-06-25"^^xsd:date ;
+             pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
              rdfs:label "dataset"@en ,
                         "jeu de données"@fr .
@@ -1356,7 +1356,7 @@ dcat:distribution rdf:type owl:ObjectProperty ;
                   dcterms:domainIncludes mod:SemanticArtefactCatalog ;
                   dcterms:issued "2014-01-16"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                  pav:importedOn "2024-06-25"^^xsd:date ;
+                  pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                   rdfs:label "distribution"@en ,
                              "distribution"@fr .
@@ -1370,7 +1370,7 @@ dcat:downloadURL rdf:type owl:ObjectProperty ;
                  dcterms:domainIncludes mod:SemanticArtefactDistribution ;
                  dcterms:issued "2014-01-16"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                 pav:importedOn "2018-08-02"^^xsd:date ;
+                 pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                  rdfs:label "URL de téléchargement"@fr ,
                             "download URL"@en ;
@@ -1388,7 +1388,7 @@ dcat:landingPage rdf:type owl:ObjectProperty ;
                                         mod:SemanticArtefactCatalog ;
                  dcterms:issued "2014-01-16"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                 pav:importedOn "2015-08-05"^^xsd:date ;
+                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                  rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                  rdfs:label "documentation"@en ,
                             "documentation"@fr ;
@@ -1409,7 +1409,7 @@ dcat:qualifiedRelation rdf:type owl:ObjectProperty ;
                                               mod:SemanticArtefactCatalog ;
                        dcterms:issued "2020-02-20"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                       pav:importedOn "2024-06-25"^^xsd:date ;
+                       pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                        rdfs:label "qualified relation"@en ,
                                   "relation qualifiée"@fr .
@@ -1423,7 +1423,7 @@ dcat:record rdf:type owl:ObjectProperty ;
             dcterms:domainIncludes mod:SemanticArtefactCatalog ;
             dcterms:issued "2014-01-16"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/3.2> ;
-            pav:importedOn "2024-06-25"^^xsd:date ;
+            pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
             rdfs:label "catalog record"@en ,
                        "enregistrement dans le catalogue"@fr .
@@ -1438,7 +1438,7 @@ dcat:service rdf:type owl:ObjectProperty ;
              dcterms:domainIncludes mod:SemanticArtefactCatalog ;
              dcterms:issued "2020-02-04"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/3.2> ;
-             pav:importedOn "2024-06-25"^^xsd:date ;
+             pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
              rdfs:label "service"@en ,
                         "service"@fr .
@@ -1452,7 +1452,7 @@ dcat:themeTaxonomy rdf:type owl:ObjectProperty ;
                    dcterms:domainIncludes mod:SemanticArtefactCatalog ;
                    dcterms:issued "2014-01-16"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                   pav:importedOn "2024-06-25"^^xsd:date ;
+                   pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
                    rdfs:label "taxonomie de thèmes"@fr ,
                               "theme taxonomy"@en ;
@@ -1470,7 +1470,7 @@ odrl:hasPolicy rdf:type owl:ObjectProperty ;
                                       mod:SemanticArtefactCatalog ;
                dcterms:issued "2018-02-15"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/3.2> ;
-               pav:importedOn "2024-06-25"^^xsd:date ;
+               pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy odrl: ;
                rdfs:label "politique de la cible"@fr ,
                           "target policy"@en ;
@@ -1487,7 +1487,7 @@ prov:qualifiedAttribution rdf:type owl:ObjectProperty ;
                                                  mod:SemanticArtefactCatalog ;
                           dcterms:issued "2013-04-30"^^xsd:date ;
                           pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                          pav:importedOn "2024-06-25"^^xsd:date ;
+                          pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                           rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
                           rdfs:label "attribution qualifiée"@fr ,
                                      "qualified attribution"@en ;
@@ -1512,7 +1512,7 @@ prov:wasGeneratedBy rdf:type owl:ObjectProperty ;
                                            mod:SemanticArtefactCatalog ;
                     dcterms:issued "2013-04-30"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                    pav:importedOn "2017-07-06"^^xsd:date ;
+                    pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
                     rdfs:label "a été généré par"@fr ,
                                "was generated by"@en ;
@@ -1535,7 +1535,7 @@ prov:wasInvalidatedBy rdf:type owl:ObjectProperty ;
                       dcterms:domainIncludes mod:SemanticArtefact ;
                       dcterms:issued "2013-04-30"^^xsd:date ;
                       pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                      pav:importedOn "2017-07-06"^^xsd:date ;
+                      pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
                       rdfs:label "a été invalidé par"@fr ,
                                  "was invalidated by"@en ;
@@ -1552,7 +1552,7 @@ sd:endpoint rdf:type owl:InverseFunctionalProperty ,
                                    mod:SemanticArtefactDistribution ;
             dcterms:issued "2013-03-21"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.2> ;
-            pav:importedOn "2017-07-06"^^xsd:date ;
+            pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <ttp://www.w3.org/ns/sparql-service-description> ;
             rdfs:label "SPARQL endpoint"@en ,
                        "point de requêtage SPARQL"@fr ;
@@ -1569,7 +1569,7 @@ foaf:depiction rdf:type owl:ObjectProperty ;
                                       mod:SemanticArtefactCatalog ;
                dcterms:issued "2014-01-14"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
-               pav:importedOn "2017-07-06"^^xsd:date ;
+               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy foaf: ;
                rdfs:label "depiction"@en ,
                           "représentation"@fr ;
@@ -1590,7 +1590,7 @@ foaf:fundedBy rdf:type owl:ObjectProperty ;
                                      mod:SemanticArtefactCatalog ;
               dcterms:issued "2014-01-14"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
-              pav:importedOn "2015-08-05"^^xsd:date ;
+              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy foaf: ;
               rdfs:label "financé ou sponsorisé par"@fr ,
                          "funded or sponsored by"@en ;
@@ -1610,7 +1610,7 @@ foaf:homepage rdf:type owl:InverseFunctionalProperty ,
                                      mod:SemanticArtefactCatalogRecord ;
               dcterms:issued "2014-01-14"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
-              pav:importedOn "2015-08-05"^^xsd:date ;
+              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy foaf: ;
               rdfs:label "homepage"@en ,
                          "page web"@fr ;
@@ -1633,7 +1633,7 @@ foaf:logo rdf:type owl:InverseFunctionalProperty ,
                                  mod:SemanticArtefactCatalog ;
           dcterms:issued "2014-01-14"^^xsd:date ;
           pav:derivedFrom <https://w3id.org/mod/1.2> ;
-          pav:importedOn "2017-07-06"^^xsd:date ;
+          pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
           rdfs:isDefinedBy foaf: ;
           rdfs:label "logo"@en ,
                      "logo"@fr ;
@@ -1653,7 +1653,7 @@ foaf:primaryTopic rdf:type owl:FunctionalProperty ,
                   dcterms:domainIncludes mod:SemanticArtefact ;
                   dcterms:issued "2014-01-14"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                  pav:importedOn "2017-07-06"^^xsd:date ;
+                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy foaf: ;
                   rdfs:label "classes principales"@fr ,
                              "key classes"@en ;
@@ -1666,7 +1666,7 @@ schema:includedInDataCatalog rdf:type owl:ObjectProperty ;
                              dcterms:domainIncludes mod:SemanticArtefact ;
                              dcterms:issued "2016-05-04"^^xsd:date ;
                              pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                             pav:importedOn "2014-07-28"^^xsd:date ;
+                             pav:importedOn "2014-07-28T00:00:00"^^xsd:dateTime ;
                              rdfs:isDefinedBy <http://schema.org/> ;
                              rdfs:label "indexed or included in catalog or repository"@en ,
                                         "indexé ou inclus dans un catalogue ou un entrepôt"@fr ;
@@ -1686,7 +1686,7 @@ schema:translationOfWork rdf:type owl:ObjectProperty ;
                          dcterms:issued "2012-04-21"^^xsd:date ;
                          dcterms:rangeIncludes mod:SemanticArtefact ;
                          pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                         pav:importedOn "2018-08-02"^^xsd:date ;
+                         pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                          rdfs:isDefinedBy <http://schema.org/> ;
                          rdfs:label "traduction de"@fr ,
                                     "translation of"@en ;
@@ -1703,7 +1703,7 @@ schema:workTranslation rdf:type owl:ObjectProperty ;
                        dcterms:issued "2012-04-21"^^xsd:date ;
                        dcterms:rangeIncludes mod:SemanticArtefact ;
                        pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                       pav:importedOn "2015-08-05"^^xsd:date ;
+                       pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://schema.org/> ;
                        rdfs:label "a pour traduction"@fr ,
                                   "work translation"@en ;
@@ -1721,7 +1721,7 @@ mod:analytics rdf:type owl:ObjectProperty ;
               dcterms:description "MOD: This property shall be used to store any analytics for an ontology. E.g., number of visits an ontology received in a portal, number of downloads, etc. The number of interactions for the CreativeWork using the WebSite or SoftwareApplication. The most specific child type of InteractionCounter should be used."@en ;
               dcterms:issued "2018-08-02"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.4> ;
-              pav:importedOn "2018-08-02"^^xsd:date ;
+              pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "analytics"@en ,
                          "analytique"@fr ;
@@ -1737,7 +1737,7 @@ mod:comesFromTheSameDomain rdf:type owl:ObjectProperty ,
                            dcterms:description "DOOR: If the two ontologies come from the same domain (without any other details)."@en ;
                            dcterms:issued "2009-10-06"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                           pav:importedOn "2018-08-02"^^xsd:date ;
+                           pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy <http://kannel.open.ac.uk/ontology> ;
                            rdfs:label "comes from the same domain"@en ,
                                       "vient du même domaine"@fr ;
@@ -1753,7 +1753,7 @@ mod:conformsToKnowledgeRepresentationParadigm rdf:type owl:ObjectProperty ;
                                               dcterms:description "MOD: A representation formalism that is followed to describe knowledge in an ontology. Examples include description logics, first order logic, etc. OMV: Information about the paradigm model used to create the ontology. DCTERMS: An established standard to which the described resource conforms."@en ;
                                               dcterms:issued "2009-12-24"^^xsd:date ;
                                               pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                                              pav:importedOn "2015-08-05"^^xsd:date ;
+                                              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                                               rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                                               rdfs:label "knowledge representation paradigm"@en ,
                                                          "paradigme de représentation des connaissances"@fr ;
@@ -1770,7 +1770,7 @@ mod:designedForTask rdf:type owl:ObjectProperty ;
                     dcterms:description "OMV: The purpose for which the ontology was originally designed."@en ;
                     dcterms:issued "2009-12-24"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                    pav:importedOn "2017-07-06"^^xsd:date ;
+                    pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                     rdfs:label "concou pour la tâche"@fr ,
                                "designed for task"@en ;
@@ -1786,7 +1786,7 @@ mod:endorsedBy rdf:type owl:ObjectProperty ;
                dcterms:description "MOD: An ontology endorsed by an agent. OMV: The parties that have expressed support or approval to this ontology."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
-               pav:importedOn "2017-07-06"^^xsd:date ;
+               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                rdfs:label "approuvé par"@fr ,
                           "endorsed by"@en ;
@@ -1802,7 +1802,7 @@ mod:fairAssessment rdf:type owl:ObjectProperty ;
                    dcterms:description "MOD: A FAIRness assessment result produced by a known or identified FAIRness assessment method or tool. It can be either a simple number or a structured result document explaining the assessment."@en ;
                    dcterms:issued "2024-05-30"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                   pav:importedOn "2024-05-30"^^xsd:date ;
+                   pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "FAIR assessment"@en ,
                               "evaluation du niveau de FAIRness"@fr ;
@@ -1818,7 +1818,7 @@ mod:generalizes rdf:type owl:ObjectProperty ;
                 dcterms:description "VOAF: Indicates that the subject vocabulary generalizes by some superclasses or superproperties the object vocabulary. PROV: Inverse property of specializationOf."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                pav:importedOn "2018-08-02"^^xsd:date ;
+                pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
                 rdfs:label "generalizes"@en ,
                            "généralise"@fr ;
@@ -1834,7 +1834,7 @@ mod:group rdf:type owl:ObjectProperty ;
           dcterms:description "MOD: A group of semantic artefacts that the given semantic artefact is usually considered within or a group hosted/served/represented by the given semantic artefact catalogue."@en ;
           dcterms:issued "2017-07-06"^^xsd:date ;
           pav:derivedFrom <https://w3id.org/mod/1.2> ;
-          pav:importedOn "2017-07-06"^^xsd:date ;
+          pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "group"@en ,
                      "groupe"@fr ;
@@ -1847,7 +1847,7 @@ mod:hasDisjunctionsWith rdf:type owl:ObjectProperty ;
                         dcterms:description "VOAF: Indicates that the subject vocabulary declares some disjunct classes with the object vocabulary."@en ;
                         dcterms:issued "2013-05-23"^^xsd:date ;
                         pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                        pav:importedOn "2018-08-02"^^xsd:date ;
+                        pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
                         rdfs:label "a des disjopnctions avec"@fr ,
                                    "has disjunctions with"@en ;
@@ -1863,7 +1863,7 @@ mod:hasDisparateModelling rdf:type owl:ObjectProperty ;
                           dcterms:description "DOOR: Disagreements related to the conceptualization of the ontologies. Two ontologies are considered to have disparate modeling if they represent corresponding entities in different ways, e.g.  as an instance in one case and a class in the other."@en ;
                           dcterms:issued "2009-10-06"^^xsd:date ;
                           pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                          pav:importedOn "2018-08-02"^^xsd:date ;
+                          pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                           rdfs:isDefinedBy <http://kannel.open.ac.uk/ontology> ;
                           rdfs:label "différences de modélisation avec"@fr ,
                                      "disparate modelling with"@en ;
@@ -1878,7 +1878,7 @@ mod:hasEquivalencesWith rdf:type owl:ObjectProperty ;
                         dcterms:description "VOAF: Indicates that the subject vocabulary declares some equivalent classes or properties with the object vocabulary. DOOR: Links two ontologies if there exists an alignment which covers a substantial part of the vocabulary (i.e., a proportion greater than a threshold). NKOS: A related resource with which the described resource is aligned."@en ;
                         dcterms:issued "2013-05-23"^^xsd:date ;
                         pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                        pav:importedOn "2018-08-02"^^xsd:date ;
+                        pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
                         rdfs:label "a des équivalences avec"@fr ,
                                    "has equivalences with"@en ;
@@ -1894,7 +1894,7 @@ mod:hasEvaluation rdf:type owl:ObjectProperty ;
                   dcterms:description "MOD: This property makes a relationship between an ontology and its evaluation result."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                  pav:importedOn "2015-08-05"^^xsd:date ;
+                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "evaluation"@en ,
                              "évaluation"@fr ;
@@ -1910,7 +1910,7 @@ mod:metadataVoc rdf:type owl:ObjectProperty ;
                 dcterms:description "VOAF: Indicates that the subject vocabulary uses the object vocabulary in metadata at vocabulary or element level. SCHEMA: Indicates (by URL or string) a particular version of a schema used in some CreativeWork. MOD: A vocabulary(ies) that is used and/or referred to create the current ontology."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                pav:importedOn "2015-08-05"^^xsd:date ;
+                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
                 rdfs:label "metadata vocabulary used"@en ,
                            "vocabulaires de métadonnées utilisés"@fr ;
@@ -1927,7 +1927,7 @@ mod:reliesOn rdf:type owl:ObjectProperty ;
              dcterms:description "MOD: A general property for different kind of case when a semantic resource relies or reuses another one. VOAF: Indicates that the subject vocabulary uses or extends some class or property of the object vocabulary. VOID: A vocabulary that is used in the dataset."@en ;
              dcterms:issued "2013-05-24"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/2.0> ;
-             pav:importedOn "2021-12-06"^^xsd:date ;
+             pav:importedOn "2021-12-06T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
              rdfs:label "relies on or reuses"@en ,
                         "se repose sur ou réutilise"@fr ;
@@ -1942,7 +1942,7 @@ mod:semanticArtefactRelation rdf:type owl:ObjectProperty ;
                              dcterms:description "MOD: A general property for semantic artefact relations. DOOR: An ontology is related to another if one of the DOOR relations is satisfied."@en ;
                              dcterms:issued "2021-12-06"^^xsd:date ;
                              pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                             pav:importedOn "2021-12-06"^^xsd:date ;
+                             pav:importedOn "2021-12-06T00:00:00"^^xsd:dateTime ;
                              rdfs:isDefinedBy <https://w3id.org/mod/2.0> ;
                              rdfs:label "generally related to"@en ,
                                         "relation générale avec"@fr ;
@@ -1956,7 +1956,7 @@ mod:similar rdf:type owl:ObjectProperty ;
             dcterms:description "VOAF: Used to assert that two vocabularies are similar in scope and objectives, independently of the fact that they otherwise refer to each other. DOOR: Represents the meaning of 'how an ontology overlap/cover parts of the same area of interest of another ontology.'"@en ;
             dcterms:issued "2013-05-23"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.4> ;
-            pav:importedOn "2018-08-02"^^xsd:date ;
+            pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
             rdfs:label "similaire à"@fr ,
                        "similar to"@en ;
@@ -1971,7 +1971,7 @@ mod:specializes rdf:type owl:ObjectProperty ;
                 dcterms:description "DOOR: Evolution which involves a change only at the syntactic level. PROV: An entity that is a specialization of another shares all aspects of the latter, and additionally presents more specific aspects of the same thing as the latter. VOAF:Indicates that the subject vocabulary defines some subclasses or subproperties of the object vocabulary, or local restrictions on those."@en ;
                 dcterms:issued "2013-05-23"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                pav:importedOn "2017-07-06"^^xsd:date ;
+                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
                 rdfs:label "specializes"@en ,
                            "spécialise"@fr ;
@@ -1987,7 +1987,7 @@ mod:toDoList rdf:type owl:ObjectProperty ;
                                     mod:SemanticArtefactCatalog ;
              dcterms:issued "2013-05-23"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.4> ;
-             pav:importedOn "2018-08-02"^^xsd:date ;
+             pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
              rdfs:label "liste des choses à faire"@fr ,
                         "to-do list"@en ;
@@ -2001,7 +2001,7 @@ mod:usedBy rdf:type owl:ObjectProperty ;
            dcterms:description "VOAF: Indicates that the subject vocabulary is used by the object vocabulary. NKOS: Agent using the described KOS."@en ;
            dcterms:issued "2013-05-23"^^xsd:date ;
            pav:derivedFrom <https://w3id.org/mod/1.4> ;
-           pav:importedOn "2018-08-02"^^xsd:date ;
+           pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
            rdfs:isDefinedBy <http://purl.org/vocommons/voaf> ;
            rdfs:label "used by"@en ,
                       "utilisé par"@fr ;
@@ -2016,7 +2016,7 @@ mod:usedEngineeringMethodology rdf:type owl:ObjectProperty ;
                                dcterms:description "MOD: A methodology following which an ontology is created. OMV: Information about the method model used to create the ontology."@en ;
                                dcterms:issued "2009-12-24"^^xsd:date ;
                                pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                               pav:importedOn "2015-08-05"^^xsd:date ;
+                               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                                rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                                rdfs:label "engineering methodology"@en ,
                                           "méthodologie de développement"@fr ;
@@ -2034,7 +2034,7 @@ mod:usedInProject rdf:type owl:ObjectProperty ;
                   dcterms:description "MOD: An ontology that is used in a project."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                  pav:importedOn "2015-08-05"^^xsd:date ;
+                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "used in project"@en ,
                              "utilisé dans le projet"@fr ;
@@ -2063,7 +2063,7 @@ pav:curatedOn rdf:type owl:DatatypeProperty ;
                                      mod:SemanticArtefactDistribution ;
               dcterms:issued "2014-08-28"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.2> ;
-              pav:importedOn "2017-07-06"^^xsd:date ;
+              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy pav: ;
               rdfs:label "curation date"@en ,
                          "date de contrôle de qualité"@fr ;
@@ -2083,7 +2083,7 @@ void:exampleResource rdf:type owl:DatatypeProperty ;
                      dcterms:domainIncludes mod:SemanticArtefact ;
                      dcterms:issued "2010-01-26"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                     pav:importedOn "2018-08-02"^^xsd:date ;
+                     pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                      rdfs:label "example de resource"@en ,
                                 "exemple de resource"@fr ;
@@ -2100,7 +2100,7 @@ void:uriLookupEndpoint rdf:type owl:DatatypeProperty ;
                                               mod:SemanticArtefactCatalog ;
                        dcterms:issued "2010-01-26"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                       pav:importedOn "2018-08-02"^^xsd:date ;
+                       pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
                        rdfs:label "URI lookup endpoint"@en ,
                                   "service de requêtage des URI"@fr ;
@@ -2114,7 +2114,7 @@ dcat:byteSize rdf:type owl:DatatypeProperty ;
               dcterms:description "DCAT: The size of a distribution in bytes. MOD: The byte size of an ontology. SCHEMA: File size in (mega/kilo)bytes."@en ;
               dcterms:issued "2014-01-16"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
-              pav:importedOn "2015-08-05"^^xsd:date ;
+              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
               rdfs:label "byte size"@en ,
                          "taille en octets"@fr ;
@@ -2132,7 +2132,7 @@ dcat:keyword rdf:type owl:DatatypeProperty ;
                                     mod:SemanticArtefactCatalog ;
              dcterms:issued "2014-01-16"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.0> ;
-             pav:importedOn "2015-08-05"^^xsd:date ;
+             pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
              rdfs:label "keyword"@en ,
                         "motclé"@fr ;
@@ -2148,7 +2148,7 @@ mod:URI rdf:type owl:DatatypeProperty ;
         dcterms:description "OMV: The URI of the ontology which is described by this metadata."@en ;
         dcterms:issued "2009-12-24"^^xsd:date ;
         pav:derivedFrom <https://w3id.org/mod/1.2> ;
-        pav:importedOn "2017-07-06"^^xsd:date ;
+        pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
         rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
         rdfs:label "URI"@en ,
                    "URI"@fr ;
@@ -2165,7 +2165,7 @@ mod:authorProperty rdf:type owl:DatatypeProperty ;
                    dcterms:description "MOD: Property used to specify object's author."@en ;
                    dcterms:issued "2018-08-02"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                   pav:importedOn "2018-08-02"^^xsd:date ;
+                   pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "object author property"@en ,
                               "propriété d'auteur des objets"@fr ;
@@ -2181,7 +2181,7 @@ mod:averageChildCount rdf:type owl:DatatypeProperty ;
                       dcterms:description "MOD: Average number of children per class (BioPortal definition)."@en ;
                       dcterms:issued "2017-07-06"^^xsd:date ;
                       pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                      pav:importedOn "2018-08-02"^^xsd:date ;
+                      pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "average number of children per class"@en ,
                                  "nombre moyen d'enfant par classe"@fr ;
@@ -2195,7 +2195,7 @@ mod:browsingUI rdf:type owl:DatatypeProperty ;
                dcterms:description "MOD: The user interface (URL) where the ontology may be browsed or searched."@en ;
                dcterms:issued "2017-07-06"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
-               pav:importedOn "2017-07-06"^^xsd:date ;
+               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "browsing user interface"@en ,
                           "interface de navigation"@fr ;
@@ -2210,7 +2210,7 @@ mod:classesWithMoreThan25Children rdf:type owl:DatatypeProperty ;
                                   dcterms:description "MOD: Number of classes that have more than 25 direct subclasses (BioPortal definition)."@en ;
                                   dcterms:issued "2017-07-06"^^xsd:date ;
                                   pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                                  pav:importedOn "2018-08-02"^^xsd:date ;
+                                  pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "nombre de classes avec plus de 25 enfants"@fr ,
                                              "number of classes with more than 25 children"@en ;
@@ -2225,7 +2225,7 @@ mod:classesWithNoAuthorMetadata rdf:type owl:DatatypeProperty ;
                                 dcterms:description "MOD: Number of classes with author metadata."@en ;
                                 dcterms:issued "2024-05-30"^^xsd:date ;
                                 pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                                pav:importedOn "2024-05-30"^^xsd:date ;
+                                pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                                 rdfs:isDefinedBy <https://w3id.org/mod> ;
                                 rdfs:label "nombre de classes sans métadonnées d'auteur"@fr ,
                                            "number of classes with no author metadata"@en ;
@@ -2240,7 +2240,7 @@ mod:classesWithNoDateMetadata rdf:type owl:DatatypeProperty ;
                               dcterms:description "MOD: Number of classes with no date metadata."@en ;
                               dcterms:issued "2024-05-30"^^xsd:date ;
                               pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                              pav:importedOn "2024-05-30"^^xsd:date ;
+                              pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                               rdfs:isDefinedBy <https://w3id.org/mod> ;
                               rdfs:label "nombre de classes sans métadonnées de date"@fr ,
                                          "number of classes with no date metadata"@en ;
@@ -2255,7 +2255,7 @@ mod:classesWithNoDefinition rdf:type owl:DatatypeProperty ;
                             dcterms:description "MOD: Number of classes that have no value for the definition property (BioPortal definition). For ontologies in OBO and RRF formats, the property for definition is part of the language. For OWL ontologies, the authors specify this property as part of the ontology metadata (the default is skos:definition)."@en ;
                             dcterms:issued "2017-07-06"^^xsd:date ;
                             pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                            pav:importedOn "2018-08-02"^^xsd:date ;
+                            pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                             rdfs:isDefinedBy <https://w3id.org/mod> ;
                             rdfs:label "nombre de classes sans définition"@fr ,
                                        "number of classes with no definition"@en ;
@@ -2270,7 +2270,7 @@ mod:classesWithNoFormalDefinition rdf:type owl:DatatypeProperty ;
                                   dcterms:description "MOD: Number of classes with no formal or logical definition (e.g., an OWL restriction)."@en ;
                                   dcterms:issued "2024-05-30"^^xsd:date ;
                                   pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                                  pav:importedOn "2024-05-30"^^xsd:date ;
+                                  pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "nombre de classes sans définition formelle ou logique"@fr ,
                                              "number of classes with no formal or logical definition"@en ;
@@ -2285,7 +2285,7 @@ mod:classesWithNoLabel rdf:type owl:DatatypeProperty ;
                        dcterms:description "MOD: Number of classes with no labels."@en ;
                        dcterms:issued "2024-05-30"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                       pav:importedOn "2024-05-30"^^xsd:date ;
+                       pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "nombre de classes sans label"@fr ,
                                   "number of classes with no label"@en ;
@@ -2300,7 +2300,7 @@ mod:classesWithOneChild rdf:type owl:DatatypeProperty ;
                         dcterms:description "MOD: Number of classes that have only one subclass in the is-a hierarchy (BioPortal definition)."@en ;
                         dcterms:issued "2017-07-06"^^xsd:date ;
                         pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                        pav:importedOn "2018-08-02"^^xsd:date ;
+                        pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <https://w3id.org/mod> ;
                         rdfs:label "nombre de classes avec un seul enfant"@fr ,
                                    "number of classes with a single child"@en ;
@@ -2314,7 +2314,7 @@ mod:competencyQuestion rdf:type owl:DatatypeProperty ;
                        dcterms:description "MOD: A set of questions made to build an ontology at the design time."@en ;
                        dcterms:issued "2015-08-05"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                       pav:importedOn "2015-08-05"^^xsd:date ;
+                       pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "competency question"@en ,
                                   "question de compétence"@fr ;
@@ -2331,7 +2331,7 @@ mod:createdProperty rdf:type owl:DatatypeProperty ;
                     dcterms:description "MOD: Property used to specify the date of creation of a class or another object in the ontology."@en ;
                     dcterms:issued "2024-05-30"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                    pav:importedOn "2024-05-30"^^xsd:date ;
+                    pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <https://w3id.org/mod> ;
                     rdfs:label "object creation date property"@en ,
                                "propriété de date de création des objets"@fr ;
@@ -2346,7 +2346,7 @@ mod:definitionProperty rdf:type owl:DatatypeProperty ;
                        dcterms:description "MOD: Property used to specify object's definition."@en ;
                        dcterms:issued "2018-08-02"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                       pav:importedOn "2018-08-02"^^xsd:date ;
+                       pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "object definition property"@en ,
                                   "propriété de définition des objets"@fr ;
@@ -2364,7 +2364,7 @@ mod:fairScore rdf:type owl:DatatypeProperty ;
               dcterms:description "MOD: Latest FAIR score the semantic artefact or average FAIR score of all resources in the catalogue, obtained with a known or identified FAIRness assessment tool."@en ;
               dcterms:issued "2024-05-30"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/3.1> ;
-              pav:importedOn "2024-05-30"^^xsd:date ;
+              pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "FAIR score"@en ,
                          "score FAIR"@fr ;
@@ -2378,7 +2378,7 @@ mod:hasFormalityLevel rdf:type owl:DatatypeProperty ;
                       dcterms:description "MOD: The level of formality of an ontology. OMV: Level of formality of the ontology."@en ;
                       dcterms:issued "2009-12-24"^^xsd:date ;
                       pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                      pav:importedOn "2015-08-05"^^xsd:date ;
+                      pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                       rdfs:label "formality level"@en ,
                                  "niveau de formalisme"@fr ;
@@ -2394,7 +2394,7 @@ mod:hasRepresentationLanguage rdf:type owl:DatatypeProperty ;
                               dcterms:description "MOD: A language that is used to create an ontology. OMV: The ontology language."@en ;
                               dcterms:issued "2009-12-24"^^xsd:date ;
                               pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                              pav:importedOn "2015-08-05"^^xsd:date ;
+                              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                               rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                               rdfs:label "language de représentation"@fr ,
                                          "representation language"@en ;
@@ -2411,7 +2411,7 @@ mod:hasSyntax rdf:type owl:DatatypeProperty ;
               dcterms:description "MOD: The syntax followed in the creation of an ontology. OMV: The presentation syntax for the ontology langage. SCHEMA: Media type typically expressed using a MIME format (see IANA site and MDN reference), e.g. application/zip for a SoftwareApplication binary, audio/mpeg for .mp3 etc."@en ;
               dcterms:issued "2009-12-24"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
-              pav:importedOn "2015-08-05"^^xsd:date ;
+              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
               rdfs:label "syntax"@en ,
                          "syntaxe"@fr ;
@@ -2428,7 +2428,7 @@ mod:hierarchyProperty rdf:type owl:DatatypeProperty ;
                       dcterms:description "MOD: Property used to specify the hierarchy (e.g. rdfs:subClassOf or skos:broader)."@en ;
                       dcterms:issued "2018-08-02"^^xsd:date ;
                       pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                      pav:importedOn "2018-08-02"^^xsd:date ;
+                      pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "propriété de hiérarchie transitive"@fr ,
                                  "transitive hierarchy property"@en ;
@@ -2444,7 +2444,7 @@ mod:knownUsage rdf:type owl:DatatypeProperty ;
                dcterms:description "OMV: The applications where the ontology is being used."@en ;
                dcterms:issued "2009-12-24"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
-               pav:importedOn "2017-07-06"^^xsd:date ;
+               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                rdfs:label "known usage"@en ,
                           "usage connu"@fr ;
@@ -2461,7 +2461,7 @@ mod:maxChildCount rdf:type owl:DatatypeProperty ;
                   dcterms:description "MOD: Maximum number of children per class (BioPortal definition)."@en ;
                   dcterms:issued "2017-07-06"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                  pav:importedOn "2018-08-02"^^xsd:date ;
+                  pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "maximum number of children per class"@en ,
                              "nombre maximum d'enfant par classe"@fr ;
@@ -2476,7 +2476,7 @@ mod:maxDepth rdf:type owl:DatatypeProperty ;
              dcterms:description "MOD: Maximum depth of the hierarchy tree (BioPortal definition)."@en ;
              dcterms:issued "2017-07-06"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.4> ;
-             pav:importedOn "2018-08-02"^^xsd:date ;
+             pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy <https://w3id.org/mod> ;
              rdfs:label "maximum depth of the hierachy"@en ,
                         "profondeur maximum de la hierachie"@fr ;
@@ -2493,7 +2493,7 @@ mod:metrics rdf:type owl:DatatypeProperty ;
             dcterms:description "MOD: A generic property to store any metrics (number) related to the ontology."@en ;
             dcterms:issued "2018-08-02"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.4> ;
-            pav:importedOn "2018-08-02"^^xsd:date ;
+            pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy <https://w3id.org/mod> ;
             rdfs:label "metrics"@en ,
                        "métriques"@fr ;
@@ -2508,7 +2508,7 @@ mod:modifiedProperty rdf:type owl:DatatypeProperty ;
                      dcterms:description "MOD: Property used to specify the date of modification of a class or another object in the ontology."@en ;
                      dcterms:issued "2024-05-30"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                     pav:importedOn "2024-05-30"^^xsd:date ;
+                     pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "object modification date property"@en ,
                                 "propriété de date de modification des objets"@fr ;
@@ -2525,7 +2525,7 @@ mod:numberOfAgents rdf:type owl:DatatypeProperty ;
                    dcterms:description "MOD: Total number of agents in a semantic artefact catalogue or number of agents related a given semantic artefact."@en ;
                    dcterms:issued "2024-06-25"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                   pav:importedOn "2024-06-25"^^xsd:date ;
+                   pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "nombre d'agents"@fr ,
                               "number of agents"@en ;
@@ -2540,7 +2540,7 @@ mod:numberOfArtefacts rdf:type owl:DatatypeProperty ;
                       dcterms:description "MOD: Total number of semantic artefacts within a catalog."@en ;
                       dcterms:issued "2024-06-25"^^xsd:date ;
                       pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                      pav:importedOn "2024-07-29"^^xsd:date ;
+                      pav:importedOn "2024-07-29T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "nombre d'artefacts sémantiques"@fr ,
                                  "number of semantic artefacts"@en ;
@@ -2556,7 +2556,7 @@ mod:numberOfAxioms rdf:type owl:DatatypeProperty ;
                    dcterms:description "MOD: The total number of axioms in an ontology. OMV: Number of axioms in the ontology."@en ;
                    dcterms:issued "2009-12-24"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                   pav:importedOn "2015-08-05"^^xsd:date ;
+                   pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                    rdfs:label "nombre d'axiomes ou de triples"@fr ,
                               "number of axioms or triples"@en ;
@@ -2574,7 +2574,7 @@ mod:numberOfClasses rdf:type owl:DatatypeProperty ;
                     dcterms:description "MOD: The total number of classes in an ontology. OMV: Number of classes in the ontology. VOAF: The number of classes defined in the vocabulary namespace. Classes imported from other namespaces are not taken into account. VOID: The total number of distinct classes in a void:Dataset. In other words, the number of distinct resources occuring as objects of rdf:type."@en ;
                     dcterms:issued "2009-12-24"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                    pav:importedOn "2015-08-05"^^xsd:date ;
+                    pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                     rdfs:label "nombre de classes"@fr ,
                                "number of classes"@en ;
@@ -2592,7 +2592,7 @@ mod:numberOfDataProperties rdf:type owl:DatatypeProperty ;
                            dcterms:description "MOD: The total number of data properties in an ontology."@en ;
                            dcterms:issued "2017-07-06"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                           pav:importedOn "2017-07-06"^^xsd:date ;
+                           pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy <https://w3id.org/mod> ;
                            rdfs:label "nombre de propriétés de données"@fr ,
                                       "number of data properties"@en ;
@@ -2609,7 +2609,7 @@ mod:numberOfDeprecated rdf:type owl:DatatypeProperty ;
                        dcterms:description "MOD: Number of objects (classes, properties, etc) declared as owl:deprecated=true in an ontology."@en ;
                        dcterms:issued "2024-05-30"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                       pav:importedOn "2024-05-30"^^xsd:date ;
+                       pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <https://w3id.org/mod> ;
                        rdfs:label "nombre de d'objets dépréciés"@fr ,
                                   "number of deprecated objects"@en ;
@@ -2626,7 +2626,7 @@ mod:numberOfEndorsements rdf:type owl:DatatypeProperty ;
                          dcterms:description "MOD: Number of endorsing organizations (maybe represented with mod:endorsedBy)."@en ;
                          dcterms:issued "2024-05-30"^^xsd:date ;
                          pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                         pav:importedOn "2024-05-30"^^xsd:date ;
+                         pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                          rdfs:isDefinedBy <https://w3id.org/mod> ;
                          rdfs:label "nombre d'approbation"@fr ,
                                     "number of endorsements"@en ;
@@ -2641,7 +2641,7 @@ mod:numberOfEvaluations rdf:type owl:DatatypeProperty ;
                         dcterms:description "MOD: Number of evaluations (maybe represented with mod:hasEvaluation)."@en ;
                         dcterms:issued "2024-05-30"^^xsd:date ;
                         pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                        pav:importedOn "2024-05-30"^^xsd:date ;
+                        pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <https://w3id.org/mod> ;
                         rdfs:label "nombre d'évaluations"@fr ,
                                    "number of evaluations"@en ;
@@ -2657,7 +2657,7 @@ mod:numberOfIndividuals rdf:type owl:DatatypeProperty ;
                         dcterms:description "MOD: The total number of individuals in an ontology. OMV: Number of individuals in the ontology. VOID: The total number of entities that are described in a void:Dataset."@en ;
                         dcterms:issued "2009-12-24"^^xsd:date ;
                         pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                        pav:importedOn "2015-08-05"^^xsd:date ;
+                        pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                         rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                         rdfs:label "nombre d'individus"@fr ,
                                    "number of individuals"@en ;
@@ -2675,7 +2675,7 @@ mod:numberOfLabels rdf:type owl:DatatypeProperty ;
                    dcterms:description "MOD: Number of defined labels for any resources in an ontology (classes, properties, etc)."@en ;
                    dcterms:issued "2017-07-06"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                   pav:importedOn "2017-07-06"^^xsd:date ;
+                   pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "nombre de propriétés de données"@fr ,
                               "number of data properties"@en ;
@@ -2692,7 +2692,7 @@ mod:numberOfMappings rdf:type owl:DatatypeProperty ;
                      dcterms:description "MOD: Number of mappings within a given semantic artefact or semantic artefact catalogue."@en ;
                      dcterms:issued "2024-06-25"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                     pav:importedOn "2024-06-25"^^xsd:date ;
+                     pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "nombre d'alignements"@fr ,
                                 "number of mappings"@en ;
@@ -2707,7 +2707,7 @@ mod:numberOfNotes rdf:type owl:DatatypeProperty ;
                   dcterms:description "MOD: Number of notes or comments (maybe represented with schema:comment) related to the ontologies."@en ;
                   dcterms:issued "2024-05-30"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                  pav:importedOn "2024-05-30"^^xsd:date ;
+                  pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "nombre de notes ou de commentaires"@fr ,
                              "number of notes or comments"@en ;
@@ -2723,7 +2723,7 @@ mod:numberOfObjectProperties rdf:type owl:DatatypeProperty ;
                              dcterms:description "MOD: The total number of object properties in an ontology."@en ;
                              dcterms:issued "2017-07-06"^^xsd:date ;
                              pav:derivedFrom <https://w3id.org/mod/1.2> ;
-                             pav:importedOn "2017-07-06"^^xsd:date ;
+                             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                              rdfs:isDefinedBy <https://w3id.org/mod> ;
                              rdfs:label "nombre de propriétés d'objet"@fr ,
                                         "number of object properties"@en ;
@@ -2740,7 +2740,7 @@ mod:numberOfProperties rdf:type owl:DatatypeProperty ;
                        dcterms:description "MOD: The total number of properties in an ontology. OMV: Number of properties in the ontology. VOAF: The number of properties defined in the vocabulary namespace. Properties imported from other namespaces are not taken into account. VOID: The total number of distinct properties in a void:Dataset. In other words, the number of distinct resources that occur in the predicate position of triples in the dataset."@en ;
                        dcterms:issued "2009-12-24"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                       pav:importedOn "2015-08-05"^^xsd:date ;
+                       pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                        rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
                        rdfs:label "nombre de propriétés"@fr ,
                                   "number of properties"@en ;
@@ -2758,7 +2758,7 @@ mod:numberOfUsers rdf:type owl:DatatypeProperty ;
                   dcterms:description "MOD: Total number of users in a semantic artefact catalogue or number of users watching/following/using a given semantic artefact."@en ;
                   dcterms:issued "2024-06-25"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/3.2> ;
-                  pav:importedOn "2024-06-25"^^xsd:date ;
+                  pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "nombre d'utilisateurs"@fr ,
                              "number of users"@en ;
@@ -2774,7 +2774,7 @@ mod:numberOfUsingProjects rdf:type owl:DatatypeProperty ;
                           dcterms:description "MOD: Number of projects (maybe represented with mod:usedInProject) using an ontology."@en ;
                           dcterms:issued "2024-05-30"^^xsd:date ;
                           pav:derivedFrom <https://w3id.org/mod/3.1> ;
-                          pav:importedOn "2024-05-30"^^xsd:date ;
+                          pav:importedOn "2024-05-30T00:00:00"^^xsd:dateTime ;
                           rdfs:isDefinedBy <https://w3id.org/mod> ;
                           rdfs:label "nombre de projets qui utilise"@fr ,
                                      "number of using projects"@en ;
@@ -2788,7 +2788,7 @@ mod:obsoleteParent rdf:type owl:DatatypeProperty ;
                    dcterms:description "MOD: Property used to specify the root of an obsolete branch in the ontology."@en ;
                    dcterms:issued "2018-08-02"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                   pav:importedOn "2018-08-02"^^xsd:date ;
+                   pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "racine de la branche des obsolètes"@fr ,
                               "root of obsolete branch"@en ;
@@ -2802,7 +2802,7 @@ mod:obsoleteProperty rdf:type owl:DatatypeProperty ;
                      dcterms:description "MOD: Property used to specify obsolete object."@en ;
                      dcterms:issued "2018-08-02"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                     pav:importedOn "2018-08-02"^^xsd:date ;
+                     pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "object obsolete property"@en ,
                                 "propriété d'obsolescence des objets"@fr ;
@@ -2817,7 +2817,7 @@ mod:prefLabelProperty rdf:type owl:DatatypeProperty ;
                       dcterms:description "MOD: Property used to specify object's preferred label."@en ;
                       dcterms:issued "2018-08-02"^^xsd:date ;
                       pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                      pav:importedOn "2018-08-02"^^xsd:date ;
+                      pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "object preferred label property"@en ,
                                  "propriété de nom préféré des objets"@fr ;
@@ -2834,7 +2834,7 @@ mod:sampleQueries rdf:type owl:DatatypeProperty ;
                   dcterms:description "MOD: A set of queries (may be SPARQL, DL Queries) that are provided along with an ontology."@en ;
                   dcterms:issued "2015-08-05"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.0> ;
-                  pav:importedOn "2015-08-05"^^xsd:date ;
+                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "exemples de requêtes"@fr ,
                              "sample queries"@en ;
@@ -2849,7 +2849,7 @@ mod:status rdf:type owl:DatatypeProperty ;
            dcterms:description "OMV: It specifies the tracking information for the contents of the ontology. Pre-defined values. IDOT: State of a resource (physical location providing access to data or information about the identified entity). This is should be based on a recent manual or automatic check of the resource. Possible values are: 'up', 'down', 'probably up', 'obsolete resource', 'restricted access' and 'unknown'. SCHEMA: The status of a creative work in terms of its stage in a lifecycle. Example terms include Incomplete, Draft, Published, Obsolete. Some organizations define a set of terms for the stages of their publication lifecycle."@en ;
            dcterms:issued "2009-12-24"^^xsd:date ;
            pav:derivedFrom <https://w3id.org/mod/1.0> ;
-           pav:importedOn "2015-08-05"^^xsd:date ;
+           pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
            rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
            rdfs:label "status"@en ,
                       "statut"@fr ;
@@ -2865,7 +2865,7 @@ mod:synonymProperty rdf:type owl:DatatypeProperty ;
                     dcterms:description "MOD: Property used to specify object's synonym."@en ;
                     dcterms:issued "2018-08-02"^^xsd:date ;
                     pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                    pav:importedOn "2018-08-02"^^xsd:date ;
+                    pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
                     rdfs:isDefinedBy <https://w3id.org/mod> ;
                     rdfs:label "object synonym property"@en ,
                                "propriété de synonyme des objets"@fr ;
@@ -2996,7 +2996,7 @@ mod:Analytics rdf:type owl:Class ,
               dcterms:issued "2018-08-02"^^xsd:date ;
               dcterms:modified "2024-05-31"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.4> ;
-              pav:importedOn "2018-08-02"^^xsd:date ;
+              pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy mod: ;
               rdfs:label "Analytics"@en ,
                          "Analytique"@fr ,
@@ -3012,7 +3012,7 @@ mod:EngineeringMethodology rdf:type owl:Class ,
                            dcterms:issued "2021-12-01"^^xsd:date ;
                            dcterms:modified "2024-05-31"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                           pav:importedOn "2021-12-01"^^xsd:date ;
+                           pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                            rdfs:isDefinedBy mod: ;
                            rdfs:label "Metodología de ingeniería de artefactos semánticos"@es ,
                                       "Méthodologie d’ingénierie des artefacts sémantiques"@fr ,
@@ -3077,7 +3077,7 @@ mod:KnowledgeRepresentationParadigm rdf:type owl:Class ,
                                     dcterms:issued "2021-12-01"^^xsd:date ;
                                     dcterms:modified "2024-05-31"^^xsd:date ;
                                     pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                                    pav:importedOn "2021-12-01"^^xsd:date ;
+                                    pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                                     rdfs:isDefinedBy mod: ;
                                     rdfs:label "Knowledge Representation Paradigm"@en ,
                                                "Paradigma de representación del conocimiento"@es ,
@@ -3099,7 +3099,7 @@ mod:SemanticArtefact rdf:type owl:Class ,
                      dcterms:issued "2021-12-01"^^xsd:date ;
                      dcterms:modified "2024-05-31"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                     pav:importedOn "2021-12-01"^^xsd:date ;
+                     pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                      rdfs:isDefinedBy mod: ;
                      rdfs:label "Artefacto Semántico"@es ,
                                 "Artéfact Sémantique"@fr ,
@@ -3119,7 +3119,7 @@ mod:SemanticArtefactCatalog rdf:type owl:Class ,
                             dcterms:issued "2021-12-01"^^xsd:date ;
                             dcterms:modified "2024-05-31"^^xsd:date ;
                             pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                            pav:importedOn "2021-12-01"^^xsd:date ;
+                            pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                             rdfs:isDefinedBy mod: ;
                             rdfs:label "Catalogue d'Artéfacts Sémantiques"@fr ,
                                        "Catálogo de Artefactos Semánticos"@es ,
@@ -3137,7 +3137,7 @@ mod:SemanticArtefactCatalogRecord rdf:type owl:Class ,
                                   dcterms:issued "2021-12-01"^^xsd:date ;
                                   dcterms:modified "2024-05-31"^^xsd:date ;
                                   pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                                  pav:importedOn "2021-12-01"^^xsd:date ;
+                                  pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                                   rdfs:isDefinedBy mod: ;
                                   rdfs:label "Enregistrement d'un Artéfact Sémantique dans un Catalogue"@fr ,
                                              "Registro de un Artefacto Semántico en un Catálogo"@es ,
@@ -3156,7 +3156,7 @@ mod:SemanticArtefactDistribution rdf:type owl:Class ,
                                  dcterms:issued "2021-12-01"^^xsd:date ;
                                  dcterms:modified "2024-05-31"^^xsd:date ;
                                  pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                                 pav:importedOn "2021-12-01"^^xsd:date ;
+                                 pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                                  rdfs:isDefinedBy mod: ;
                                  rdfs:label "Distribución de un Artefacto Semántico"@es ,
                                             "Distribution d'un Artéfact Sémantique"@fr ,
@@ -3174,7 +3174,7 @@ mod:SemanticArtefactService rdf:type owl:Class ,
                             dcterms:issued "2021-12-01"^^xsd:date ;
                             dcterms:modified "2024-05-31"^^xsd:date ;
                             pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                            pav:importedOn "2021-12-01"^^xsd:date ;
+                            pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                             rdfs:isDefinedBy mod: ;
                             rdfs:label "Semantic Artefact Service"@en ,
                                        "Service d'Artéfacts Sémantiques"@fr ,
@@ -3191,7 +3191,7 @@ mod:SemanticArtefactTask rdf:type owl:Class ,
                          dcterms:issued "2021-12-01"^^xsd:date ;
                          dcterms:modified "2024-05-31"^^xsd:date ;
                          pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                         pav:importedOn "2021-12-01"^^xsd:date ;
+                         pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                          rdfs:isDefinedBy mod: ;
                          rdfs:label "Semantic Artefact Task"@en ,
                                     "Tarea de artefacto semántico"@es ,
@@ -3210,7 +3210,7 @@ mod:Taxonomy rdf:type owl:Class ,
              dcterms:issued "2021-12-01"^^xsd:date ;
              dcterms:modified "2024-05-31"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/2.0> ;
-             pav:importedOn "2021-12-01"^^xsd:date ;
+             pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
              rdfs:isDefinedBy mod: ;
              rdfs:label "Taxonomie"@fr ,
                         "Taxonomy"@en ,
@@ -3227,7 +3227,7 @@ mod:Terminology rdf:type owl:Class ,
                 dcterms:issued "2021-12-01"^^xsd:date ;
                 dcterms:modified "2024-05-31"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/2.0> ;
-                pav:importedOn "2021-12-01"^^xsd:date ;
+                pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
                 rdfs:isDefinedBy mod: ;
                 rdfs:label "Terminologie"@fr ,
                            "Terminology"@en ,
@@ -3244,7 +3244,7 @@ mod:Thesaurus rdf:type owl:Class ,
               dcterms:issued "2021-12-01"^^xsd:date ;
               dcterms:modified "2024-05-31"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/2.0> ;
-              pav:importedOn "2021-12-01"^^xsd:date ;
+              pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
               rdfs:isDefinedBy mod: ;
               rdfs:label "Tesauro"@es ,
                          "Thesaurus"@en ,
@@ -3823,7 +3823,7 @@ owl:imports rdfs:domain owl:Ontology ;
             dcterms:domainIncludes mod:SemanticArtefactDistribution ;
             dcterms:issued "2004-02-10"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.2> ;
-            pav:importedOn "2017-07-06"^^xsd:date ;
+            pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
             rdfs:isDefinedBy owl: ;
             rdfs:label "importe"@fr ,
                        "imports"@en ;
@@ -3839,7 +3839,7 @@ owl:versionIRI rdfs:domain owl:Ontology ;
                dcterms:issued "2004-02-10"^^xsd:date ;
                dcterms:rangeIncludes mod:SemanticArtefact ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
-               pav:importedOn "2017-07-06"^^xsd:date ;
+               pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
                rdfs:isDefinedBy owl: ;
                rdfs:label "IRI de la version"@fr ,
                           "version IRI"@en ;
