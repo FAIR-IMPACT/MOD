@@ -1682,8 +1682,7 @@ mod:designedForTask rdf:type owl:ObjectProperty ;
 
 
 ###  https://w3id.org/mod#endorsedBy
-mod:endorsedBy rdf:type owl:DatatypeProperty ,
-                        owl:ObjectProperty ;
+mod:endorsedBy rdf:type owl:ObjectProperty ;
                rdfs:domain mod:SemanticArtefact ,
                            mod:SemanticArtefactCatalog ;
                rdfs:range rdfs:Literal ;
@@ -1700,8 +1699,7 @@ mod:endorsedBy rdf:type owl:DatatypeProperty ,
 
 
 ###  https://w3id.org/mod#fairAssessment
-mod:fairAssessment rdf:type owl:DatatypeProperty ,
-                            owl:ObjectProperty ;
+mod:fairAssessment rdf:type owl:ObjectProperty ;
                    rdfs:domain mod:SemanticArtefactDistribution ;
                    rdfs:range mod:FairAssessment ;
                    dcterms:description "MOD: A FAIRness assessment result produced by a known or identified FAIRness assessment method or tool. It can be either a simple number or a structured result document explaining the assessment."@en ;
@@ -1808,8 +1806,7 @@ mod:hasEvaluation rdf:type owl:ObjectProperty ;
 
 
 ###  https://w3id.org/mod#metadataVoc
-mod:metadataVoc rdf:type owl:DatatypeProperty ,
-                         owl:ObjectProperty ;
+mod:metadataVoc rdf:type owl:ObjectProperty ;
                 rdfs:domain mod:SemanticArtefactCatalog ,
                             mod:SemanticArtefactDistribution ;
                 rdfs:range xsd:anyURI ;
