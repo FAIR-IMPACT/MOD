@@ -141,9 +141,7 @@
                        dcat:keyword "descripción de metadatatos, vocabularies de metadatos, descripción de ontologías, perfil de ontologías"@es ,
                                     "description de métadonnées, vocabulaires de métadonnées, description d'ontologie, profil d'ontologie"@fr ,
                                     "metadata description, metadata vocabularies, ontology description, ontology profile"@en ;
-                       prov:wasGeneratedBy "MOD es el resultado de un proceso manual de identificación, revisión y selección de propiedades candidatas de los vocabularios de metadatos de estándares, si son relevantes para describir una ontología o cualquier tipo de recurso semántico. Cuando no se puede identificar una propiedad, se la puede crear en el espacio de nombres MOD. Desde MOD2, se ha creado como una extensión de DCAT2."@es ,
-                                           "MOD est le résultat d'un processus manuel d'identification, de révision et de sélection des propriétés candidates à partir de vocabulaires de métadonnées standards, pour décrire une ontologie ou tout type de ressource sémantique. Lorsqu'une propriété ne peut pas être identifiée, elle peut être créée dans l'espace de noms MOD. Depuis MOD2, MOD est construote comme une extension de DCAT2"@fr ,
-                                           "MOD is the result of a manual process of identifying, reviewing, and selecting candidate properties from standard metadata vocabularies if relevant to describe an ontology or any kind of semantic resource. When a property cannot be identified, it is created in the MOD namespace. Since MOD2, the ontology has been created as an extension of DCAT2."@en ;
+                       prov:wasGeneratedBy mod:MOD-DesignProcess ;
                        foaf:depiction <https://github.com/FAIR-IMPACT/MOD/blob/main/figures/MOD2.0_summary.png> ;
                        foaf:fundedBy "Indian Statistical Institute, University of Montpellier, French National Research Agency, European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie and Horizon Europe INFRAEOSC program."@en ;
                        foaf:homepage <https://github.com/FAIR-IMPACT/MOD> ;
@@ -3913,6 +3911,15 @@ mod:MIRO-Guideline-G.4 rdf:type owl:NamedIndividual ,
 mod:MIRO-Guideline-G.5 rdf:type owl:NamedIndividual ,
                                 prov:Entity ;
                        rdfs:label "MIRO guideline: G.5"@en .
+
+
+###  https://w3id.org/mod#MOD-DesignProcess
+mod:MOD-DesignProcess rdf:type owl:NamedIndividual ,
+                               prov:Activity ;
+                      rdfs:comment "MOD es el resultado de un proceso manual de identificación, revisión y selección de propiedades candidatas de los vocabularios de metadatos de estándares, si son relevantes para describir una ontología o cualquier tipo de recurso semántico. Cuando no se puede identificar una propiedad, se la puede crear en el espacio de nombres MOD. Desde MOD2, se ha creado como una extensión de DCAT2."@es ,
+                                   "MOD est le résultat d'un processus manuel d'identification, de révision et de sélection des propriétés candidates à partir de vocabulaires de métadonnées standards, pour décrire une ontologie ou tout type de ressource sémantique. Lorsqu'une propriété ne peut pas être identifiée, elle peut être créée dans l'espace de noms MOD. Depuis MOD2, MOD est construote comme une extension de DCAT2"@fr ,
+                                   "MOD is the result of a manual process of identifying, reviewing, and selecting candidate properties from standard metadata vocabularies if relevant to describe an ontology or any kind of semantic resource. When a property cannot be identified, it is created in the MOD namespace. Since MOD2, the ontology has been created as an extension of DCAT2."@en ;
+                      rdfs:label "MOD design process"@en .
 
 
 #################################################################
