@@ -39,6 +39,41 @@
 #    Annotation properties
 #################################################################
 
+###  http://creativecommons.org/ns#morePermissions
+cc:morePermissions rdf:type owl:AnnotationProperty ;
+                   rdfs:subPropertyOf dcterms:relation ;
+                   rdfs:domain cc:Work ;
+                   rdfs:range rdfs:Resource ;
+                   dcterms:description "CC: A related resource which describes additional permissions or alternative licenses for a Work which may be available."@en ;
+                   dcterms:domainIncludes mod:SemanticArtefact ,
+                                          mod:SemanticArtefactCatalog ;
+                   dcterms:issued "2008-03-03"^^xsd:date ;
+                   pav:derivedFrom <https://w3id.org/mod/1.4> ;
+                   pav:importedOn "2018-08-02"^^xsd:date ;
+                   rdfs:isDefinedBy cc: ;
+                   rdfs:label "droits d'accès détaillés"@fr ,
+                              "more permissions"@en ;
+                   prov:wasInfluencedBy fair:R1.1 .
+
+
+###  http://creativecommons.org/ns#useGuidelines
+cc:useGuidelines rdf:type owl:AnnotationProperty ;
+                 rdfs:subPropertyOf dcterms:relation ;
+                 rdfs:domain cc:Work ;
+                 rdfs:range rdfs:Resource ;
+                 dcterms:description "CC: A related resource which defines non-binding use guidelines for the work. SCHEMA: The schema.org usageInfo property indicates further information about a CreativeWork. This property is applicable both to works that are freely available and to those that require payment or other transactions. It can reference additional information, e.g. community expectations on preferred linking and citation conventions, as well as purchasing details. For something that can be commercially licensed, usageInfo can provide detailed, resource-specific information about licensing options."@en ;
+                 dcterms:domainIncludes mod:SemanticArtefact ,
+                                        mod:SemanticArtefactCatalog ,
+                                        mod:SemanticArtefactDistribution ;
+                 dcterms:issued "2008-03-03"^^xsd:date ;
+                 pav:derivedFrom <https://w3id.org/mod/1.4> ;
+                 pav:importedOn "2018-08-02"^^xsd:date ;
+                 rdfs:isDefinedBy cc: ;
+                 rdfs:label "guide d'utilisation"@fr ,
+                            "use guidelines"@en ;
+                 prov:wasInfluencedBy fair:R1.1 .
+
+
 ###  http://purl.org/dc/elements/1.1/audience
 dc:audience rdf:type owl:AnnotationProperty .
 
@@ -865,43 +900,6 @@ mod:string rdf:type rdfs:Datatype ;
 #################################################################
 #    Object Properties
 #################################################################
-
-###  http://creativecommons.org/ns#morePermissions
-cc:morePermissions rdf:type owl:DatatypeProperty ,
-                            owl:ObjectProperty ;
-                   rdfs:subPropertyOf dcterms:relation ;
-                   rdfs:domain cc:Work ;
-                   rdfs:range rdfs:Resource ;
-                   dcterms:description "CC: A related resource which describes additional permissions or alternative licenses for a Work which may be available."@en ;
-                   dcterms:domainIncludes mod:SemanticArtefact ,
-                                          mod:SemanticArtefactCatalog ;
-                   dcterms:issued "2008-03-03"^^xsd:date ;
-                   pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                   pav:importedOn "2018-08-02"^^xsd:date ;
-                   rdfs:isDefinedBy cc: ;
-                   rdfs:label "droits d'accès détaillés"@fr ,
-                              "more permissions"@en ;
-                   prov:wasInfluencedBy fair:R1.1 .
-
-
-###  http://creativecommons.org/ns#useGuidelines
-cc:useGuidelines rdf:type owl:DatatypeProperty ,
-                          owl:ObjectProperty ;
-                 rdfs:subPropertyOf dcterms:relation ;
-                 rdfs:domain cc:Work ;
-                 rdfs:range rdfs:Resource ;
-                 dcterms:description "CC: A related resource which defines non-binding use guidelines for the work. SCHEMA: The schema.org usageInfo property indicates further information about a CreativeWork. This property is applicable both to works that are freely available and to those that require payment or other transactions. It can reference additional information, e.g. community expectations on preferred linking and citation conventions, as well as purchasing details. For something that can be commercially licensed, usageInfo can provide detailed, resource-specific information about licensing options."@en ;
-                 dcterms:domainIncludes mod:SemanticArtefact ,
-                                        mod:SemanticArtefactCatalog ,
-                                        mod:SemanticArtefactDistribution ;
-                 dcterms:issued "2008-03-03"^^xsd:date ;
-                 pav:derivedFrom <https://w3id.org/mod/1.4> ;
-                 pav:importedOn "2018-08-02"^^xsd:date ;
-                 rdfs:isDefinedBy cc: ;
-                 rdfs:label "guide d'utilisation"@fr ,
-                            "use guidelines"@en ;
-                 prov:wasInfluencedBy fair:R1.1 .
-
 
 ###  http://kannel.open.ac.uk/ontology#disagreesWith
 door:disagreesWith rdf:type owl:ObjectProperty .
