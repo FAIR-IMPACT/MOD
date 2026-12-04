@@ -162,7 +162,7 @@
                        schema:funding "French ANR: ANR-10-LABX-20, ANR-11-BINF-0002, ANR-19-DATA-0019, European Union: No 701771, No 831558, No 101057344."@en ;
                        schema:translator "Alejandra Gonzalez-Beltran (https://orcid.org/0000-0003-3499-8262)" ,
                                          "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
-                       mod:URI <https://w3id.org/mod> ;
+                       mod:URI "https://w3id.org/mod"^^xsd:anyURI ;
                        mod:acronym "MOD" ;
                        mod:authorProperty pav:importedBy ;
                        mod:classesWithMoreThan25Children "0"^^xsd:integer ;
@@ -209,7 +209,7 @@
                                                schema: ;
                        mod:hasFormalityLevel omv:Vocabulary ;
                        mod:hasRepresentationLanguage omv:OWL ;
-                       mod:hasSyntax <http://www.w3.org/ns/formats/Turtle> ;
+                       mod:hasSyntax "http://www.w3.org/ns/formats/Turtle"^^xsd:anyURI ;
                        mod:hierarchyProperty rdfs:subClassOf ;
                        mod:knownUsage "MOD est utilisée par exemple dans AgroPortal (https://agroportal.eu) pour fournir des equivalences au sein du modèle de métadonnées d'ontologies."@fr ,
                                       "MOD is used for instance in AgroPortal (https://agroportal.eu) to provide equivalences in AgroPortal's ontology metadata model."@en ,
