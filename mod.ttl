@@ -2377,7 +2377,7 @@ mod:fairScore rdf:type owl:DatatypeProperty ;
                                           mod:SemanticArtefactDistribution
                                         )
                           ] ;
-              rdfs:range xsd:nonNegativeInteger ;
+              rdfs:range xsd:decimal ;
               dcterms:description "MOD: Latest FAIR score the semantic artefact or average FAIR score of all resources in the catalogue, obtained with a known or identified FAIRness assessment tool."@en ;
               dcterms:issued "2024-05-30"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/3.1> ;
