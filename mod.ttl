@@ -3271,7 +3271,7 @@ mod:Analytics rdf:type owl:Class ,
               dcterms:modified "2024-05-31"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.4> ;
               pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-              rdfs:isDefinedBy mod: ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "Analytics"@en ,
                          "Analytique"@fr ,
                          "Analítica"@es .
@@ -3287,7 +3287,7 @@ mod:EngineeringMethodology rdf:type owl:Class ,
                            dcterms:modified "2024-05-31"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/2.0> ;
                            pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                           rdfs:isDefinedBy mod: ;
+                           rdfs:isDefinedBy <https://w3id.org/mod> ;
                            rdfs:label "Metodología de ingeniería de artefactos semánticos"@es ,
                                       "Méthodologie d’ingénierie des artefacts sémantiques"@fr ,
                                       "Semantic Artefact Engineering Methodology"@en ;
@@ -3305,7 +3305,7 @@ mod:Evaluation rdf:type owl:Class ,
                dcterms:modified "2024-05-31"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.0> ;
                pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
-               rdfs:isDefinedBy mod: ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "Evaluación de un artefacto semántico."@es ,
                           "Semantic Artefact Evaluation"@en ,
                           "Évaluation d'un artefact sémantique"@fr .
@@ -3320,7 +3320,7 @@ mod:FairAssessment rdf:type owl:Class ;
                    dcterms:issued "2024-05-31"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.0> ;
                    pav:importedOn "2024-05-31T00:00:00"^^xsd:dateTime ;
-                   rdfs:isDefinedBy mod: ;
+                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "Evaluación del nivel de FAIRness"@es ,
                               "FAIRness assessment"@en ,
                               "Évaluation du niveau de FAIRness"@fr .
@@ -3336,7 +3336,7 @@ mod:Group rdf:type owl:Class ,
           dcterms:modified "2024-05-31"^^xsd:date ;
           pav:derivedFrom <https://w3id.org/mod/1.4> ;
           pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-          rdfs:isDefinedBy mod: ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Groupe d'artefacts sémantiques"@fr ,
                      "Grupo de artefactos semánticos"@es ,
                      "Semantic Artefact Group"@en .
@@ -3352,7 +3352,7 @@ mod:KnowledgeRepresentationParadigm rdf:type owl:Class ,
                                     dcterms:modified "2024-05-31"^^xsd:date ;
                                     pav:derivedFrom <https://w3id.org/mod/2.0> ;
                                     pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                                    rdfs:isDefinedBy mod: ;
+                                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                                     rdfs:label "Knowledge Representation Paradigm"@en ,
                                                "Paradigma de representación del conocimiento"@es ,
                                                "Paradigme de la représentation des connaissances"@fr ;
@@ -3374,7 +3374,7 @@ mod:SemanticArtefact rdf:type owl:Class ,
                      dcterms:modified "2024-05-31"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/2.0> ;
                      pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                     rdfs:isDefinedBy mod: ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "Artefacto Semántico"@es ,
                                 "Artéfact Sémantique"@fr ,
                                 "Semantic Artefact"@en ;
@@ -3394,7 +3394,7 @@ mod:SemanticArtefactCatalog rdf:type owl:Class ,
                             dcterms:modified "2024-05-31"^^xsd:date ;
                             pav:derivedFrom <https://w3id.org/mod/2.0> ;
                             pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                            rdfs:isDefinedBy mod: ;
+                            rdfs:isDefinedBy <https://w3id.org/mod> ;
                             rdfs:label "Catalogue d'Artéfacts Sémantiques"@fr ,
                                        "Catálogo de Artefactos Semánticos"@es ,
                                        "Semantic Artefact Catalog"@en ;
@@ -3412,7 +3412,7 @@ mod:SemanticArtefactCatalogRecord rdf:type owl:Class ,
                                   dcterms:modified "2024-05-31"^^xsd:date ;
                                   pav:derivedFrom <https://w3id.org/mod/2.0> ;
                                   pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                                  rdfs:isDefinedBy mod: ;
+                                  rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "Enregistrement d'un Artéfact Sémantique dans un Catalogue"@fr ,
                                              "Registro de un Artefacto Semántico en un Catálogo"@es ,
                                              "Semantic Artefact Catalog Record"@en ;
@@ -3431,7 +3431,7 @@ mod:SemanticArtefactDistribution rdf:type owl:Class ,
                                  dcterms:modified "2024-05-31"^^xsd:date ;
                                  pav:derivedFrom <https://w3id.org/mod/2.0> ;
                                  pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                                 rdfs:isDefinedBy mod: ;
+                                 rdfs:isDefinedBy <https://w3id.org/mod> ;
                                  rdfs:label "Distribución de un Artefacto Semántico"@es ,
                                             "Distribution d'un Artéfact Sémantique"@fr ,
                                             "Semantic Artefact Distribution"@en ;
@@ -3449,7 +3449,7 @@ mod:SemanticArtefactService rdf:type owl:Class ,
                             dcterms:modified "2024-05-31"^^xsd:date ;
                             pav:derivedFrom <https://w3id.org/mod/2.0> ;
                             pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                            rdfs:isDefinedBy mod: ;
+                            rdfs:isDefinedBy <https://w3id.org/mod> ;
                             rdfs:label "Semantic Artefact Service"@en ,
                                        "Service d'Artéfacts Sémantiques"@fr ,
                                        "Servicio de Artefactos Semánticos"@es ;
@@ -3466,7 +3466,7 @@ mod:SemanticArtefactTask rdf:type owl:Class ,
                          dcterms:modified "2024-05-31"^^xsd:date ;
                          pav:derivedFrom <https://w3id.org/mod/2.0> ;
                          pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                         rdfs:isDefinedBy mod: ;
+                         rdfs:isDefinedBy <https://w3id.org/mod> ;
                          rdfs:label "Semantic Artefact Task"@en ,
                                     "Tarea de artefacto semántico"@es ,
                                     "Tâche d'artefact sémantique"@fr ;
@@ -3485,7 +3485,7 @@ mod:Taxonomy rdf:type owl:Class ,
              dcterms:modified "2024-05-31"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/2.0> ;
              pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-             rdfs:isDefinedBy mod: ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
              rdfs:label "Taxonomie"@fr ,
                         "Taxonomy"@en ,
                         "Taxonomía"@es .
@@ -3502,7 +3502,7 @@ mod:Terminology rdf:type owl:Class ,
                 dcterms:modified "2024-05-31"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/2.0> ;
                 pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-                rdfs:isDefinedBy mod: ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
                 rdfs:label "Terminologie"@fr ,
                            "Terminology"@en ,
                            "Terminología"@es .
@@ -3519,7 +3519,7 @@ mod:Thesaurus rdf:type owl:Class ,
               dcterms:modified "2024-05-31"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/2.0> ;
               pav:importedOn "2021-12-01T00:00:00"^^xsd:dateTime ;
-              rdfs:isDefinedBy mod: ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "Tesauro"@es ,
                          "Thesaurus"@en ,
                          "Thésaurus"@fr .
