@@ -875,6 +875,25 @@ vann:preferredNamespaceUri rdf:type owl:AnnotationProperty ;
                                                 mod:MIRO-Guideline-E.5 .
 
 
+###  https://w3id.org/mod#acronym
+mod:acronym rdf:type owl:AnnotationProperty ;
+            rdfs:subPropertyOf rdfs:label ;
+            rdfs:domain mod:SemanticArtefact ;
+            rdfs:range xsd:string ;
+            dcterms:description "MOD: Short acronym label, often used as an identifier within some ontology platforms such as BioPortal or OBO Foundry. OMV: A short name by which an ontology is formally known."@en ;
+            dcterms:issued "2009-12-24"^^xsd:date ;
+            pav:derivedFrom <https://w3id.org/mod/1.0> ;
+            pav:importedOn "2015-08-05"^^xsd:date ;
+            rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
+            rdfs:label "acronym"@en ,
+                       "acronyme"@fr ,
+                       "acrónimo"@es ;
+            skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
+            prov:wasInfluencedBy fair:F2 ,
+                                 mod:FAIRsFAIR-Profile-MANDATORY ,
+                                 mod:MIRO-Guideline-A.1 .
+
+
 ###  https://w3id.org/mod#vocabularyUsed
 mod:vocabularyUsed rdf:type owl:AnnotationProperty .
 
@@ -2210,26 +2229,6 @@ mod:URI rdf:type owl:DatatypeProperty ;
         prov:wasInfluencedBy fair:F1 ,
                              mod:FAIRsFAIR-Profile-OPTIONAL ,
                              mod:MIRO-Guideline-A.4 .
-
-
-###  https://w3id.org/mod#acronym
-mod:acronym rdf:type owl:AnnotationProperty ,
-                     owl:DatatypeProperty ;
-            rdfs:subPropertyOf rdfs:label ;
-            rdfs:domain mod:SemanticArtefact ;
-            rdfs:range xsd:string ;
-            dcterms:description "MOD: Short acronym label, often used as an identifier within some ontology platforms such as BioPortal or OBO Foundry. OMV: A short name by which an ontology is formally known."@en ;
-            dcterms:issued "2009-12-24"^^xsd:date ;
-            pav:derivedFrom <https://w3id.org/mod/1.0> ;
-            pav:importedOn "2015-08-05"^^xsd:date ;
-            rdfs:isDefinedBy <http://omv.ontoware.org/2005/05/ontology> ;
-            rdfs:label "acronym"@en ,
-                       "acronyme"@fr ,
-                       "acrónimo"@es ;
-            skos:historyNote "This property has been adopted from OMV Ontology Metadata Vocabulary and redefined in the MOD namespace."@en ;
-            prov:wasInfluencedBy fair:F2 ,
-                                 mod:FAIRsFAIR-Profile-MANDATORY ,
-                                 mod:MIRO-Guideline-A.1 .
 
 
 ###  https://w3id.org/mod#authorProperty
