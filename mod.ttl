@@ -85,7 +85,7 @@
                        dcterms:modified "2026-12-04" ;
                        dcterms:publisher "Indian Statistical Institute, Bangalore Centre, India (https://www.isibang.ac.in)" ,
                                          "LIRMM, University of Montpellier, France (http://www.lirmm.fr)" ;
-                       dcterms:relation dcat: ,
+                       dcterms:relation <http://www.w3.org/ns/dcat> ,
                                         "MOD uses or relates to each of these vocabularies: ADMS,CC,DCAT,DC,DCT,DOAP,DOOR,FOAF,IDOT,OBOINOWL,OMV,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOAF,VOID."@en ,
                                         "MOD utilise ou se repose sur chacun des vocabulaires suivants : ADMS,CC,DCAT,DC,DCT,DOAP,DOOR,FOAF,IDOT,OBOINOWL,OMV,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOAF,VOID."@fr ,
                                         "MOD utiliza o se relaciona con cada uno de estos vocabularios: ADMS, CC, DCAT, DC, DCT, DOAP, DOOR, FOAF, IDOT, OBOINOWL, OMV, OWL, NKOS, PAV, PROV, RDFS, SCHEMA, SD, SKOS, VANN, VOAF, VOID."@es ;
@@ -128,7 +128,7 @@
                        owl:backwardCompatibleWith <http://omv.ontoware.org/2005/05/ontology> ;
                        owl:deprecated "false"^^xsd:boolean ;
                        owl:incompatibleWith <http://kannel.open.ac.uk/ontology> ,
-                                            voaf: ;
+                                            <http://purl.org/vocommons/voaf> ;
                        owl:priorVersion <https://w3id.org/mod/1.0> ,
                                         <https://w3id.org/mod/1.1> ,
                                         <https://w3id.org/mod/1.2> ,
@@ -184,9 +184,9 @@
                        mod:definitionProperty dcterms:description ;
                        mod:designedForTask omv:ConfigurationTask ;
                        mod:endorsedBy <https://ontoportal.org> ;
-                       mod:generalizes door: ,
+                       mod:generalizes <http://kannel.open.ac.uk/ontology> ,
                                        <http://omv.ontoware.org/2005/05/ontology> ,
-                                       voaf: ;
+                                       <http://purl.org/vocommons/voaf> ;
                        mod:hasDisparateModelling doap: ;
                        mod:hasEquivalencesWith <http://creativecommons.org/ns> ,
                                                idot: ,
@@ -227,7 +227,7 @@
                        mod:numberOfUsingProjects "5"^^xsd:integer ;
                        mod:obsoleteProperty owl:deprecated ;
                        mod:prefLabelProperty rdfs:label ;
-                       mod:reliesOn dcat: ;
+                       mod:reliesOn <http://www.w3.org/ns/dcat> ;
                        mod:sampleQueries "For sample SPARQL queries to query MOD OWL knowledge base, see here: https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@en ,
                                          "Para ver ejemplos de consultas SPARQL para consultar la base de conocimiento MOD OWL, consulte aquí: https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@es ,
                                          "Pour des examples de requêtes SPARQL sur la base de connaissances MOD, voir ici : https://github.com/FAIR-IMPACT/MOD/blob/main/resources/SPARQL_Queries_on_MOD_1.2.3-with-instances.txt"@fr ;
@@ -235,7 +235,7 @@
                                    vann: ,
                                    <http://purl.org/vocommons/voaf> ,
                                    <http://vocab.deri.ie/void> ;
-                       mod:specializes dcat: ;
+                       mod:specializes <http://www.w3.org/ns/dcat> ;
                        mod:status "alpha" ;
                        mod:synonymProperty skos:altLabel ;
                        mod:toDoList <https://github.com/FAIR-IMPACT/MOD/issues> ;
@@ -285,7 +285,7 @@ cc:morePermissions rdf:type owl:AnnotationProperty ;
                    dcterms:issued "2008-03-03"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/1.4> ;
                    pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-                   rdfs:isDefinedBy cc: ;
+                   rdfs:isDefinedBy <http://creativecommons.org/ns> ;
                    rdfs:label "droits d'accès détaillés"@fr ,
                               "more permissions"@en ;
                    prov:wasInfluencedBy fair:R1.1 .
@@ -303,7 +303,7 @@ cc:useGuidelines rdf:type owl:AnnotationProperty ;
                  dcterms:issued "2008-03-03"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.4> ;
                  pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-                 rdfs:isDefinedBy cc: ;
+                 rdfs:isDefinedBy <http://creativecommons.org/ns> ;
                  rdfs:label "guide d'utilisation"@fr ,
                             "use guidelines"@en ;
                  prov:wasInfluencedBy fair:R1.1 .
@@ -1099,7 +1099,7 @@ rdfs:comment rdf:type owl:AnnotationProperty ;
              dcterms:issued "2002-04-30"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.2> ;
              pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-             rdfs:isDefinedBy rdfs: ;
+             rdfs:isDefinedBy <http://www.w3.org/2000/01/rdf-schema> ;
              rdfs:label "notes or comments"@en ,
                         "notes ou commentaires"@fr ;
              prov:wasInfluencedBy fair:F2 .
@@ -1114,7 +1114,7 @@ owl:backwardCompatibleWith rdf:type owl:AnnotationProperty ;
                            dcterms:issued "2004-02-10"^^xsd:date ;
                            pav:derivedFrom <https://w3id.org/mod/1.2> ;
                            pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-                           rdfs:isDefinedBy owl: ;
+                           rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
                            rdfs:label "backward compatible"@en ,
                                       "rétrocompatible"@fr ;
                            prov:wasInfluencedBy fair:I2 ,
@@ -1133,7 +1133,7 @@ owl:deprecated rdf:type owl:AnnotationProperty ;
                dcterms:issued "2004-02-10"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.1> ;
                pav:importedOn "2016-09-02T00:00:00"^^xsd:dateTime ;
-               rdfs:isDefinedBy owl: ;
+               rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
                rdfs:label "deprecated"@en ,
                           "obsolète"@fr ;
                prov:wasInfluencedBy fair:A2 .
@@ -1148,7 +1148,7 @@ owl:incompatibleWith rdf:type owl:AnnotationProperty ;
                      dcterms:issued "2004-02-10"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/1.2> ;
                      pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-                     rdfs:isDefinedBy owl: ;
+                     rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
                      rdfs:label "incomaptible"@fr ,
                                 "incompatible"@en ;
                      prov:wasInfluencedBy fair:I2 .
@@ -1163,7 +1163,7 @@ owl:priorVersion rdf:type owl:AnnotationProperty ;
                  dcterms:issued "2004-02-10"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.2> ;
                  pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-                 rdfs:isDefinedBy owl: ;
+                 rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
                  rdfs:label "prior version"@en ,
                             "version précédente"@fr ;
                  prov:wasInfluencedBy fair:I2 ,
@@ -1180,7 +1180,7 @@ owl:versionInfo rdf:type owl:AnnotationProperty ;
                 dcterms:issued "2004-02-10"^^xsd:date ;
                 pav:derivedFrom <https://w3id.org/mod/1.0> ;
                 pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
-                rdfs:isDefinedBy owl: ;
+                rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
                 rdfs:label "information de version"@fr ,
                            "version information"@en ;
                 prov:wasInfluencedBy fair:R1.2 ,
@@ -1226,7 +1226,7 @@ schema:associatedMedia rdf:type owl:AnnotationProperty ;
                        dcterms:issued "2012-04-21"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.4> ;
                        pav:importedOn "2014-07-28T00:00:00"^^xsd:dateTime ;
-                       rdfs:isDefinedBy <http://schema.org/> ;
+                       rdfs:isDefinedBy schema: ;
                        rdfs:label "associated media"@en ,
                                   "média associé"@fr ;
                        prov:wasInfluencedBy fair:F2 ;
@@ -1244,7 +1244,7 @@ schema:award rdf:type owl:AnnotationProperty ;
              dcterms:issued "2012-04-21"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.4> ;
              pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-             rdfs:isDefinedBy <http://schema.org/> ;
+             rdfs:isDefinedBy schema: ;
              rdfs:label "award"@en ,
                         "prix"@fr ;
              prov:wasInfluencedBy fair:F2 ;
@@ -1264,7 +1264,7 @@ schema:comment rdf:type owl:AnnotationProperty ;
                dcterms:issued "2012-04-21"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.4> ;
                pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-               rdfs:isDefinedBy <http://schema.org/> ;
+               rdfs:isDefinedBy schema: ;
                rdfs:label "commentaires ou avis d'utilisateurs"@fr ,
                           "user notes or reviews"@en ;
                prov:wasInfluencedBy fair:A1.1 ,
@@ -1285,7 +1285,7 @@ schema:featureList rdf:type owl:AnnotationProperty ;
                    dcterms:issued "2012-04-21"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/3.2> ;
                    pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-                   rdfs:isDefinedBy <http://schema.org/> ;
+                   rdfs:isDefinedBy schema: ;
                    rdfs:label "feature list"@en ,
                               "liste des fonctionalités"@fr ;
                    schema:domainIncludes schema:SoftwareApplication ;
@@ -1301,7 +1301,7 @@ schema:funding rdf:type owl:AnnotationProperty ;
                dcterms:issued "2022-03-17"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/3.1> ;
                pav:importedOn "2024-06-02T00:00:00"^^xsd:dateTime ;
-               rdfs:isDefinedBy <http://schema.org/> ;
+               rdfs:isDefinedBy schema: ;
                rdfs:label "financement"@fr ,
                           "funding"@en ;
                prov:wasInfluencedBy fair:R1.2 .
@@ -1322,7 +1322,7 @@ schema:publishingPrinciples rdf:type owl:AnnotationProperty ;
                             dcterms:issued "2012-04-21"^^xsd:date ;
                             pav:derivedFrom <https://w3id.org/mod/3.2> ;
                             pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-                            rdfs:isDefinedBy <http://schema.org/> ;
+                            rdfs:isDefinedBy schema: ;
                             rdfs:label "principes de publication"@fr ,
                                        "publishing principles"@en ;
                             schema:domainIncludes schema:CreativeWork ,
@@ -1344,7 +1344,7 @@ schema:translator rdf:type owl:AnnotationProperty ;
                   dcterms:issued "2012-04-21"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/1.4> ;
                   pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-                  rdfs:isDefinedBy <http://schema.org/> ;
+                  rdfs:isDefinedBy schema: ;
                   rdfs:label "traducteur"@fr ,
                              "translator"@en ;
                   prov:wasInfluencedBy fair:F2 ;
@@ -1535,7 +1535,7 @@ adms:supportedSchema rdf:type owl:ObjectProperty ;
                      dcterms:issued "2013-08-01"^^xsd:date ;
                      pav:derivedFrom <https://w3id.org/mod/3.2> ;
                      pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-                     rdfs:isDefinedBy <http://www.w3.org/TR/vocab-adms> ;
+                     rdfs:isDefinedBy <http://www.w3.org/ns/adms> ;
                      rdfs:label "schema/format supporté"@fr ,
                                 "supported schema/format"@en .
 
@@ -1550,7 +1550,7 @@ dcat:accessURL rdf:type owl:ObjectProperty ;
                dcterms:issued "2014-01-16"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-               rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+               rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
                rdfs:label "URL d'accès"@fr ,
                           "access URL"@en ;
                skos:scopeNote "If the distribution(s) are accessible only through a landing page (i.e. direct download URLs are not known), then the landing page link should be duplicated as accessURL on a distribution."@en ;
@@ -1569,7 +1569,7 @@ dcat:catalog rdf:type owl:ObjectProperty ;
              dcterms:issued "2020-02-20"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/3.2> ;
              pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-             rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+             rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
              rdfs:label "catalog"@en ,
                         "catalogue"@fr .
 
@@ -1587,7 +1587,7 @@ dcat:contactPoint rdf:type owl:ObjectProperty ;
                   dcterms:issued "2014-01-16"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/3.1> ;
                   pav:importedOn "2014-05-30T00:00:00"^^xsd:dateTime ;
-                  rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+                  rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
                   rdfs:label "contact"@fr ,
                              "contact point"@en ;
                   prov:wasInfluencedBy fair:F2 ,
@@ -1605,7 +1605,7 @@ dcat:dataset rdf:type owl:ObjectProperty ;
              dcterms:issued "2014-01-16"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/3.2> ;
              pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-             rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+             rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
              rdfs:label "dataset"@en ,
                         "jeu de données"@fr .
 
@@ -1619,7 +1619,7 @@ dcat:distribution rdf:type owl:ObjectProperty ;
                   dcterms:issued "2014-01-16"^^xsd:date ;
                   pav:derivedFrom <https://w3id.org/mod/3.2> ;
                   pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-                  rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+                  rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
                   rdfs:label "distribution"@en ,
                              "distribution"@fr .
 
@@ -1633,7 +1633,7 @@ dcat:downloadURL rdf:type owl:ObjectProperty ;
                  dcterms:issued "2014-01-16"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.4> ;
                  pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-                 rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+                 rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
                  rdfs:label "URL de téléchargement"@fr ,
                             "download URL"@en ;
                  skos:scopeNote "dcat:downloadURL SHOULD be used for the address at which this distribution is available directly, typically through a HTTP Get request."@en ;
@@ -1651,7 +1651,7 @@ dcat:landingPage rdf:type owl:ObjectProperty ;
                  dcterms:issued "2014-01-16"^^xsd:date ;
                  pav:derivedFrom <https://w3id.org/mod/1.0> ;
                  pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
-                 rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+                 rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
                  rdfs:label "documentation"@en ,
                             "documentation"@fr ;
                  skos:scopeNote "If the distribution(s) are accessible only through a landing page (i.e. direct download URLs are not known), then the landing page link should be duplicated as accessURL on a distribution."@en ;
@@ -1672,7 +1672,7 @@ dcat:qualifiedRelation rdf:type owl:ObjectProperty ;
                        dcterms:issued "2020-02-20"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/3.2> ;
                        pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-                       rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+                       rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
                        rdfs:label "qualified relation"@en ,
                                   "relation qualifiée"@fr .
 
@@ -1686,7 +1686,7 @@ dcat:record rdf:type owl:ObjectProperty ;
             dcterms:issued "2014-01-16"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/3.2> ;
             pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-            rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+            rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
             rdfs:label "catalog record"@en ,
                        "enregistrement dans le catalogue"@fr .
 
@@ -1701,7 +1701,7 @@ dcat:service rdf:type owl:ObjectProperty ;
              dcterms:issued "2020-02-04"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/3.2> ;
              pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-             rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+             rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
              rdfs:label "service"@en ,
                         "service"@fr .
 
@@ -1715,7 +1715,7 @@ dcat:themeTaxonomy rdf:type owl:ObjectProperty ;
                    dcterms:issued "2014-01-16"^^xsd:date ;
                    pav:derivedFrom <https://w3id.org/mod/3.2> ;
                    pav:importedOn "2024-06-25T00:00:00"^^xsd:dateTime ;
-                   rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+                   rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
                    rdfs:label "taxonomie de thèmes"@fr ,
                               "theme taxonomy"@en ;
                    schema:rangeIncludes owl:Ontology ,
@@ -1932,7 +1932,7 @@ schema:includedInDataCatalog rdf:type owl:ObjectProperty ;
                              dcterms:issued "2016-05-04"^^xsd:date ;
                              pav:derivedFrom <https://w3id.org/mod/1.4> ;
                              pav:importedOn "2014-07-28T00:00:00"^^xsd:dateTime ;
-                             rdfs:isDefinedBy <http://schema.org/> ;
+                             rdfs:isDefinedBy schema: ;
                              rdfs:label "indexed or included in catalog or repository"@en ,
                                         "indexé ou inclus dans un catalogue ou un entrepôt"@fr ;
                              prov:wasInfluencedBy fair:A1.1 ,
@@ -1952,7 +1952,7 @@ schema:translationOfWork rdf:type owl:ObjectProperty ;
                          dcterms:issued "2012-04-21"^^xsd:date ;
                          pav:derivedFrom <https://w3id.org/mod/1.4> ;
                          pav:importedOn "2018-08-02T00:00:00"^^xsd:dateTime ;
-                         rdfs:isDefinedBy <http://schema.org/> ;
+                         rdfs:isDefinedBy schema: ;
                          rdfs:label "traduction de"@fr ,
                                     "translation of"@en ;
                          schema:domainIncludes schema:CreativeWork ;
@@ -1969,7 +1969,7 @@ schema:workTranslation rdf:type owl:ObjectProperty ;
                        dcterms:issued "2012-04-21"^^xsd:date ;
                        pav:derivedFrom <https://w3id.org/mod/1.0> ;
                        pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
-                       rdfs:isDefinedBy <http://schema.org/> ;
+                       rdfs:isDefinedBy schema: ;
                        rdfs:label "a pour traduction"@fr ,
                                   "work translation"@en ;
                        schema:domainIncludes schema:CreativeWork ;
@@ -2379,7 +2379,7 @@ dcat:byteSize rdf:type owl:DatatypeProperty ;
               dcterms:issued "2014-01-16"^^xsd:date ;
               pav:derivedFrom <https://w3id.org/mod/1.0> ;
               pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
-              rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+              rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
               rdfs:label "byte size"@en ,
                          "taille en octets"@fr ;
               skos:scopeNote "The size in bytes can be approximated when the precise size is not known. The literal value of dcat:byteSize should by typed as xsd:decimal."@en ;
@@ -2397,7 +2397,7 @@ dcat:keyword rdf:type owl:DatatypeProperty ;
              dcterms:issued "2014-01-16"^^xsd:date ;
              pav:derivedFrom <https://w3id.org/mod/1.0> ;
              pav:importedOn "2015-08-05T00:00:00"^^xsd:dateTime ;
-             rdfs:isDefinedBy <http://www.w3.org/TR/vocab-dcat/> ;
+             rdfs:isDefinedBy <http://www.w3.org/ns/dcat> ;
              rdfs:label "keyword"@en ,
                         "motclé"@fr ;
              prov:wasInfluencedBy fair:F2 ,
@@ -3571,8 +3571,8 @@ mod:Thesaurus rdf:type owl:Class ;
 idot: rdf:type owl:NamedIndividual .
 
 
-###  http://kannel.open.ac.uk/ontology#
-door: rdf:type owl:NamedIndividual .
+###  http://kannel.open.ac.uk/ontology
+<http://kannel.open.ac.uk/ontology> rdf:type owl:NamedIndividual .
 
 
 ###  http://omv.ontoware.org/2005/05/ontology
@@ -3601,10 +3601,6 @@ vann: rdf:type owl:NamedIndividual .
 
 ###  http://purl.org/vocommons/voaf
 <http://purl.org/vocommons/voaf> rdf:type owl:NamedIndividual .
-
-
-###  http://purl.org/vocommons/voaf#
-voaf: rdf:type owl:NamedIndividual .
 
 
 ###  http://usefulinc.com/ns/doap#
@@ -3659,10 +3655,6 @@ doap: rdf:type owl:NamedIndividual .
 
 ###  http://www.w3.org/ns/dcat
 <http://www.w3.org/ns/dcat> rdf:type owl:NamedIndividual .
-
-
-###  http://www.w3.org/ns/dcat#
-dcat: rdf:type owl:NamedIndividual .
 
 
 ###  http://www.w3.org/ns/prov-o#
@@ -4133,7 +4125,7 @@ owl:imports rdfs:domain owl:Ontology ;
             dcterms:issued "2004-02-10"^^xsd:date ;
             pav:derivedFrom <https://w3id.org/mod/1.2> ;
             pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-            rdfs:isDefinedBy owl: ;
+            rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
             rdfs:label "importe"@fr ,
                        "imports"@en ;
             prov:wasInfluencedBy fair:I2 ,
@@ -4149,7 +4141,7 @@ owl:versionIRI rdfs:domain owl:Ontology ;
                dcterms:issued "2004-02-10"^^xsd:date ;
                pav:derivedFrom <https://w3id.org/mod/1.2> ;
                pav:importedOn "2017-07-06T00:00:00"^^xsd:dateTime ;
-               rdfs:isDefinedBy owl: ;
+               rdfs:isDefinedBy <http://www.w3.org/2002/07/owl> ;
                rdfs:label "IRI de la version"@fr ,
                           "version IRI"@en ;
                prov:wasInfluencedBy fair:F1 ,
