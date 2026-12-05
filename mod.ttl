@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "411705"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "567762"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -300,6 +300,25 @@ mod:RepresentationLanguage
             #OTHER STATEMENTS
                     rdfs:comment            "Enumeration of the values allowed for mod:hasRepresentationLanguage, taken from the OMV class omv:OntologyLanguage, completed with the ontology languages used by OntoPortal (SKOS, OBO, UMLS) and TDv5."@en ;
                     rdfs:seeAlso            omv:OntologyLanguage .
+
+
+###  https://w3id.org/mod#SemanticArtefactCatalogType
+mod:SemanticArtefactCatalogType
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "Repository"
+                                                          "Library"
+                                                          "Listing"
+                                                          "Search service"
+                                                        )
+                                            ] ;
+                    rdfs:label              "semantic artefact catalogue type"@en ,
+                                            "type de catalogue d'artefacts sémantiques"@fr ,
+                                            "tipo de catálogo de artefactos semánticos"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the types of semantic artefact catalogues, following the FAIR-IMPACT review of semantic artefact catalogues: Repository (hosts the artefacts and offers services on them), Library (curated collection of artefacts with their documentation, files hosted elsewhere), Listing (simple list of artefacts with links), Search service (search across artefacts hosted elsewhere)."@en .
 
 
 ###  https://w3id.org/mod#Status
@@ -1072,7 +1091,8 @@ dcterms:type        rdf:type                owl:AnnotationProperty ;
                                             "type générique"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
-                    dcam:rangeIncludes      mod:SemanticArtefactType ;
+                    dcam:rangeIncludes      mod:SemanticArtefactCatalogType ,
+                                            mod:SemanticArtefactType ;
                     dcterms:description     "DCTERMS: The nature or genre of the resource. Recommended practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [[DCMI-TYPE](http://dublincore.org/documents/dcmi-type-vocabulary/)]. To describe the file format, physical medium, or dimensions of the resource, use the property Format. OMV: The nature of the content of the ontology. SCHEMA: An additional type for the item, typically used for adding more specific types from external vocabularies in microdata syntax."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2008-01-14"^^xsd:date ;
@@ -5902,6 +5922,133 @@ fair:R1.3 rdf:type owl:NamedIndividual ,
           rdfs:label "FAIR principle: R1.3"@en .
 
 
+###  https://w3id.org/mod#ACDH-Vocabularies
+mod:ACDH-Vocabularies rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:description "In many areas of scholarly work, controlled vocabularies (gazetteers, thesauri, etc.) play a crucial role as a stable reference for resources and for ensuring interoperability between disparate projects and their data. The ACDH-CH provides services and tools that allow for collaborative creation, maintenance and publication of vocabularies and taxonomies of any kind"@en ;
+                      dcterms:publisher """ACDH-CH
+Austrian Centre for Digital Humanities
+and Cultural Heritage
+Austrian Academy of Sciences""" ;
+                      dcterms:source <https://vocabs.acdh.oeaw.ac.at/en/about> ;
+                      dcterms:subject "General"@en ;
+                      dcterms:type "Repository" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "ACDH Vocabularies"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:hasEmail <mailto:acdh-ch@oeaw.ac.at>
+                                        ] ;
+                      foaf:homepage <https://vocabs.acdh.oeaw.ac.at/en/> ;
+                      mod:catalogueTechnology mod:Skosmos ;
+                      mod:status "production" .
+
+
+###  https://w3id.org/mod#AERIS-Vocabularies
+mod:AERIS-Vocabularies rdf:type owl:NamedIndividual ,
+                                mod:SemanticArtefactCatalog ;
+                       dcterms:description "The AERIS atmosphere Data and Services Centre federates national data management activities and atmospheric science expertise."@en ;
+                       dcterms:publisher "AERIS" ;
+                       dcterms:source <https://www.aeris-data.fr/en/welcome-2/> ;
+                       dcterms:subject "Earth science"@en ;
+                       dcterms:type "Repository" ;
+                       rdfs:isDefinedBy <https://w3id.org/mod> ;
+                       rdfs:label "AERIS Vocabularies"@en ;
+                       dcat:contactPoint [ rdf:type vcard:Kind ;
+                                           vcard:fn "Guillaume Brissebat"
+                                         ] ;
+                       foaf:homepage <https://skosmos.aeris-data.fr/en/> ;
+                       mod:catalogueTechnology mod:Skosmos ;
+                       mod:status "production" .
+
+
+###  https://w3id.org/mod#AIOTI
+mod:AIOTI rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalog ;
+          dcterms:description "AIOTI is the multi-stakeholder platform for stimulating IoT Innovation in Europe, bringing together small and large companies, start-ups and scale-ups, academia, policy makers and end-users and representatives of society in an end-to-end approach"@en ;
+          dcterms:publisher "Alliance for IoT and Edge Computing Innovation (AIOTI)" ;
+          dcterms:source <https://aioti.eu/wp-content/uploads/2022/02/AIOTI-Ontology-Landscape-Report-R1-Published-1.0.1.pdf> ;
+          dcterms:subject "Engineer"@en ;
+          dcterms:type "Library" ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "AIOTI"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:fn "Damir Filipovic"
+                            ] ;
+          foaf:homepage <https://aiotieu.github.io/ontologylandscape/> ;
+          mod:status "production" .
+
+
+###  https://w3id.org/mod#ANS-SMT
+mod:ANS-SMT rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "The Multi-Terminological Server (SMT) of the ANS (National Digital Heath Agency) is a system used for the management and dissemination of standardized terminologies in different medical fields."@en ;
+            dcterms:publisher "Agence du Numérique en Santé" ;
+            dcterms:subject "Medecine and health"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "ANS SMT"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Thierry Dart"
+                              ] ;
+            foaf:homepage <https://smt.esante.gouv.fr/> ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#AberOWL
+mod:AberOWL rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "AberOWL is a framework for ontology-based access to biological data. It consists of a repository of bio-ontologies, a set of webservices which provide access to OWL(-EL) reasoning over the ontologies, and several frontends which utilise the ontology repository and reasoning services to provide access to specific biological datasets."@en ;
+            dcterms:publisher "King Abdullah University of Science and Technology" ;
+            dcterms:source <http://aber-owl.net/about/> ;
+            dcterms:subject "Biology"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "AberOWL"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Robert Hoehndorf"
+                              ] ;
+            foaf:homepage <http://aber-owl.net/#/> ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#AgroPortal
+mod:AgroPortal rdf:type owl:NamedIndividual ,
+                        mod:SemanticArtefactCatalog ;
+               dcterms:description "A vocabulary and ontology repository for agronomy and related domains"@en ;
+               dcterms:publisher "U. Montpellier (LIRMM) and INRAE (MISTEA)" ;
+               dcterms:source <https://ontoportal.org> ;
+               dcterms:subject "Agricultural science"@en ;
+               dcterms:type "Repository" ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "AgroPortal"@en ;
+               dcat:contactPoint [ rdf:type vcard:Kind ;
+                                   vcard:fn "Clement Jonquet"
+                                 ] ,
+                                 [ rdf:type vcard:Kind ;
+                                   vcard:hasEmail <mailto:agroportal-support@lirmm.fr>
+                                 ] ;
+               foaf:homepage <https://agroportal.eu/> ;
+               mod:catalogueTechnology mod:OntoPortal ;
+               mod:status "production" .
+
+
+###  https://w3id.org/mod#American-Society-for-Indexing
+mod:American-Society-for-Indexing rdf:type owl:NamedIndividual ,
+                                           mod:SemanticArtefactCatalog ;
+                                  dcterms:description "There are many thesauri, authority files, and other controlled vocabularies available through the Internet. Below is a list of those that visitors to our site have found most useful."@en ;
+                                  dcterms:publisher "American Society for Indexing" ;
+                                  dcterms:source <https://www.asindexing.org/about-indexing/thesauri/online-thesauri-and-authority-files/> ;
+                                  dcterms:subject "General"@en ;
+                                  dcterms:type "Listing" ;
+                                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                  rdfs:label "American Society for Indexing"@en ;
+                                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                      vcard:hasEmail <mailto:webmaster@asindexing.org>
+                                                    ] ;
+                                  foaf:homepage <https://www.asindexing.org/about-indexing/thesauri/online-thesauri-and-authority-files/> ;
+                                  mod:status "production" .
+
+
 ###  https://w3id.org/mod#AnnotationTask
 mod:AnnotationTask rdf:type owl:NamedIndividual ,
                             mod:SemanticArtefactTask ;
@@ -5922,6 +6069,191 @@ mod:ApplicationOntology rdf:type owl:NamedIndividual ,
                                    "Ontologie d'application"@fr ,
                                    "Ontología de aplicación"@es ;
                         skos:definition "OMV: describes some domain in an application-dependent manner"@en .
+
+
+###  https://w3id.org/mod#Australian-Education-Vocabularies
+mod:Australian-Education-Vocabularies rdf:type owl:NamedIndividual ,
+                                               mod:SemanticArtefactCatalog ;
+                                      dcterms:description "Education Services Australia publishes Australian Education Vocabularies on behalf of education agencies and authorities. Controlled vocabularies are used across the education sector to promote discoverability and consistent methods of describing and retrieving resources."@en ;
+                                      dcterms:publisher "Education Services Australia" ;
+                                      dcterms:source <https://vocabulary.curriculum.edu.au/> ;
+                                      dcterms:subject "Education"@en ;
+                                      dcterms:type "Listing" ;
+                                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                      rdfs:label "Australian Education Vocabularies"@en ;
+                                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                          vcard:hasEmail <mailto:enquiries@esa.edu.au>
+                                                        ] ;
+                                      foaf:homepage <https://vocabulary.curriculum.edu.au/> ;
+                                      mod:status "production" .
+
+
+###  https://w3id.org/mod#Austrian-e-Health-Terminology-Browser
+mod:Austrian-e-Health-Terminology-Browser rdf:type owl:NamedIndividual ,
+                                                   mod:SemanticArtefactCatalog ;
+                                          dcterms:description "The Austrian e-Health Terminology Browser is the first point of contact for terminologies in Austria. It provides all necessary code systems, value sets, and concept maps that can be used across the entire Austrian e-Health landscape. This enables IT systems to use the same terminologies over the same period to exchange information."@en ;
+                                          dcterms:publisher "ELGA" ;
+                                          dcterms:source <https://termgit.elga.gv.at/index.html> ;
+                                          dcterms:subject "Medecine and health"@en ;
+                                          dcterms:type "Library" ;
+                                          rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                          rdfs:label "Austrian e-Health Terminology Browser"@en ;
+                                          dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                              vcard:hasEmail <mailto:info@elga-serviceline.at>
+                                                            ] ;
+                                          foaf:homepage <https://termgit.elga.gv.at/index.html> ;
+                                          mod:status "production" .
+
+
+###  https://w3id.org/mod#BARTOC-Registry
+mod:BARTOC-Registry rdf:type owl:NamedIndividual ,
+                             mod:SemanticArtefactCatalog ;
+                    dcterms:description "The Basic Register of Thesauri, Ontologies & Classifications (BARTOC) is a database of Knowledge Organization Systems and KOS related registries"@en ;
+                    dcterms:publisher "GBV / VZG" ;
+                    dcterms:source <https://bartoc.org/about> ;
+                    dcterms:subject "General"@en ;
+                    dcterms:type "Library" ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "BARTOC Registry"@en ;
+                    dcat:contactPoint [ rdf:type vcard:Kind ;
+                                        vcard:fn "Jakob Voss"
+                                      ] ;
+                    foaf:homepage <https://bartoc.org/> ;
+                    mod:status "production" .
+
+
+###  https://w3id.org/mod#BARTOC-Skosmos
+mod:BARTOC-Skosmos rdf:type owl:NamedIndividual ,
+                            mod:SemanticArtefactCatalog ;
+                   dcterms:description "BARTOC Skosmos is a terminology service for all kinds of vocabularies. It complements the terminology registry BARTOC.org and other other terminology registries, repositories, and services."@en ;
+                   dcterms:publisher "GBV / VZG" ;
+                   dcterms:source <https://skosmos.bartoc.org/en/about> ;
+                   dcterms:subject "General"@en ;
+                   dcterms:type "Repository" ;
+                   rdfs:isDefinedBy <https://w3id.org/mod> ;
+                   rdfs:label "BARTOC Skosmos"@en ;
+                   dcat:contactPoint [ rdf:type vcard:Kind ;
+                                       vcard:fn "Andreas Ledl"
+                                     ] ,
+                                     [ rdf:type vcard:Kind ;
+                                       vcard:fn "Jonas Waeber"
+                                     ] ;
+                   foaf:homepage <https://skosmos.bartoc.org/en/> ;
+                   mod:catalogueTechnology mod:Skosmos ;
+                   mod:status "beta" .
+
+
+###  https://w3id.org/mod#BiodivPortal
+mod:BiodivPortal rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalog ;
+                 dcterms:description "A semantic artefact repository for biodiversity done by NFDI4Biodiv and GFBio."@en ;
+                 dcterms:publisher "NFDI4Biodiversity" ;
+                 dcterms:source <https://ontoportal.org> ;
+                 dcterms:subject "Ecology"@en ;
+                 dcterms:type "Repository" ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "BiodivPortal"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:fn "Naouel Karam"
+                                   ] ;
+                 foaf:homepage <https://biodivportal.gfbio.org/> ;
+                 mod:catalogueTechnology mod:OntoPortal ;
+                 mod:status "production" .
+
+
+###  https://w3id.org/mod#CBS-vocabularies
+mod:CBS-vocabularies rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:description "Vocabularies and classifications of Statistics Netherlands. (CBS). The mission of Statistics Netherlands (CBS) is to publish reliable and consistent statisticalInformation, that responds to society's demands in this respect."@en ;
+                     dcterms:publisher "Statistics Netherlands (CBS)" ;
+                     dcterms:source <https://vocabs.cbs.nl/en/about> ,
+                                    <https://www.cbs.nl/en-gb/about-us> ;
+                     dcterms:subject "General"@en ;
+                     dcterms:type "Repository" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "CBS vocabularies"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:fn "Henk Laloli"
+                                       ] ;
+                     foaf:homepage <https://vocabs.cbs.nl/en/> ;
+                     mod:catalogueTechnology mod:Skosmos ;
+                     mod:status "production" .
+
+
+###  https://w3id.org/mod#CESSDA-Vocabulary-Service
+mod:CESSDA-Vocabulary-Service rdf:type owl:NamedIndividual ,
+                                       mod:SemanticArtefactCatalog ;
+                              dcterms:description "The CESSDA Vocabulary Service enables users to discover, browse, and download controlled vocabularies in a variety of languages. Downloading is possible in SKOS, HTML and PDF formats, in the languages selected. The service also contains an Editor, where authorised users create, manage and translate the vocabularies. Access rights to the Editor are granted by the user management team. The tool can also be used for in-house vocabularies of other agencies."@en ;
+                              dcterms:publisher "CESSDA ERIC" ;
+                              dcterms:source <https://www.cessda.eu/Tools/Vocabulary-Service> ;
+                              dcterms:subject "Social science and humanity"@en ;
+                              dcterms:type "Library" ;
+                              rdfs:isDefinedBy <https://w3id.org/mod> ;
+                              rdfs:label "CESSDA Vocabulary Service"@en ;
+                              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                  vcard:hasEmail <mailto:cessda@cessda.eu>
+                                                ] ;
+                              foaf:homepage <https://vocabularies.cessda.eu/> ;
+                              mod:status "production" .
+
+
+###  https://w3id.org/mod#CHPortal
+mod:CHPortal rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalog ;
+             dcterms:description "(not yet available)"@en ;
+             dcterms:publisher "Univ. Tours / ECHOES project" ;
+             dcterms:subject "Ethnic and cultural"@en ;
+             dcterms:type "Repository" ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "CHPortal"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:fn "Louise Parkin"
+                               ] ,
+                               [ rdf:type vcard:Kind ;
+                                 vcard:fn "Beatrice Markhoff"
+                               ] ;
+             mod:catalogueTechnology mod:OntoPortal ;
+             mod:status "production" .
+
+
+###  https://w3id.org/mod#CLAVAS
+mod:CLAVAS rdf:type owl:NamedIndividual ,
+                    mod:SemanticArtefactCatalog ;
+           dcterms:description """The CLARIN Vocabulary and Alignment Service (CLAVAS) project started as an attempt to address problems that occurred with the use of the CLARIN ISOcat repository to deal with vocabularies used for value ranges in CMDI metadata elements and attributes. CLAVAS objectives were easier maintenance of vocabularies and new ways to exploit these vocabularies in end user tools; the underlying aims were the improvement of metadata quality and the reduction of concept proliferation in the ISOcat repository.
+Note: CLAVAS seems to have used OpenSKOS too in the past: https://dev.clarin.nl/node/4223.html"""@en ;
+           dcterms:publisher "CLARIN" ;
+           dcterms:source <https://www.ubiquitypress.com/site/chapters/e/10.5334/bbi.5/> ;
+           dcterms:subject "Linguistic"@en ;
+           dcterms:type "Repository" ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "CLAVAS"@en ;
+           dcat:contactPoint [ rdf:type vcard:Kind ;
+                               vcard:hasEmail <mailto:helpdesk@clarin.nl>
+                             ] ,
+                             [ rdf:type vcard:Kind ;
+                               vcard:fn "Hennie Brugman"
+                             ] ;
+           foaf:homepage <https://vocabularies.clarin.eu/clavas/> ;
+           mod:catalogueTechnology mod:Skosmos ;
+           mod:status "production" .
+
+
+###  https://w3id.org/mod#Caliper
+mod:Caliper rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "Caliper is an Open Linked Data platform developed by the Food and Agriculture Organization of the United Nations (FAO) for the dissemination of statistical classifications. Caliper exploits well established web-based, open source technologies to make statistical classifications accessible and understandable by the statistical community and the wider public."@en ;
+            dcterms:publisher "FAO" ;
+            dcterms:source <https://www.fao.org/statistics/caliper/en> ;
+            dcterms:subject "Agricultural science"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Caliper"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Caterina Caracciolo"
+                              ] ;
+            foaf:homepage <https://stats.fao.org/caliper/browse/showvoc> ;
+            mod:catalogueTechnology mod:ShowVoc ;
+            mod:status "beta" .
 
 
 ###  https://w3id.org/mod#Centree
@@ -5947,6 +6279,23 @@ mod:Chowlk rdf:type owl:NamedIndividual ,
            foaf:homepage <https://chowlk.linkeddata.es/> .
 
 
+###  https://w3id.org/mod#Coli-conc-KOS-Registry
+mod:Coli-conc-KOS-Registry rdf:type owl:NamedIndividual ,
+                                    mod:SemanticArtefactCatalog ;
+                           dcterms:description "This list contains a collection of knowledge organization systems relevant to project coli-conc. It is a subset of BARTOC (see the list there). Please use Cocodato browse within the systems!"@en ;
+                           dcterms:publisher "Project of Verbundzentrale des GBV (VZG) and funded by German Research Foundation (DFG)" ;
+                           dcterms:source <https://coli-conc.gbv.de/terminologies/> ;
+                           dcterms:subject "General"@en ;
+                           dcterms:type "Listing" ;
+                           rdfs:isDefinedBy <https://w3id.org/mod> ;
+                           rdfs:label "Coli-conc KOS Registry"@en ;
+                           dcat:contactPoint [ rdf:type vcard:Kind ;
+                                               vcard:hasEmail <mailto:coli-conc@gbv.de>
+                                             ] ;
+                           foaf:homepage <https://coli-conc.gbv.de/terminologies/> ;
+                           mod:status "production" .
+
+
 ###  https://w3id.org/mod#ConfigurationTask
 mod:ConfigurationTask rdf:type owl:NamedIndividual ,
                                mod:SemanticArtefactTask ;
@@ -5956,6 +6305,23 @@ mod:ConfigurationTask rdf:type owl:NamedIndividual ,
                                  "Tâche de configuration"@fr ,
                                  "Tarea de configuración"@es ;
                       skos:definition "OMV: the ontology is designed to provide a controlled and unambiguous means to represent valid configuration profiles in application systems. As the aim of the ontology is to support the operationalization of particular system-related processes; this task is performed automatically in that the ontology is processed in an automatic manner by means of reasoners or APIs."@en .
+
+
+###  https://w3id.org/mod#Controlled-Vocabularies
+mod:Controlled-Vocabularies rdf:type owl:NamedIndividual ,
+                                     mod:SemanticArtefactCatalog ;
+                            dcterms:description "David Riecks founded ControlledVocabulary.com as a resource to help others learn how best to build controlled vocabulary lists, thesauri, and keyword hierarchies for describing images and increase success in finding them in digital asset management (DAM) systems."@en ;
+                            dcterms:publisher "ControlledVocabulary.com" ;
+                            dcterms:source <https://www.controlledvocabulary.com/aboutus.html> ;
+                            dcterms:subject "General"@en ;
+                            dcterms:type "Listing" ;
+                            rdfs:isDefinedBy <https://w3id.org/mod> ;
+                            rdfs:label "Controlled Vocabularies"@en ;
+                            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                vcard:fn "David Riecks"
+                                              ] ;
+                            foaf:homepage <https://www.controlledvocabulary.com/examples.html> ;
+                            mod:status "production" .
 
 
 ###  https://w3id.org/mod#CoreOntology
@@ -5969,6 +6335,92 @@ mod:CoreOntology rdf:type owl:NamedIndividual ,
                  skos:definition "OMV: describes the most important concepts in a specific domain"@en .
 
 
+###  https://w3id.org/mod#Crop-Ontology
+mod:Crop-Ontology rdf:type owl:NamedIndividual ,
+                           mod:SemanticArtefactCatalog ;
+                  dcterms:description "The Crop Ontology web application (www.cropontology.org) publishes online sets of ontologies and dictionaries required for describing crop germplasm, traits and evaluation trials. It contains many crop-specific phenotype and trait ontologies, in addition to ontologies related to the crop germplasm domain. Besides its role as a repository, the Crop Ontology web application offers community-oriented features such as an CSV template (TDv5) for trait submission, and addition and filtering of new terms."@en ;
+                  dcterms:publisher "CGIAR" ;
+                  dcterms:source <https://doi.org/10.1016/j.compag.2017.10.012> ;
+                  dcterms:subject "Agricultural science"@en ;
+                  dcterms:type "Repository" ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "Crop Ontology"@en ;
+                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                      vcard:fn "Elizabeth Arnaud"
+                                    ] ,
+                                    [ rdf:type vcard:Kind ;
+                                      vcard:fn "Marie-Angélique Laporte"
+                                    ] ;
+                  foaf:homepage <https://cropontology.org> ;
+                  mod:status "production" .
+
+
+###  https://w3id.org/mod#DANTE
+mod:DANTE rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalog ;
+          dcterms:description "DANTE (Datendrehscheibe für Normdaten und Terminologien) is a vocabulary server hosted by VZG based on easyDB. Its vocabularies are mainly from museums and related organizations"@en ;
+          dcterms:publisher "Project of Verbundzentrale des GBV (VZG)" ;
+          dcterms:source <https://bartoc.org/en/node/19999> ;
+          dcterms:subject "General"@en ;
+          dcterms:type "Search service" ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "DANTE"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:hasEmail <mailto:dante-support@lists.gbv.de>
+                            ] ;
+          foaf:homepage <https://api.dante.gbv.de> ;
+          mod:status "production" .
+
+
+###  https://w3id.org/mod#DARIAH-Vocabs-Service
+mod:DARIAH-Vocabs-Service rdf:type owl:NamedIndividual ,
+                                   mod:SemanticArtefactCatalog ;
+                          dcterms:description "The ACDH-CH provides services and tools that allow for collaborative creation, maintenance and publication of vocabularies and taxonomies of any kind. Vocabs browse service is based on the open-source software Skosmos, which uses SKOS as the underlying data model. Skosmos offers browsing of vocabularies with structured concept displays and visualisation of concept hierarchies. Vocabularies can be searched with a search interface or by consulting an alphabetical or thematic index. Vocabularies can be accessed via a REST-API, to allow for Linked Data."@en ;
+                          dcterms:publisher "Austrian Centre for Digital Humanities and Cultural Heritage Austrian Academy of Sciences (ACDH-CH)" ;
+                          dcterms:source <https://vocabs.dariah.eu/en/> ;
+                          dcterms:subject "Social science and humanity"@en ;
+                          dcterms:type "Repository" ;
+                          rdfs:isDefinedBy <https://w3id.org/mod> ;
+                          rdfs:label "DARIAH Vocabs Service"@en ;
+                          dcat:contactPoint [ rdf:type vcard:Kind ;
+                                              vcard:hasEmail <mailto:acdh-ch@oeaw.ac.at>
+                                            ] ;
+                          foaf:homepage <https://vocabs.dariah.eu/en/> ;
+                          mod:catalogueTechnology mod:Skosmos ;
+                          mod:status "production" .
+
+
+###  https://w3id.org/mod#DBpedia-Archivo
+mod:DBpedia-Archivo rdf:type owl:NamedIndividual ,
+                             mod:SemanticArtefactCatalog ;
+                    dcterms:description "DBpedia Archivo is an online interface and augmented archive for all kinds of vocabularies. It automatically crawls for new ontologies, updates the already enlisted ontologies regularly and performs some useful tests to check the fitness of the vocabulary for the semantic web."@en ;
+                    dcterms:publisher "LOD-GEOSS Project and PLASS Project" ;
+                    dcterms:source <https://archivo.dbpedia.org/about> ;
+                    dcterms:subject "General"@en ;
+                    dcterms:type "Library" ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "DBpedia Archivo"@en ;
+                    foaf:homepage <https://archivo.dbpedia.org/list> ;
+                    mod:status "production" .
+
+
+###  https://w3id.org/mod#DCC
+mod:DCC rdf:type owl:NamedIndividual ,
+                 mod:SemanticArtefactCatalog ;
+        dcterms:description "DCC Disciplinary Metadata Catalogue, provides links to Information about these disciplinary metadata standards, including profiles, tools to implement the standards, and use cases of data repositories currently implementing them"@en ;
+        dcterms:publisher "Digital Curation Centre, University of Edinburgh" ;
+        dcterms:source <https://www.dcc.ac.uk/guidance/standards/metadata> ;
+        dcterms:subject "General"@en ;
+        dcterms:type "Listing" ;
+        rdfs:isDefinedBy <https://w3id.org/mod> ;
+        rdfs:label "DCC"@en ;
+        dcat:contactPoint [ rdf:type vcard:Kind ;
+                            vcard:fn "Liz Bedford"
+                          ] ;
+        foaf:homepage <https://www.dcc.ac.uk/guidance/standards/metadata> ;
+        mod:status "production" .
+
+
 ###  https://w3id.org/mod#DILIGENT
 mod:DILIGENT rdf:type owl:NamedIndividual ,
                       mod:EngineeringMethodology ;
@@ -5976,6 +6428,42 @@ mod:DILIGENT rdf:type owl:NamedIndividual ,
              dcterms:source <https://doi.org/10.1007/978-3-540-92673-3_7> ;
              rdfs:isDefinedBy <https://w3id.org/mod> ;
              rdfs:label "DILIGENT"@en .
+
+
+###  https://w3id.org/mod#DIMDI
+mod:DIMDI rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalog ;
+          dcterms:description "BfArM publishes official medical classifications (...) provides other classifications for the healthcare system. These are required, for example, for epidemiological purposes, as a basis for the remuneration systems in hospitals and medical practices (aG-DRG, EBM) and generally for documentation and electronic data exchange in medicine. In classifications, unlike terminologies, similar circumstances are combined into groups"@en ;
+          dcterms:publisher "Federal Institute for Drugs and Medical Devices, on behalf of the Federal Ministry of Health of Germany" ;
+          dcterms:source <https://www.bfarm.de/EN/Code-systems/Classifications/_node.html> ;
+          dcterms:subject "Medecine and health"@en ;
+          dcterms:type "Listing" ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "DIMDI"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:hasEmail <mailto:klassi@bfarm.de>
+                            ] ;
+          foaf:homepage <https://www.dimdi.de/dynamic/en/classifications/index.html> ;
+          mod:status "production" .
+
+
+###  https://w3id.org/mod#DatCatInfo
+mod:DatCatInfo rdf:type owl:NamedIndividual ,
+                        mod:SemanticArtefactCatalog ;
+               dcterms:description "DatCatInfo is the Data Category Repository (DCR) that replaces the former ISOcat. It was developed according to the ISO 12620:2019 series of standards. DatCatInfo is maintained by LTAC Global / TerminOrgs, an ISO TC37 liaison, in the TermWeb database management software. The software and hosting services are graciously provided free of charge by Interverbum Tech.As of 2017-09-08, DatCatInfo and its maintenance are transferred to the Language Terminology/Translation and Acquisition Consortium (LTAC) and its affiliate Terminology for Large Organizations (TerminOrgs)."@en ;
+               dcterms:publisher "https://datcatinfo.net/" ;
+               dcterms:source <https://datcatinfo.net/> ;
+               dcterms:subject "General"@en ;
+               dcterms:type "Repository" ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "DatCatInfo"@en ;
+               dcat:contactPoint [ rdf:type vcard:Kind ;
+                                   vcard:fn "Kara Warburton" ;
+                                   vcard:hasEmail <mailto:termologic@gmail.com>
+                                 ] ;
+               foaf:homepage <https://datcatinfo.net/> ;
+               mod:catalogueTechnology mod:Termweb ;
+               mod:status "production" .
 
 
 ###  https://w3id.org/mod#DataHarmonyTaxonomySuite
@@ -5987,6 +6475,21 @@ mod:DataHarmonyTaxonomySuite rdf:type owl:NamedIndividual ,
                              rdfs:isDefinedBy <https://w3id.org/mod> ;
                              rdfs:label "Data Harmony Taxonomy Suite"@en ;
                              foaf:homepage <https://www.accessinn.com/data-harmony-products/> .
+
+
+###  https://w3id.org/mod#Datu
+mod:Datu rdf:type owl:NamedIndividual ,
+                  mod:SemanticArtefactCatalog ;
+         dcterms:description "Datu est une plateforme qui accueille les thésaurus de l'EHESS : des vocabulaires contrôlés, comprenant des concepts relatifs à des champs particuliers des sciences sociales."@en ;
+         dcterms:publisher "EHESS" ;
+         dcterms:source <https://datu.ehess.fr/fr/> ;
+         dcterms:subject "Social science and humanity"@en ;
+         dcterms:type "Repository" ;
+         rdfs:isDefinedBy <https://w3id.org/mod> ;
+         rdfs:label "Datu"@en ;
+         foaf:homepage <https://datu.ehess.fr/fr/> ;
+         mod:catalogueTechnology mod:Skosmos ;
+         mod:status "production" .
 
 
 ###  https://w3id.org/mod#DescriptionLogics
@@ -6008,6 +6511,133 @@ mod:DomainOntology rdf:type owl:NamedIndividual ,
                               "Ontologie de domaine"@fr ,
                               "Ontología de dominio"@es ;
                    skos:definition "OMV: describes some domain of the world"@en .
+
+
+###  https://w3id.org/mod#E-RIHS-OpenTheso
+mod:E-RIHS-OpenTheso rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:description "It is a multilingual thesaurus manager, developed by the Technological Platform WST (Semantic Web & Thesauri) located at MOM in partnership with the GDS-FRANTIQ"@en ;
+                     dcterms:publisher "E-RIHS / CNRS" ;
+                     dcterms:source <https://vocab.e-rihs.io/> ;
+                     dcterms:subject "Ethnic and cultural"@en ;
+                     dcterms:type "Repository" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "E-RIHS OpenTheso"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:fn "Anai Guillem"
+                                       ] ;
+                     foaf:homepage <https://vocab.e-rihs.io/> ;
+                     mod:catalogueTechnology mod:OpenTheso ;
+                     mod:status "production" .
+
+
+###  https://w3id.org/mod#EBI-OLS
+mod:EBI-OLS rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "The Ontology Lookup Service (OLS) is a repository for biomedical ontologies that aims to provide a single point of access to the latest ontology versions."@en ;
+            dcterms:publisher "EMBL-EBI" ;
+            dcterms:source <https://www.ebi.ac.uk/ols4> ;
+            dcterms:subject "Biology"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "EBI OLS"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Henriette Harmse"
+                              ] ;
+            foaf:homepage <https://www.ebi.ac.uk/ols/> ;
+            mod:catalogueTechnology mod:OLS ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#EPA-Terminology-Services
+mod:EPA-Terminology-Services rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalog ;
+                             dcterms:description "The mission of EPA is to protect human health and the environment (...). EPA’s Terminology Services is a suite of tools and services intended to address issues related to Information management. Terminology Services consists of: 1) A repository of environmental terms, their relationships, definitions, and other relevant Information (e.g., synonyms). 2) A tool for the creation and management of vocabulary resources (e.g., glossaries, taxonomies, acronym lists); 3)Wiki-based platform for collaborative vocabulary development"@en ;
+                             dcterms:publisher "United States Environmental Protection Agency" ;
+                             dcterms:source <https://iaspub.epa.gov/sor_internet/registry/termreg/searchandretrieve/home.do> ,
+                                            <https://www.epa.gov/aboutepa/our-mission-and-what-we-do> ;
+                             dcterms:subject "Environmental science"@en ;
+                             dcterms:type "Library" ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "EPA Terminology Services"@en ;
+                             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                 vcard:fn "Data Standards Branch" ;
+                                                 vcard:hasEmail <mailto:ETSS_Admin@epa.gov>
+                                               ] ;
+                             foaf:homepage <https://iaspub.epa.gov/sor_internet/registry/termreg/searchandretrieve/glossariesandkeywordlists/search.do> ;
+                             mod:status "production" .
+
+
+###  https://w3id.org/mod#ESIP-COR
+mod:ESIP-COR rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalog ;
+             dcterms:description """Hosted by ESIP, the COR consists of a deployment of the MMI Ontology Registry and Repository (ORR) software. ORR documentation can be found at https://mmisw.org/orrdoc/.
+The COR is available for any member of ESIP or the public to test the creation and management of Earth science ontologies and vocabularies."""@en ;
+             dcterms:publisher "ESIP" ;
+             dcterms:source <http://cor.esipfed.org/> ;
+             dcterms:subject "Earth science"@en ;
+             dcterms:type "Repository" ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "ESIP COR"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:fn "John Graybeal"
+                               ] ;
+             foaf:homepage <http://cor.esipfed.org/> ;
+             mod:catalogueTechnology mod:ORR ;
+             mod:status "production" .
+
+
+###  https://w3id.org/mod#EU-Vocabularies
+mod:EU-Vocabularies rdf:type owl:NamedIndividual ,
+                             mod:SemanticArtefactCatalog ;
+                    dcterms:description "EU Vocabularies is the common dissemination portal for the EuroVoc and MDR data. It is a sub-site of the OP Portal. The EU Vocabularies site completes the corporate solution that the Publications Office provides to the EU institutions for the maintenance of their controlled vocabularies. EU Vocabularies gives an overview of all the services and products offered by the Publications Office in the field of general publications, and allow any staff member from an EU corporate body to introduce requests for services concerning the general publications published by the EU institutions and bodies."@en ;
+                    dcterms:publisher "European Union" ;
+                    dcterms:source <https://op.europa.eu/en/web/eu-vocabularies/help-eu-vocabularies> ;
+                    dcterms:subject "General"@en ;
+                    dcterms:type "Repository" ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "EU Vocabularies"@en ;
+                    dcat:contactPoint [ rdf:type vcard:Kind ;
+                                        vcard:hasEmail <mailto:OP-EU-VOCABULARIES@publications.europa.eu>
+                                      ] ;
+                    foaf:homepage <https://op.europa.eu/en/web/eu-vocabularies> ;
+                    mod:status "production" .
+
+
+###  https://w3id.org/mod#EarthPortal
+mod:EarthPortal rdf:type owl:NamedIndividual ,
+                         mod:SemanticArtefactCatalog ;
+                dcterms:description "A semantic artefact repository dedicated to Earth sciences"@en ;
+                dcterms:publisher "CNRS, Data Terra" ;
+                dcterms:source <https://ontoportal.org> ;
+                dcterms:subject "Earth science"@en ;
+                dcterms:type "Repository" ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                rdfs:label "EarthPortal"@en ;
+                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                    vcard:fn "Christelle Pierkot"
+                                  ] ;
+                foaf:homepage <https://earthportal.eu/> ;
+                mod:catalogueTechnology mod:OntoPortal ;
+                mod:status "production" .
+
+
+###  https://w3id.org/mod#EcoPortal
+mod:EcoPortal rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalog ;
+              dcterms:description "The LifeWatch ERIC repository of semantic resources for ecology and related domains"@en ;
+              dcterms:publisher "LifeWatch ERIC" ;
+              dcterms:source <https://ontoportal.org> ;
+              dcterms:subject "Ecology"@en ;
+              dcterms:type "Repository" ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "EcoPortal"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:fn "Nicola Fiore"
+                                ] ;
+              foaf:homepage <https://ecoportal.lifewatch.eu/> ;
+              mod:catalogueTechnology mod:OntoPortal ;
+              mod:status "production" .
 
 
 ###  https://w3id.org/mod#Emacs
@@ -6037,6 +6667,26 @@ mod:FAIRsFAIR-Profile-RECOMMENDED rdf:type owl:NamedIndividual ,
                                   rdfs:label "FAIRsFAIR profile: RECOMMENDED"@en .
 
 
+###  https://w3id.org/mod#FAIRsharing
+mod:FAIRsharing rdf:type owl:NamedIndividual ,
+                         mod:SemanticArtefactCatalog ;
+                dcterms:description "A curated, informative and educational resource on data and metadata standards, inter-related to databases and data policies"@en ;
+                dcterms:publisher "University of Oxford" ;
+                dcterms:source <https://fairsharing.org/> ;
+                dcterms:subject "General"@en ;
+                dcterms:type "Library" ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                rdfs:label "FAIRsharing"@en ;
+                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                    vcard:fn "Allyson Lister"
+                                  ] ,
+                                  [ rdf:type vcard:Kind ;
+                                    vcard:fn "Susanna Sansone"
+                                  ] ;
+                foaf:homepage <https://fairsharing.org/> ;
+                mod:status "production" .
+
+
 ###  https://w3id.org/mod#FilteringTask
 mod:FilteringTask rdf:type owl:NamedIndividual ,
                            mod:SemanticArtefactTask ;
@@ -6046,6 +6696,38 @@ mod:FilteringTask rdf:type owl:NamedIndividual ,
                              "Tâche de filtrage"@fr ,
                              "Tarea de filtrado"@es ;
                   skos:definition "OMV: the task describes at a very general level how ontologies are applied to refine the solution space of a certain problem, such as information retrieval or personalization. The task is targeted at being performed semi-automatically or automatically."@en .
+
+
+###  https://w3id.org/mod#Finnish-Interoperability-platform-terminologies
+mod:Finnish-Interoperability-platform-terminologies rdf:type owl:NamedIndividual ,
+                                                             mod:SemanticArtefactCatalog ;
+                                                    dcterms:description "The interoperability platform maintained by the Digital and Population Data Services Agency provides tools for defining interoperable data content. The platform consists of the terminologies, codesets and data models needed for data flows and in other areas of Information management."@en ;
+                                                    dcterms:publisher "Digital and Population Data Services Agency" ;
+                                                    dcterms:source <https://sanastot.suomi.fi/en/site-Information> ;
+                                                    dcterms:subject "General"@en ;
+                                                    dcterms:type "Repository" ;
+                                                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                                    rdfs:label "Finnish Interoperability platform terminologies"@en ;
+                                                    dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                                        vcard:hasEmail <mailto:yhteentoimivuus@dvv.fi>
+                                                                      ] ;
+                                                    foaf:homepage <https://sanastot.suomi.fi/> ;
+                                                    mod:status "production" .
+
+
+###  https://w3id.org/mod#Finto
+mod:Finto rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalog ;
+          dcterms:description "Finto.fi is a centralized service for interoperable thesauri, ontologies and classification schemes for different subject areas."@en ;
+          dcterms:publisher "National Library of Finland" ;
+          dcterms:source <http://finto.fi/en/> ;
+          dcterms:subject "General"@en ;
+          dcterms:type "Repository" ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "Finto"@en ;
+          foaf:homepage <http://finto.fi/en/> ;
+          mod:catalogueTechnology mod:Skosmos ;
+          mod:status "production" .
 
 
 ###  https://w3id.org/mod#FirstOrderLogic
@@ -6077,6 +6759,214 @@ mod:Frames rdf:type owl:NamedIndividual ,
                       "Marcos"@es .
 
 
+###  https://w3id.org/mod#GBIF-Registry-of-schemas
+mod:GBIF-Registry-of-schemas rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalog ;
+                             dcterms:description "This site contains technical GBIF resources including XML schemas, Darwin Core Archive/IPT extensions and vocabularies"@en ;
+                             dcterms:publisher "GBIF" ;
+                             dcterms:source <https://rs.gbif.org> ;
+                             dcterms:subject "Ecology"@en ;
+                             dcterms:type "Listing" ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "GBIF Registry of schemas"@en ;
+                             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                 vcard:fn "Matt Blissett"
+                                               ] ;
+                             foaf:homepage <https://rs.gbif.org> ;
+                             mod:status "production" .
+
+
+###  https://w3id.org/mod#GBV-Formatdatenbank
+mod:GBV-Formatdatenbank rdf:type owl:NamedIndividual ,
+                                 mod:SemanticArtefactCatalog ;
+                        dcterms:description "The format database is provided by the Research and Development Department of the GBV's central network , headed by Jakob Voß. Further information on provider identification can be found in the imprint of the VZG website ."@en ;
+                        dcterms:publisher "GBV" ;
+                        dcterms:source <https://format.gbv.de/about> ;
+                        dcterms:subject "General"@en ;
+                        dcterms:type "Library" ;
+                        rdfs:isDefinedBy <https://w3id.org/mod> ;
+                        rdfs:label "GBV-Formatdatenbank"@en ;
+                        dcat:contactPoint [ rdf:type vcard:Kind ;
+                                            vcard:fn "Jakob Voß"
+                                          ] ;
+                        foaf:homepage <https://format.gbv.de/> ;
+                        mod:status "production" .
+
+
+###  https://w3id.org/mod#Getty-Vocabularies
+mod:Getty-Vocabularies rdf:type owl:NamedIndividual ,
+                                mod:SemanticArtefactCatalog ;
+                       dcterms:description "Getty Vocabularies are structured resources for the visual arts domain, including art, architecture, decorative arts, other cultural works, archival materials, visual surrogates, and art conservation. Compliant with international standards for structured and controlled vocabularies, they provide authoritative Information for catalogers, researchers, and data providers."@en ;
+                       dcterms:publisher "J. Paul Getty Trust" ;
+                       dcterms:source <https://www.getty.edu/research/tools/vocabularies/index.html> ;
+                       dcterms:subject "Ethnic and cultural"@en ;
+                       dcterms:type "Repository" ;
+                       rdfs:isDefinedBy <https://w3id.org/mod> ;
+                       rdfs:label "Getty Vocabularies"@en ;
+                       dcat:contactPoint [ rdf:type vcard:Kind ;
+                                           vcard:hasEmail <mailto:vocab@getty.edu>
+                                         ] ;
+                       foaf:homepage <https://www.getty.edu/research/tools/vocabularies/index.html> ;
+                       mod:status "production" .
+
+
+###  https://w3id.org/mod#Glossarissimo
+mod:Glossarissimo rdf:type owl:NamedIndividual ,
+                           mod:SemanticArtefactCatalog ;
+                  dcterms:description "Glossarissimo! (formerly known as Traduttore Cerca Aiuto) is a collection of monolingual & multilingual resources and terminology intended largely for translators and interpreters and updated regularly.In addition to a large number of glossaries, the Glossarissimo! blog collects online resources (videos and articles, for example), websites, and other translation- and interpreting-related materials that provide in-depth Information about specific subjects and which language professionals will find useful."@en ;
+                  dcterms:publisher "Glossarissimo" ;
+                  dcterms:source <https://glossarissimo.wordpress.com> ;
+                  dcterms:subject "General"@en ;
+                  dcterms:type "Listing" ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "Glossarissimo!"@en ;
+                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                      vcard:hasEmail <mailto:glossarissimo@gmail.com>
+                                    ] ;
+                  foaf:homepage <https://glossarissimo.wordpress.com> ;
+                  mod:status "production" .
+
+
+###  https://w3id.org/mod#HIVE-Vocabulary-Server
+mod:HIVE-Vocabulary-Server rdf:type owl:NamedIndividual ,
+                                    mod:SemanticArtefactCatalog ;
+                           dcterms:description "Helping Interdisciplinary Vocabulary Engineering (HIVE) is a linked data, automatic indexing application. HIVE dynamically integrates ontologies and expedites semantic tagging of data and other digital resources."@en ;
+                           dcterms:publisher "College of Computing & Informatics (CCI), Drexel University" ;
+                           dcterms:source <https://mrc.cci.drexel.edu/research/hive/> ;
+                           dcterms:subject "General"@en ;
+                           dcterms:type "Repository" ;
+                           rdfs:isDefinedBy <https://w3id.org/mod> ;
+                           rdfs:label "HIVE Vocabulary Server"@en ;
+                           dcat:contactPoint [ rdf:type vcard:Kind ;
+                                               vcard:hasEmail <mailto:mrc.metadata@drexel.edu>
+                                             ] ;
+                           foaf:homepage <https://hive2.cci.drexel.edu/index> ;
+                           mod:status "production" .
+
+
+###  https://w3id.org/mod#HMC-Information-Portal
+mod:HMC-Information-Portal rdf:type owl:NamedIndividual ,
+                                    mod:SemanticArtefactCatalog ;
+                           dcterms:description """The Information Portal maps metadata and FAIR practices across the Helmholtz Association and beyond.
+It allows you to monitor and evaluate these resources, as well as explore and contribute to the collection of results across the Helmholtz community. Thus, the Information Portal platform can be used as a basis for making decisions at different levels while integrating different stakeholders."""@en ;
+                           dcterms:publisher "HMC" ;
+                           dcterms:source <https://helmholtz-metadaten.de/en/information-portal> ;
+                           dcterms:subject "General"@en ;
+                           dcterms:type "Library" ;
+                           rdfs:isDefinedBy <https://w3id.org/mod> ;
+                           rdfs:label "HMC Information Portal"@en ;
+                           dcat:contactPoint [ rdf:type vcard:Kind ;
+                                               vcard:fn "HMC Help desk" ;
+                                               vcard:hasEmail <mailto:helpdesk@helmholtz-metadaten.de>
+                                             ] ;
+                           foaf:homepage <https://informationportal.helmholtz-metadaten.de/MappingItemList/terminology> ;
+                           mod:status "production" .
+
+
+###  https://w3id.org/mod#HSPortal
+mod:HSPortal rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalog ;
+             dcterms:description "(not yet available)"@en ;
+             dcterms:publisher "E-RIHS / CNRS" ;
+             dcterms:subject "Ethnic and cultural"@en ;
+             dcterms:type "Repository" ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "HSPortal"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:fn "Anai Guillem"
+                               ] ;
+             foaf:homepage <https://hsportal.espadon.net> ;
+             mod:catalogueTechnology mod:OntoPortal ;
+             mod:status "beta" .
+
+
+###  https://w3id.org/mod#HeTOP
+mod:HeTOP rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalog ;
+          dcterms:description "HeTOP (Health Terminology/Ontology Portal) includes key health terminologies and ontologies. It contains more than 3 million concepts available in several languages (among 55 languages) across 100 terminologies or ontologies."@en ;
+          dcterms:publisher "CISMeF, CHU de Rouen" ;
+          dcterms:source <https://www.hetop.eu/hetop/> ;
+          dcterms:subject "Medecine and health"@en ;
+          dcterms:type "Repository" ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "HeTOP"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:fn "Stephan Darmoni"
+                            ] ;
+          foaf:homepage <https://www.hetop.eu/hetop/> ;
+          mod:status "production" .
+
+
+###  https://w3id.org/mod#Heritage-Data
+mod:Heritage-Data rdf:type owl:NamedIndividual ,
+                           mod:SemanticArtefactCatalog ;
+                  dcterms:description "National cultural heritage thesauri and vocabularies act as standards for use by both national organizations and local authority Historic Environment Records but previously lacked the persistent Linked Open Data (LOD) URIs that would allow them to act as vocabulary hubs for the Web of Data."@en ;
+                  dcterms:publisher "SENESCHAL project, University of South Wales Hypermedia Research Group Funded by UK Research and Innovation (UKRI) the Arts and Humanities Research Council (AHRC)" ;
+                  dcterms:source <https://www.heritagedata.org/blog/> ;
+                  dcterms:subject "Ethnic and cultural"@en ;
+                  dcterms:type "Repository" ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "Heritage Data"@en ;
+                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                      vcard:fn "Ceri Binding"
+                                    ] ,
+                                    [ rdf:type vcard:Kind ;
+                                      vcard:fn "Doug Tudhope"
+                                    ] ;
+                  foaf:homepage <https://www.heritagedata.org/blog/> ;
+                  mod:status "production" .
+
+
+###  https://w3id.org/mod#HumaNum-Opentheso
+mod:HumaNum-Opentheso rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:description "Opentheso est un logiciel libre de gestion de thésaurus multilingue. Il peut être utilisé dans divers contextes : bases de données, système de gestion de bibliothèque, description de fonds d’archives, gestion bibliographique, système d’Information géographique. Opentheso est une solution collaborative de construction et de gestion de terminologie spécialisée ou de vocabulaire contrôlé. Il assure l’interopérabilité des terminologies utilisées (identifiants pérennes, conformité aux normes ISO et au modèle RDF). Il est développé par la plateforme technologique WST (Web Sémantique & Thesauri) située à la Maison de l’Orient et de la Méditérranée de Lyon en partenariat avec le GDS-FRANTIQ."@en ;
+                      dcterms:publisher "French Huma-Num research infrastucture, CNRS" ;
+                      dcterms:source <https://opentheso.huma-num.fr/> ;
+                      dcterms:subject "Social science and humanity"@en ;
+                      dcterms:type "Repository" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "HumaNum Opentheso"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:hasEmail <mailto:cogrid@huma-num.fr>
+                                        ] ;
+                      foaf:homepage <https://opentheso.huma-num.fr/> ;
+                      mod:catalogueTechnology mod:OpenTheso ;
+                      mod:status "production" .
+
+
+###  https://w3id.org/mod#IVOA-Vocabularies
+mod:IVOA-Vocabularies rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:description "Official vocabulary library for IVOA (astronomy)."@en ;
+                      dcterms:publisher "IVOA" ;
+                      dcterms:subject "Astronomy"@en ;
+                      dcterms:type "Library" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "IVOA Vocabularies"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:fn "Baptiste Cecconi"
+                                        ] ;
+                      foaf:homepage <https://ivoa.net/rdf> ;
+                      mod:status "production" .
+
+
+###  https://w3id.org/mod#Identifiers-org
+mod:Identifiers-org rdf:type owl:NamedIndividual ,
+                             mod:SemanticArtefactCatalog ;
+                    dcterms:description "The Identifiers.org Resolution Service provides consistent access to life science data using Compact Identifiers. Compact Identifiers consist of an assigned unique prefix and a local provider designated accession number (prefix:accession). The resolving location of Compact Identifiers is determined using Information that is stored in the Identifiers.org Registry."@en ;
+                    dcterms:publisher "EMBL-EBI & ELIXIR" ;
+                    dcterms:source <https://identifiers.org/> ;
+                    dcterms:subject "General"@en ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "Identifiers.org"@en ;
+                    dcat:contactPoint [ rdf:type vcard:Kind ;
+                                        vcard:fn "EBI"
+                                      ] ;
+                    foaf:homepage <https://identifiers.org/> ;
+                    mod:status "production" .
+
+
 ###  https://w3id.org/mod#IndexingTask
 mod:IndexingTask rdf:type owl:NamedIndividual ,
                           mod:SemanticArtefactTask ;
@@ -6086,6 +6976,20 @@ mod:IndexingTask rdf:type owl:NamedIndividual ,
                             "Tâche d'indexation"@fr ,
                             "Tarea de indexación"@es ;
                  skos:definition "OMV: in this scenario, the goal of the ontology is to provide a clearly defined classification and browsing structure for the information items in a repository. Again, the task can be performed manually by domain experts or as part of an application in an automatic or semi-automatic way."@en .
+
+
+###  https://w3id.org/mod#Industrial-Ontologies-Foundry
+mod:Industrial-Ontologies-Foundry rdf:type owl:NamedIndividual ,
+                                           mod:SemanticArtefactCatalog ;
+                                  dcterms:description "The mission of the Industrial Ontologies Foundry is to create a set of core and open reference ontologies that spans the entire domain of digital manufacturing. The IOF works with government, industry, academic, and standards organizations to advance data interoperability in their respective fields."@en ;
+                                  dcterms:publisher "Open Applications Group (OAGi)" ;
+                                  dcterms:source <https://oagi.org/pages/industrial-ontologies> ;
+                                  dcterms:subject "Engineer"@en ;
+                                  dcterms:type "Repository" ;
+                                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                  rdfs:label "Industrial Ontologies Foundry"@en ;
+                                  foaf:homepage <https://spec.industrialontologies.org/iof/ontology> ;
+                                  mod:status "production" .
 
 
 ###  https://w3id.org/mod#IntegrationTask
@@ -6099,6 +7003,23 @@ mod:IntegrationTask rdf:type owl:NamedIndividual ,
                     skos:definition "OMV: the task characterizes how ontologies provide an integrating environment, an inter-lingua, for information repositories or software tools. In this scenario the ontology is applied (semi-)automatically to merge between heterogeneous data pools in the same or in adjacent domains."@en .
 
 
+###  https://w3id.org/mod#K-KOS
+mod:K-KOS rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalog ;
+          dcterms:description "The K-KOS Open Archive is a platform developed by the Hansung University K-KOS Metadata Project Team. It aims to establish a K-KOS (Korean KOS) registry for the integrated management of KOS metadata in Korea and to link KOS information globally."@en ;
+          dcterms:publisher "Hansung University" ;
+          dcterms:source <http://openarchives.net/kos/K-KOS_Open_Archives> ;
+          dcterms:subject "General"@en ;
+          dcterms:type "Library" ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "K-KOS"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:fn "Hansung University"
+                            ] ;
+          foaf:homepage <http://openarchives.net/kos/K-KOS_Open_Archives> ;
+          mod:status "production" .
+
+
 ###  https://w3id.org/mod#KnowledgeGraph
 mod:KnowledgeGraph rdf:type owl:NamedIndividual ,
                             mod:KnowledgeRepresentationParadigm ;
@@ -6107,6 +7028,61 @@ mod:KnowledgeGraph rdf:type owl:NamedIndividual ,
                               "Graphe de connaissances"@fr ,
                               "Grafo de conocimiento"@es ;
                    skos:definition "MOD: knowledge represented as a graph of interlinked entities and relations, following knowledge graph approaches."@en .
+
+
+###  https://w3id.org/mod#KulturNav
+mod:KulturNav rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalog ;
+              dcterms:description "KulturNav is an open cloud based Software as a Service. Create, manage and distribute your name authorities and vocabularies for the cultural heritage."@en ;
+              dcterms:publisher "Arts Council Norway." ;
+              dcterms:source <https://kulturnav.org/> ;
+              dcterms:subject "Ethnic and cultural"@en ;
+              dcterms:type "Repository" ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "KulturNav"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:hasEmail <mailto:kulturnav@kulturit.no>
+                                ] ;
+              foaf:homepage <https://kulturnav.org/> ;
+              mod:status "production" .
+
+
+###  https://w3id.org/mod#LD4P-Authority-Lookup-Service
+mod:LD4P-Authority-Lookup-Service rdf:type owl:NamedIndividual ,
+                                           mod:SemanticArtefactCatalog ;
+                                  dcterms:description "This service provides authority lookup for single terms and search for terms matching a query."@en ;
+                                  dcterms:publisher "Linked Data for Libraries - Labs project, Cornell University Library and University of Iowa." ;
+                                  dcterms:source <https://lookup.ld4l.org/> ;
+                                  dcterms:subject "General"@en ;
+                                  dcterms:type "Search service" ;
+                                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                  rdfs:label "LD4P Authority Lookup Service"@en ;
+                                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                      vcard:fn "Lynette Rayle"
+                                                    ] ,
+                                                    [ rdf:type vcard:Kind ;
+                                                      vcard:fn "Dave Eichmann"
+                                                    ] ;
+                                  foaf:homepage <https://lookup.ld4l.org/> ;
+                                  mod:status "production" .
+
+
+###  https://w3id.org/mod#LINCS-Vocabularies
+mod:LINCS-Vocabularies rdf:type owl:NamedIndividual ,
+                                mod:SemanticArtefactCatalog ;
+                       dcterms:description "LINCS vocabularies support the linking of data related to cultural identities and activities, broadly defined, to complement other linked data vocabularies. They aim to support diversity, inclusivity, and context in the representation of human culture online."@en ;
+                       dcterms:publisher "Linked Infrastructure for Networked Cultural Scholarship (LINCS)" ;
+                       dcterms:source <https://vocab.lincsproject.ca/Skosmos/en/> ;
+                       dcterms:subject "Social science and humanity"@en ;
+                       dcterms:type "Repository" ;
+                       rdfs:isDefinedBy <https://w3id.org/mod> ;
+                       rdfs:label "LINCS Vocabularies"@en ;
+                       dcat:contactPoint [ rdf:type vcard:Kind ;
+                                           vcard:hasEmail <mailto:lincs@uoguelph.ca>
+                                         ] ;
+                       foaf:homepage <https://vocab.lincsproject.ca/> ;
+                       mod:catalogueTechnology mod:Skosmos ;
+                       mod:status "production" .
 
 
 ###  https://w3id.org/mod#LOT-Methodology
@@ -6118,6 +7094,168 @@ mod:LOT-Methodology rdf:type owl:NamedIndividual ,
                     foaf:homepage <https://lot.linkeddata.es/> .
 
 
+###  https://w3id.org/mod#Legilux-Vocabularies
+mod:Legilux-Vocabularies rdf:type owl:NamedIndividual ,
+                                  mod:SemanticArtefactCatalog ;
+                         dcterms:description "Les systèmes de diffusion de la loi luxembourgeoise, Legilux pour la recherche et la navigation dans les textes de lois, et Casemates pour l’accès aux données et aux fichiers bruts réutilisables, sont basés sur les technologies du web sémantique. Cette approche permet des descriptions riches et détaillées des textes de loi, qui s’appuient sur des référentiels pour tous les aspects de description d'une loi : ses thématiques, le type d'acte, son ministère d’origine, ses formats de fichier, etc."@en ;
+                         dcterms:publisher """Journal officiel
+du Grand-Duché de Luxembourg""" ;
+                         dcterms:source <https://data.legilux.public.lu/vocabulaires/fr/about> ;
+                         dcterms:subject "Public administration"@en ;
+                         dcterms:type "Repository" ;
+                         rdfs:isDefinedBy <https://w3id.org/mod> ;
+                         rdfs:label "Legilux Vocabularies"@en ;
+                         dcat:contactPoint [ rdf:type vcard:Kind ;
+                                             vcard:hasEmail <mailto:vocabulaires@scl.etat.lu>
+                                           ] ;
+                         foaf:homepage <https://data.legilux.public.lu/vocabulaires/fr/> ;
+                         mod:catalogueTechnology mod:Skosmos ;
+                         mod:status "production" .
+
+
+###  https://w3id.org/mod#Legivoc
+mod:Legivoc rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "legivoc is a terminology database designed to facilitate the Member States' understanding of European Union (EU) laws and provide an interoperable terminology system to be used in particular within the framework of legal computer-based projects regarding the access to EU Member States' laws and the promotion of legal exchanges of Information between European networks for legal or judicial cooperation."@en ;
+            dcterms:publisher "French Ministry of Justice" ;
+            dcterms:source <https://legivoc.org/index_html> ;
+            dcterms:subject "Public administration"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Legivoc"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Hughes-Jehan Vibert"
+                              ] ,
+                              [ rdf:type vcard:Kind ;
+                                vcard:fn "Xavier Pradel"
+                              ] ;
+            foaf:homepage <https://legivoc.org> ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#Library-of-Congress-Linked-Data-Service
+mod:Library-of-Congress-Linked-Data-Service rdf:type owl:NamedIndividual ,
+                                                     mod:SemanticArtefactCatalog ;
+                                            dcterms:description "ID.LOC.GOV provides both interactive and machine access to commonly used ontologies, controlled vocabularies, and other lists for bibliographic description."@en ;
+                                            dcterms:publisher "The Library of Congress (United State)" ;
+                                            dcterms:source <https://id.loc.gov/> ;
+                                            dcterms:subject "General"@en ;
+                                            dcterms:type "Repository" ;
+                                            rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                            rdfs:label "Library of Congress Linked Data Service"@en ;
+                                            foaf:homepage <https://id.loc.gov/> ;
+                                            mod:status "production" .
+
+
+###  https://w3id.org/mod#LifeWatch-Showvoc
+mod:LifeWatch-Showvoc rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:publisher "LifeWatch" ;
+                      dcterms:subject "Ecology"@en ;
+                      dcterms:type "Repository" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "LifeWatch Showvoc"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:fn "Armando Stellato"
+                                        ] ;
+                      foaf:homepage <https://showvoc.lifewatchitaly.eu/showvoc/> ;
+                      mod:catalogueTechnology mod:ShowVoc ;
+                      mod:status "production" .
+
+
+###  https://w3id.org/mod#Linked-ISPRA
+mod:Linked-ISPRA rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalog ;
+                 dcterms:description "Linked ISPRA is a project for development and use of the methods aimed at the production and publication of Linked Open Data in accordance with the standards indicated by the World Wide Web Consortium (W3C).. Linked ISPRA broadly uses controlled thesauri and vocabularies used by its different departments to classify resources. In this section you can download them using the predefined SPARQL query."@en ;
+                 dcterms:publisher "ISPRA" ;
+                 dcterms:source <https://dati.isprambiente.it/il-progetto/> ,
+                                <https://dati.isprambiente.it/ontologie-e-thesauri-2/thesauri/> ;
+                 dcterms:subject "Environmental science"@en ;
+                 dcterms:type "Listing" ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "Linked ISPRA"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:hasEmail <mailto:assistenza-lod@isprambiente.it>
+                                   ] ;
+                 foaf:homepage <http://dati.isprambiente.it/ontologie-e-thesauri/thesauri/> ;
+                 mod:status "production" .
+
+
+###  https://w3id.org/mod#Linked-Open-Vocabularies
+mod:Linked-Open-Vocabularies rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalog ;
+                             dcterms:description "LOV is a general purpose ontology registry that provides indicators such as the interconnections between vocabualries and each vocabulary's versions history. The system allows searching by voabulary terms and provides a SPARQL endpoint where both the metadata and the ontology distributions can be queried. In addition a web API is provided."@en ;
+                             dcterms:publisher "Ontology Engineering Group" ;
+                             dcterms:source <https://lov.linkeddata.es/dataset/lov/about> ;
+                             dcterms:subject "General"@en ;
+                             dcterms:type "Repository" ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "Linked Open Vocabularies (LOV)"@en ;
+                             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                 vcard:fn "Ghislain Atemezing"
+                                               ] ,
+                                               [ rdf:type vcard:Kind ;
+                                                 vcard:fn "María Poveda"
+                                               ] ;
+                             foaf:homepage <https://lov.linkeddata.e> ;
+                             mod:status "production" .
+
+
+###  https://w3id.org/mod#Loterre
+mod:Loterre rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "Developed by the Inist-CNRS, Loterre (Linked open terminology resources) is a platform for multidisciplinary terminological scientific resources sharing, complying with the linked open data standards and the FAIR principles."@en ;
+            dcterms:publisher "INIST-CNRS" ;
+            dcterms:source <https://www.loterre.fr/presentation/> ;
+            dcterms:subject "General"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Loterre"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Nathalie Vedovotto"
+                              ] ;
+            foaf:homepage <https://www.loterre.fr/> ;
+            mod:catalogueTechnology mod:Skosmos ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#Lov4Iot
+mod:Lov4Iot rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "LOV4IoT: Linked Open Vocabularies for Internet of Things is an ontology catalog for IoT."@en ;
+            dcterms:source <http://www.lov4iot.appspot.com/> ;
+            dcterms:subject "Engineer"@en ;
+            dcterms:type "Library" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Lov4Iot"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Amélie Gyrard"
+                              ] ;
+            foaf:homepage <http://www.lov4iot.appspot.com/> ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#LovPortal
+mod:LovPortal rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalog ;
+              dcterms:description "LovPortal is the gateway for publishing and sharing, in a FAIR manner, semantic vocabularies (or another type of semantic artefact, ontology, terminology, thesaurus, ...). LovPortal is specifically targets domain-agnostic vocabularies. However, LovPortal is currently not a direct upload platform. It is an OntoPortal-based instance of the Linked Open Vocabularies (LOV) platform. It mirrors the content curated and published through LOV, which remains the sole source of vocabularies for LovPortal at this time. If you wish to make your vocabulary available on LovPortal, you must first submit it to LOV following their guideline and curation process. Note that if your vocabulary is within a discipline explicitly covered by a domain-specific ontology repository of the OntoPortal Alliance, it might be redirected there rather than in LovPortal."@en ;
+              dcterms:publisher "INRAE / UPM" ;
+              dcterms:source <https://lovportal.lirmm.fr/> ;
+              dcterms:subject "General"@en ;
+              dcterms:type "Repository" ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "LovPortal"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:fn "Clement Jonquet"
+                                ] ,
+                                [ rdf:type vcard:Kind ;
+                                  vcard:hasEmail <mailto:lovportal-support@lirmm.fr>
+                                ] ;
+              foaf:homepage <https://lovportal.lirmm.fr/> ;
+              mod:catalogueTechnology mod:OntoPortal ;
+              mod:status "beta" .
+
+
 ###  https://w3id.org/mod#METHONTOLOGY
 mod:METHONTOLOGY rdf:type owl:NamedIndividual ,
                           mod:EngineeringMethodology ;
@@ -6125,6 +7263,20 @@ mod:METHONTOLOGY rdf:type owl:NamedIndividual ,
                  dcterms:source <https://aaai.org/papers/0005-ss97-06-005-methontology-from-ontological-art-towards-ontological-engineering/> ;
                  rdfs:isDefinedBy <https://w3id.org/mod> ;
                  rdfs:label "METHONTOLOGY"@en .
+
+
+###  https://w3id.org/mod#METeOR
+mod:METeOR rdf:type owl:NamedIndividual ,
+                    mod:SemanticArtefactCatalog ;
+           dcterms:description "METEOR is the registry for Australian metadata standards for statistics and Information in areas such as health, housing and homelessness, aged care, Indigenous, disability, children, families and youth."@en ;
+           dcterms:publisher "Australian Institute of Health and Welfare" ;
+           dcterms:source <https://meteor.aihw.gov.au/content/181162> ;
+           dcterms:subject "Medecine and health"@en ;
+           dcterms:type "Repository" ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "METeOR"@en ;
+           foaf:homepage <https://meteor.aihw.gov.au/> ;
+           mod:status "production" .
 
 
 ###  https://w3id.org/mod#MIRO-Guideline-A.1
@@ -6325,6 +7477,24 @@ mod:MIRO-Guideline-G.5 rdf:type owl:NamedIndividual ,
                        rdfs:label "MIRO guideline: G.5"@en .
 
 
+###  https://w3id.org/mod#MMI-ORR
+mod:MMI-ORR rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "Developed by MMI1, the Ontology Registry and Repository (ORR) is a web application and service to create, update, access, and map ontologies and their terms. Funding for the version 3 modifications to the ORR software were provided by the EarthCube X-DOMES Project2."@en ;
+            dcterms:publisher "MMI Semantic Framework" ;
+            dcterms:source <https://mmisw.org/orrdoc/about/> ;
+            dcterms:subject "Earth science"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "MMI ORR"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "John Graybeal"
+                              ] ;
+            foaf:homepage <https://mmisw.org/> ;
+            mod:catalogueTechnology mod:ORR ;
+            mod:status "production" .
+
+
 ###  https://w3id.org/mod#MOD-DesignProcess
 mod:MOD-DesignProcess rdf:type owl:NamedIndividual ,
                                prov:Activity ;
@@ -6346,6 +7516,61 @@ mod:MOD-EngineeringMethodology rdf:type owl:NamedIndividual ,
                                           "Metodología de ingeniería de MOD"@es .
 
 
+###  https://w3id.org/mod#MOM-OpenTheso
+mod:MOM-OpenTheso rdf:type owl:NamedIndividual ,
+                           mod:SemanticArtefactCatalog ;
+                  dcterms:description """Opentheso est distribué en licence libre de droit français compatible avec la licence GNU GPL
+C'est un gestionnaire de thesaurus multilingue, développé par la plateforme Technologique WST (Web Sémantique & Thesauri) située à la MOM en partenariat avec le GDS-FRANTIQ
+Le développement d'Opentheso est soutenu en partie par le Consortium MASA (Mémoire des archéologues et des Sites Archéologiques) de la TGIR Huma-Num."""@en ;
+                  dcterms:publisher "Maison de l'orient et de la méditerranée (MOM), CNRS" ;
+                  dcterms:source <https://thesaurus.mom.fr/opentheso/> ;
+                  dcterms:subject "Social science and humanity"@en ;
+                  dcterms:type "Repository" ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "MOM OpenTheso"@en ;
+                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                      vcard:hasEmail <mailto:cogrid@huma-num.fr>
+                                    ] ;
+                  foaf:homepage <https://thesaurus.mom.fr/> ;
+                  mod:catalogueTechnology mod:OpenTheso ;
+                  mod:status "production" .
+
+
+###  https://w3id.org/mod#MSCR-and-Vocabulary-Service
+mod:MSCR-and-Vocabulary-Service rdf:type owl:NamedIndividual ,
+                                         mod:SemanticArtefactCatalog ;
+                                dcterms:description "The MSCR allows registered users and communities to create, register and version schemas and crosswalks with PIDs. The Vocabulary service is developped aside of MSCR to store the vocabularies."@en ;
+                                dcterms:publisher "CSC" ;
+                                dcterms:source <https://faircore4eosc.eu/eosc-core-components/metadata-schema-and-crosswalk-registry-mscr> ;
+                                dcterms:subject "General"@en ;
+                                dcterms:type "Repository" ;
+                                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                rdfs:label "MSCR and Vocabulary Service"@en ;
+                                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                    vcard:fn "Joonas Kesaniemi"
+                                                  ] ;
+                                foaf:homepage <https://mscr-vocabularies-test.2.rahtiapp.fi/> ;
+                                mod:status "beta" .
+
+
+###  https://w3id.org/mod#MatPortal
+mod:MatPortal rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalog ;
+              dcterms:description "The ontology repository for materials science"@en ;
+              dcterms:publisher "Bundesanstalt fur Materialforschung und prufung (BAM)" ;
+              dcterms:source <https://ontoportal.org> ;
+              dcterms:subject "Material sciences"@en ;
+              dcterms:type "Repository" ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "MatPortal"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:fn "Alexandru-Aurelian Todor"
+                                ] ;
+              foaf:homepage <https://matportal.org/> ;
+              mod:catalogueTechnology mod:OntoPortal ;
+              mod:status "production" .
+
+
 ###  https://w3id.org/mod#MatchingTask
 mod:MatchingTask rdf:type owl:NamedIndividual ,
                           mod:SemanticArtefactTask ;
@@ -6355,6 +7580,24 @@ mod:MatchingTask rdf:type owl:NamedIndividual ,
                             "Tâche d'alignement"@fr ,
                             "Tarea de alineamiento"@es ;
                  skos:definition "OMV: the goal of matching is to establish links between semantically similar data items in information repositories. In contrast to the integration task, matching does not include the production of a shared final schema/ontology as a result of aggregating the matched source elements to common elements. W.r.t. the automatization level the range varies from manual to fully-automatic execution."@en .
+
+
+###  https://w3id.org/mod#MedPortal
+mod:MedPortal rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalog ;
+              dcterms:description "A repository for Chinese biomedical terminologies and ontologies"@en ;
+              dcterms:publisher "Biologic Medicine Information Center (BMICC)" ;
+              dcterms:source <https://ontoportal.org> ;
+              dcterms:subject "Medecine and health"@en ;
+              dcterms:type "Repository" ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "MedPortal"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:fn "Xiaolin Yang"
+                                ] ;
+              foaf:homepage <http://medportal.bmicc.cn/> ;
+              mod:catalogueTechnology mod:OntoPortal ;
+              mod:status "production" .
 
 
 ###  https://w3id.org/mod#MediationTask
@@ -6368,6 +7611,261 @@ mod:MediationTask rdf:type owl:NamedIndividual ,
                   skos:definition "OMV: the ontology is built to reduce the ambiguities between communicating human or machine agents. It can act as a normative model which formally and clearly defines the meaning of the terms employed in agent interactions. In the context of programmed agents, the task is envisioned to be performed automatically."@en .
 
 
+###  https://w3id.org/mod#Metadata-Standards-Catalog
+mod:Metadata-Standards-Catalog rdf:type owl:NamedIndividual ,
+                                        mod:SemanticArtefactCatalog ;
+                               dcterms:description "The RDA Metadata Standards Catalog is a collaborative, open directory of metadata standards applicable to research data. It is offered to the international academic community to help address infrastructure challenges."@en ;
+                               dcterms:publisher "RDA / University of Bath" ;
+                               dcterms:source <https://rdamsc.bath.ac.uk/> ;
+                               dcterms:subject "General"@en ;
+                               dcterms:type "Library" ;
+                               rdfs:isDefinedBy <https://w3id.org/mod> ;
+                               rdfs:label "Metadata Standards Catalog"@en ;
+                               dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                   vcard:fn "Alexander Ball"
+                                                 ] ;
+                               foaf:homepage <https://rdamsc.bath.ac.uk/> ;
+                               mod:status "production" .
+
+
+###  https://w3id.org/mod#Metadata-book
+mod:Metadata-book rdf:type owl:NamedIndividual ,
+                           mod:SemanticArtefactCatalog ;
+                  dcterms:description "List of terminologies in the appendix of Metadata textbook"@en ;
+                  dcterms:publisher "Marcia Lei Zeng, Jian Qin" ;
+                  dcterms:source <https://bartoc.org/en/node/17787> ;
+                  dcterms:subject "General"@en ;
+                  dcterms:type "Listing" ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "Metadata book"@en ;
+                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                      vcard:fn "Jian Qin"
+                                    ] ,
+                                    [ rdf:type vcard:Kind ;
+                                      vcard:fn "Marcia Lei Zeng"
+                                    ] ;
+                  foaf:homepage <https://www.metadataetc.org/book-website/readings/appendixbencodschemes.htm> ;
+                  mod:status "production" .
+
+
+###  https://w3id.org/mod#MultiTes
+mod:MultiTes rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalog ;
+             dcterms:description "Since 1983, our software has made it easy to create and manage thesauri, taxonomies and other types of controlled vocabularies. As global needs arise, today we are able to provide online authoring and publishing of thesauri and develop custom solutions for corporate needs. Our products are based on the same core thesaurus technology which has been tested and proven reliable for many years (...) Has a small sampling of 10 web-browsable thesauri in varied subject areas, of which 7 are in English. Some are hosted on the MultiTes site and some are hosted on the thesaurus publisher sites. ("@en ;
+             dcterms:publisher "MultiTes" ;
+             dcterms:source <https://accidental-taxonomist.blogspot.com/2016/09/directories-and-databases-of-published.html> ,
+                            <https://multites.net/> ;
+             dcterms:subject "General"@en ;
+             dcterms:type "Listing" ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "MultiTes"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:hasEmail <mailto:support@multites.com>
+                               ] ;
+             foaf:homepage <http://www.multites.com/thesauri.htm> ;
+             mod:status "production" .
+
+
+###  https://w3id.org/mod#NASA-PDS4-data-dictionaries
+mod:NASA-PDS4-data-dictionaries rdf:type owl:NamedIndividual ,
+                                         mod:SemanticArtefactCatalog ;
+                                dcterms:description "The Data Dictionary defines the common and discipline level classes and attributes used to create product labels. It also defines the meta-attributes (i.e. attributes about attributes) used to define attributes. This abridged version includes only one entry for each attribute where the unabridge version includes an entry for each use of an attribute in a class."@en ;
+                                dcterms:publisher "NASA" ;
+                                dcterms:source <https://pds.nasa.gov/datastandards/documents/dd/common/current/#ch01s03.html> ;
+                                dcterms:subject "Astronomy"@en ;
+                                dcterms:type "Listing" ;
+                                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                rdfs:label "NASA/PDS4 data dictionaries"@en ;
+                                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                    vcard:fn "Meagan Thompson"
+                                                  ] ;
+                                foaf:homepage <https://pds.nasa.gov/datastandards> ;
+                                mod:status "production" .
+
+
+###  https://w3id.org/mod#NCBO-BioPortal
+mod:NCBO-BioPortal rdf:type owl:NamedIndividual ,
+                            mod:SemanticArtefactCatalog ;
+                   dcterms:description "The world's most comprehensive repository of biomedical ontologies"@en ;
+                   dcterms:publisher "Stanford University" ;
+                   dcterms:source <https://ontoportal.org> ;
+                   dcterms:subject "Biology"@en ;
+                   dcterms:type "Repository" ;
+                   rdfs:isDefinedBy <https://w3id.org/mod> ;
+                   rdfs:label "NCBO BioPortal"@en ;
+                   dcat:contactPoint [ rdf:type vcard:Kind ;
+                                       vcard:fn "Mark Musen"
+                                     ] ;
+                   foaf:homepage <https://bioportal.bioontology.org> ;
+                   mod:catalogueTechnology mod:OntoPortal ;
+                   mod:status "production" .
+
+
+###  https://w3id.org/mod#ND-OpenTheso
+mod:ND-OpenTheso rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalog ;
+                 dcterms:description "Permet de gérer et consulter les thésaurus du chantier scientifique Notre-Dame de Paris (nDame)."@en ;
+                 dcterms:publisher "Chantier scientifique de Notre Dame de Paris" ;
+                 dcterms:source <https://frollo.notre-dame.science/opentheso/> ;
+                 dcterms:subject "Ethnic and cultural"@en ;
+                 dcterms:type "Repository" ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "ND OpenTheso"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:fn "Anais Guillem"
+                                   ] ,
+                                   [ rdf:type vcard:Kind ;
+                                     vcard:hasEmail <mailto:cogrid@huma-num.fr>
+                                   ] ;
+                 foaf:homepage <https://frollo.notre-dame.science/> ;
+                 mod:catalogueTechnology mod:OpenTheso ;
+                 mod:status "production" .
+
+
+###  https://w3id.org/mod#NERC-Vocabulary-service
+mod:NERC-Vocabulary-service rdf:type owl:NamedIndividual ,
+                                     mod:SemanticArtefactCatalog ;
+                            dcterms:description "The NVS gives access to standardised and hierarchically-organized vocabularies."@en ;
+                            dcterms:publisher "BODC" ;
+                            dcterms:source <https://vocab.nerc.ac.uk/> ;
+                            dcterms:subject "Earth science"@en ;
+                            dcterms:type "Repository" ;
+                            rdfs:isDefinedBy <https://w3id.org/mod> ;
+                            rdfs:label "NERC Vocabulary service"@en ;
+                            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                vcard:fn "Alexandra Kokkinaki"
+                                              ] ;
+                            foaf:homepage <https://vocab.nerc.ac.uk/> ;
+                            mod:catalogueTechnology mod:VocPrez ;
+                            mod:status "production" .
+
+
+###  https://w3id.org/mod#NFDI4Chem-Terminology-Service
+mod:NFDI4Chem-Terminology-Service rdf:type owl:NamedIndividual ,
+                                           mod:SemanticArtefactCatalog ;
+                                  dcterms:description "The Terminology Service is a repository for chemistry ontologies. It is a central point of access to the latest versions of these ontologies providing comprehensive Information about their scope, application and curators."@en ;
+                                  dcterms:publisher "TIB – Leibniz Information Centre for Science and Technology and University Library." ;
+                                  dcterms:source <https://terminology.nfdi4chem.de/ts/about> ;
+                                  dcterms:subject "Chemistry"@en ;
+                                  dcterms:type "Repository" ;
+                                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                  rdfs:label "NFDI4Chem Terminology Service"@en ;
+                                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                      vcard:fn "Philip Strömert"
+                                                    ] ,
+                                                    [ rdf:type vcard:Kind ;
+                                                      vcard:fn "Oliver Koepler"
+                                                    ] ;
+                                  foaf:homepage <https://terminology.nfdi4chem.de/ts/> ;
+                                  mod:catalogueTechnology mod:OLS ;
+                                  mod:status "production" .
+
+
+###  https://w3id.org/mod#NFDI4Culture-Antelope
+mod:NFDI4Culture-Antelope rdf:type owl:NamedIndividual ,
+                                   mod:SemanticArtefactCatalog ;
+                          dcterms:description """To address the specific needs of the culture research communities, the TA1 and TA5 team based at TIB have conceptualised and developed the ANTELOPE (Annotation, Terminology Lookup and Personalization) project. ANTELOPE extends the functionalities of existing tools (Falcon 2.0; iArt; TIB Terminology Service) into a common framework with the goal of closing the gaps between: (i)using semantic concepts in describing digitized cultural objects, (ii) annotating different types of media, and (iii) introducing automation in assisted data curation and annotation workflows.
+The service framework is accessible both via a frontend web portal and as a separate data service, with a special focus on integration into third-party research data management (RDM) systems."""@en ;
+                          dcterms:publisher "NFDI4Culture" ;
+                          dcterms:source <https://service.tib.eu/annotation/> ;
+                          dcterms:subject "Social science and humanity"@en ;
+                          dcterms:type "Search service" ;
+                          rdfs:isDefinedBy <https://w3id.org/mod> ;
+                          rdfs:label "NFDI4Culture Antelope"@en ;
+                          foaf:homepage <https://service.tib.eu/annotation/> ;
+                          mod:status "production" .
+
+
+###  https://w3id.org/mod#NFDI4Ing-Terminology-Service
+mod:NFDI4Ing-Terminology-Service rdf:type owl:NamedIndividual ,
+                                          mod:SemanticArtefactCatalog ;
+                                 dcterms:description "The terminology service (TS) will develop subject-specific terminologies, simultaneously fueling metadata with terms and using the respective application profiles as a basis for refining formal ontologies for the archetypes below. The terminology service will implement technical infrastructure for access, curation, and subscription to terminologies, offering a single-point-of-entry to terminologies in NFDI4Ing."@en ;
+                                 dcterms:publisher "NFDI4Ing" ;
+                                 dcterms:source <https://terminology.nfdi4ing.de/ts/about> ;
+                                 dcterms:subject "Engineer"@en ;
+                                 dcterms:type "Repository" ;
+                                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                 rdfs:label "NFDI4Ing Terminology Service"@en ;
+                                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                     vcard:fn "NFDI4Ing management team"
+                                                   ] ,
+                                                   [ rdf:type vcard:Kind ;
+                                                     vcard:hasEmail <mailto:contact@nfdi4ing.de>
+                                                   ] ;
+                                 foaf:homepage <https://terminology.nfdi4ing.de/ts/> ;
+                                 mod:catalogueTechnology mod:OLS ;
+                                 mod:status "production" .
+
+
+###  https://w3id.org/mod#NFDI4Objects-Terminologies
+mod:NFDI4Objects-Terminologies rdf:type owl:NamedIndividual ,
+                                        mod:SemanticArtefactCatalog ;
+                               dcterms:description "Diese Seite enthält eine experimentelle Liste von Terminologien (Normdateien, Thesauri, Klassifikationen, Gazeteers, Ontologien...), die im Rahmen der Forschungsdateninfrastruktur NFDI4Objects (N4O) relevant sein könnten. Die Liste wird in BARTOC verwaltet. Falls vorhanden, wird der URI-Namensraum für Einträgen der jeweiligen Terminologie angezeigt."@en ;
+                               dcterms:publisher "NFDI4Objects" ;
+                               dcterms:source <https://nfdi4objects.github.io/n4o-terminologies/> ;
+                               dcterms:subject "General"@en ;
+                               dcterms:type "Listing" ;
+                               rdfs:isDefinedBy <https://w3id.org/mod> ;
+                               rdfs:label "NFDI4Objects Terminologies"@en ;
+                               dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                   vcard:hasEmail <mailto:n4o-co@dainst.de>
+                                                 ] ;
+                               foaf:homepage <https://nfdi4objects.github.io/n4o-terminologies/> ;
+                               mod:status "production" .
+
+
+###  https://w3id.org/mod#NLAI-vocabularies
+mod:NLAI-vocabularies rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:description """“Iranian Cultural Thesaurus (ASFA)” is the main indexing tool at the National Library and Archives of Iran (NLAI). Compilation of ASFA dates back to 1993. The IranMARC-orinted ASFA data is available at the National Library of Iran’s OPAC also recently published on the Skosmos platform using Semantic Web standards.
+
+“Thesaurus of Iran Public Administration” born on the Skosmos platform, aims at standardizing vocabulary in administrative automation system."""@en ;
+                      dcterms:publisher "National Library and Archives of Iran (NLAI)" ;
+                      dcterms:subject "Public administration"@en ;
+                      dcterms:type "Repository" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "NLAI vocabularies"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:hasEmail <mailto:onto2022.nlai@gmail.com>
+                                        ] ;
+                      foaf:homepage <http://skosmos.nlai.ir/en/> ;
+                      mod:catalogueTechnology mod:Skosmos ;
+                      mod:status "production" .
+
+
+###  https://w3id.org/mod#NLL-Vocabularies
+mod:NLL-Vocabularies rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:description "The National Library of Latvia (NLL) ontology service publishes NLL's thesaurus data set ontologies (genre/form ontology; geo ontology and subject authority ontology) as Linked Open Data."@en ;
+                     dcterms:publisher "National Library of Latvia (NLL)" ;
+                     dcterms:source <https://dati.lnb.lv> ;
+                     dcterms:subject "General"@en ;
+                     dcterms:type "Repository" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "NLL Vocabularies"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:fn "Uldis Bojārs"
+                                       ] ;
+                     foaf:homepage <https://dati.lnb.lv/onto/en/> ;
+                     mod:catalogueTechnology mod:Skosmos ;
+                     mod:status "production" .
+
+
+###  https://w3id.org/mod#Nbvok-Vocabularies
+mod:Nbvok-Vocabularies rdf:type owl:NamedIndividual ,
+                                mod:SemanticArtefactCatalog ;
+                       dcterms:description "Nbvok is the vocabulary service provided by the National Library of Norway, containing controlled vocabularies represented as open linked data according to the SKOS-ontology. Our vocabularies are published using the Skosmos application. SKOSMOS is developed by the National Library of Finland and designed particularly with user-friendly navigation in structured vocabularies in mind."@en ;
+                       dcterms:publisher "National Library of Norway" ;
+                       dcterms:source <https://www.nb.no/nbvok/en/about> ;
+                       dcterms:subject "General"@en ;
+                       dcterms:type "Repository" ;
+                       rdfs:isDefinedBy <https://w3id.org/mod> ;
+                       rdfs:label "Nbvok Vocabularies"@en ;
+                       foaf:homepage <https://www.nb.no/nbvok/en/> ;
+                       mod:catalogueTechnology mod:Skosmos ;
+                       mod:status "production" .
+
+
 ###  https://w3id.org/mod#NeOn-Methodology
 mod:NeOn-Methodology rdf:type owl:NamedIndividual ,
                               mod:EngineeringMethodology ;
@@ -6375,6 +7873,40 @@ mod:NeOn-Methodology rdf:type owl:NamedIndividual ,
                      dcterms:source <https://doi.org/10.1007/978-3-642-24794-1_2> ;
                      rdfs:isDefinedBy <https://w3id.org/mod> ;
                      rdfs:label "NeOn Methodology"@en .
+
+
+###  https://w3id.org/mod#Network-of-Terms
+mod:Network-of-Terms rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:description "The Network of Terms is a federated search engine for terms. This means that the Network of Terms itself does not manage a database of terms, but retrieves terms from the source holder (i.e., the terminology source administrator). Therefore, in addition to sustainably managing the terms, the source holder must connect the terminology source to the Network of Terms. This is done via a SPARQL endpoint, as this is the 'language' that connects and makes searchable all sources within the Term Network."@en ;
+                     dcterms:publisher "Digital Heritage Network, CLARIAH, and the Cultural Heritage Agency of the Netherlands" ;
+                     dcterms:source <https://termennetwerk.netwerkdigitaalerfgoed.nl/faq4> ;
+                     dcterms:subject "Ethnic and cultural"@en ;
+                     dcterms:type "Search service" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "Network of Terms"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:hasEmail <mailto:thesauri@cultureelerfgoed.nl>
+                                       ] ;
+                     foaf:homepage <https://termennetwerk.netwerkdigitaalerfgoed.nl/> ;
+                     mod:status "production" .
+
+
+###  https://w3id.org/mod#OBO-Foundry
+mod:OBO-Foundry rdf:type owl:NamedIndividual ,
+                         mod:SemanticArtefactCatalog ;
+                dcterms:description "Community development of interoperable ontologies for the biological sciences"@en ;
+                dcterms:publisher "Multiple (OBO Foundry)" ;
+                dcterms:source <http://obofoundry.org> ;
+                dcterms:subject "Biology"@en ;
+                dcterms:type "Library" ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                rdfs:label "OBO Foundry"@en ;
+                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                    vcard:fn "Chris Mungall"
+                                  ] ;
+                foaf:homepage <http://www.obofoundry.org/> ;
+                mod:status "production" .
 
 
 ###  https://w3id.org/mod#OBO-FoundryPrinciples
@@ -6401,6 +7933,75 @@ mod:OCLC-TerminologyServices rdf:type owl:NamedIndividual ,
                              foaf:homepage <http://tspilot.oclc.org/resources/> .
 
 
+###  https://w3id.org/mod#ODISSEI-Vocabularies
+mod:ODISSEI-Vocabularies rdf:type owl:NamedIndividual ,
+                                  mod:SemanticArtefactCatalog ;
+                         dcterms:description "The ODISSEI Portal combines metadata from a wide variety of research data repositories into a single interface, allows advanced semantic queries to support findability, and facilitates data access."@en ;
+                         dcterms:publisher "DANS-KNAW" ;
+                         dcterms:source <https://odissei-data.nl/en/odissei-portal/> ;
+                         dcterms:subject "Social science and humanity"@en ;
+                         dcterms:type "Repository" ;
+                         rdfs:isDefinedBy <https://w3id.org/mod> ;
+                         rdfs:label "ODISSEI Vocabularies"@en ;
+                         dcat:contactPoint [ rdf:type vcard:Kind ;
+                                             vcard:fn "Fjodor van Rijsselberg"
+                                           ] ;
+                         foaf:homepage <http://skosmos.odissei.nl> ;
+                         mod:catalogueTechnology mod:Skosmos ;
+                         mod:status "production" .
+
+
+###  https://w3id.org/mod#ODP
+mod:ODP rdf:type owl:NamedIndividual ,
+                 mod:SemanticArtefactCatalog ;
+        dcterms:description "Ontology Design Patterns (ODP) is a repository for design patterns and ontology modules following the patterns."@en ;
+        dcterms:publisher "NeOn project" ;
+        dcterms:source <http://ontologydesignpatterns.org/wiki/Ontology_Design_Patterns_._org_%28ODP%29> ;
+        dcterms:subject "General"@en ;
+        rdfs:isDefinedBy <https://w3id.org/mod> ;
+        rdfs:label "ODP"@en ;
+        dcat:contactPoint [ rdf:type vcard:Kind ;
+                            vcard:fn "Karl Hammar"
+                          ] ;
+        foaf:homepage <http://ontologydesignpatterns.org/wiki/Main_Page> ;
+        mod:status "production" .
+
+
+###  https://w3id.org/mod#OEG-Vocabularies
+mod:OEG-Vocabularies rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:description "the list of vocabularies that the Ontology Engineering Group (OEG) is developing and publishing on the Web."@en ;
+                     dcterms:publisher "Ontology Engineering Group" ;
+                     dcterms:source <http://vocab.linkeddata.es> ;
+                     dcterms:subject "General"@en ;
+                     dcterms:type "Library" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "OEG Vocabularies"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:fn "Maria Poveda"
+                                       ] ;
+                     foaf:homepage <http://vocab.linkeddata.es/> ;
+                     mod:catalogueTechnology mod:Vocab ;
+                     mod:status "production" .
+
+
+###  https://w3id.org/mod#OGC-Rainbow
+mod:OGC-Rainbow rdf:type owl:NamedIndividual ,
+                         mod:SemanticArtefactCatalog ;
+                dcterms:description "OGC RAINBOW is a Web accessible source of Information about things (“Concepts”) the OGC defines or that communities ask the OGC to host on their behalf. It applies FAIR principles to the key concepts that underpin interoperability in systems using OGC specifications."@en ;
+                dcterms:publisher "OGC" ;
+                dcterms:subject "Earth science"@en ;
+                dcterms:type "Repository" ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                rdfs:label "OGC Rainbow"@en ;
+                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                    vcard:fn "Rob Atkinson"
+                                  ] ;
+                foaf:homepage <https://defs.opengis.net> ;
+                mod:catalogueTechnology mod:VocPrez ;
+                mod:status "production" .
+
+
 ###  https://w3id.org/mod#OLS
 mod:OLS rdf:type owl:NamedIndividual ,
                  mod:SemanticArtefactCatalogueTechnology ;
@@ -6414,6 +8015,23 @@ mod:OLS rdf:type owl:NamedIndividual ,
                             vcard:fn "Henriette Harmse"
                           ] ;
         foaf:homepage <https://github.com/EBISPOT/ols4> .
+
+
+###  https://w3id.org/mod#OLS-Monarch-Initiative
+mod:OLS-Monarch-Initiative rdf:type owl:NamedIndividual ,
+                                    mod:SemanticArtefactCatalog ;
+                           dcterms:description "None"@en ;
+                           dcterms:publisher "Monarch Initiative" ;
+                           dcterms:subject "Medecine and health"@en ;
+                           dcterms:type "Repository" ;
+                           rdfs:isDefinedBy <https://w3id.org/mod> ;
+                           rdfs:label "OLS Monarch Initiative"@en ;
+                           dcat:contactPoint [ rdf:type vcard:Kind ;
+                                               vcard:hasEmail <mailto:info@monarchinitiative.org>
+                                             ] ;
+                           foaf:homepage <https://ols.monarchinitiative.org/> ;
+                           mod:catalogueTechnology mod:OLS ;
+                           mod:status "production" .
 
 
 ###  https://w3id.org/mod#ONKI-SKOS-Server
@@ -6447,6 +8065,29 @@ mod:ORR rdf:type owl:NamedIndividual ,
         foaf:homepage <https://mmisw.org/orrdoc/about/> .
 
 
+###  https://w3id.org/mod#Onomy
+mod:Onomy rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalog ;
+          dcterms:description "onomy.org is a site where you can create and share taxonomies, folksonomies, and other forms of controlled vocabularies for use on the semantic web."@en ;
+          dcterms:publisher "part of the Media Ecology Project at Dartmouth College" ;
+          dcterms:source <http://onomy.org> ;
+          dcterms:subject "General"@en ;
+          dcterms:type "Repository" ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "Onomy"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:fn "John Bell"
+                            ] ,
+                            [ rdf:type vcard:Kind ;
+                              vcard:fn "Research Computing"
+                            ] ,
+                            [ rdf:type vcard:Kind ;
+                              vcard:hasEmail <mailto:onomy@dartmouth.edu>
+                            ] ;
+          foaf:homepage <http://onomy.org> ;
+          mod:status "production" .
+
+
 ###  https://w3id.org/mod#Onto4ALL
 mod:Onto4ALL rdf:type owl:NamedIndividual ,
                       mod:SemanticArtefactEngineeringTool ;
@@ -6454,6 +8095,23 @@ mod:Onto4ALL rdf:type owl:NamedIndividual ,
              rdfs:isDefinedBy <https://w3id.org/mod> ;
              rdfs:label "Onto4ALL"@en ;
              foaf:homepage <https://github.com/Piazzi/Onto4ALL> .
+
+
+###  https://w3id.org/mod#OntoME
+mod:OntoME rdf:type owl:NamedIndividual ,
+                    mod:SemanticArtefactCatalog ;
+           dcterms:description "OntoME is an online ontology management environment. Designed for any object-oriented structured data model, OntoME makes it easy to build, manage and align your ontology and is made to allow you to work collaboratively on the same project."@en ;
+           dcterms:publisher "LARHRA UMR 5190" ;
+           dcterms:source <http://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=ontome:index#what_is_ontome> ;
+           dcterms:subject "Ethnic and cultural"@en ;
+           dcterms:type "Repository" ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "OntoME"@en ;
+           dcat:contactPoint [ rdf:type vcard:Kind ;
+                               vcard:fn "Vincent Alamercery"
+                             ] ;
+           foaf:homepage <https://ontome.net/> ;
+           mod:status "production" .
 
 
 ###  https://w3id.org/mod#OntoPortal
@@ -6471,6 +8129,23 @@ mod:OntoPortal rdf:type owl:NamedIndividual ,
                foaf:homepage <https://ontoportal.org/> .
 
 
+###  https://w3id.org/mod#OntoPortal-Astro
+mod:OntoPortal-Astro rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:publisher "Observatoire de Paris" ;
+                     dcterms:source <https://ontoportal-astro.eu/> ;
+                     dcterms:subject "Astronomy"@en ;
+                     dcterms:type "Repository" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "OntoPortal-Astro"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:fn "Baptiste Cecconi"
+                                       ] ;
+                     foaf:homepage <https://ontoportal-astro.eu/> ;
+                     mod:catalogueTechnology mod:OntoPortal ;
+                     mod:status "production" .
+
+
 ###  https://w3id.org/mod#OntoStudio-X
 mod:OntoStudio-X rdf:type owl:NamedIndividual ,
                           mod:SemanticArtefactEngineeringTool ;
@@ -6481,6 +8156,54 @@ mod:OntoStudio-X rdf:type owl:NamedIndividual ,
                  foaf:homepage <https://semafora-systems.com/ontobroker-and-ontostudio-x> .
 
 
+###  https://w3id.org/mod#OntoUML-FAIR-Data-Point
+mod:OntoUML-FAIR-Data-Point rdf:type owl:NamedIndividual ,
+                                     mod:SemanticArtefactCatalog ;
+                            dcterms:publisher "U. Twente" ;
+                            dcterms:subject "General"@en ;
+                            dcterms:type "Library" ;
+                            rdfs:isDefinedBy <https://w3id.org/mod> ;
+                            rdfs:label "OntoUML FAIR Data Point"@en ;
+                            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                vcard:fn "Claudenir M. Fonseca"
+                                              ] ;
+                            foaf:homepage <https://scs-ontouml.eemcs.utwente.nl/search> ;
+                            mod:status "production" .
+
+
+###  https://w3id.org/mod#Ontobee
+mod:Ontobee rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "Ontobee is a web-based linked ontology data server that dereferences ontology terms and provides features including query, visualization and comparison of different ontologies and ontology terms."@en ;
+            dcterms:publisher "University of Michigan Medical School" ;
+            dcterms:source <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210626/> ;
+            dcterms:subject "Biology"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Ontobee"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Oliver He"
+                              ] ;
+            foaf:homepage <http://www.ontobee.org/> ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#Ontoserver
+mod:Ontoserver rdf:type owl:NamedIndividual ,
+                        mod:SemanticArtefactCatalog ;
+               dcterms:description "Ontoserver (CSIRO) is a clinical terminology server based on the Fast Health Interoperability Resources (FHIR) standard."@en ;
+               dcterms:publisher "CSIRO" ;
+               dcterms:subject "Medecine and health"@en ;
+               dcterms:type "Repository" ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "Ontoserver"@en ;
+               dcat:contactPoint [ rdf:type vcard:Kind ;
+                                   vcard:hasEmail <mailto:ontoserver-support@csiro.au>
+                                 ] ;
+               foaf:homepage <https://ontoserver.csiro.au/site/> ;
+               mod:status "production" .
+
+
 ###  https://w3id.org/mod#Ontosphere
 mod:Ontosphere rdf:type owl:NamedIndividual ,
                         mod:SemanticArtefactEngineeringTool ;
@@ -6488,6 +8211,24 @@ mod:Ontosphere rdf:type owl:NamedIndividual ,
                rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "Ontosphere"@en ;
                foaf:homepage <https://github.com/thhanke/ontosphere> .
+
+
+###  https://w3id.org/mod#Open-Metadata-Registry
+mod:Open-Metadata-Registry rdf:type owl:NamedIndividual ,
+                                    mod:SemanticArtefactCatalog ;
+                           dcterms:description "Open Metadata Registry (formerly the NSDL Registry) (...)  provides services to developers and consumers of controlled vocabularies and is one of the first production deployments of the RDF-based Semantic Web Community's Simple Knowledge Organization System (SKOS). The Registry provides a means for to identify, declare and publish through registration their metadata schemas (element/property sets), schemes (controlled vocabularies) and Application Profiles (APs). In addition to supporting registration of schemes, schemas and APs for consumption and use by human and machine agents, the Open Registry will support the machine mapping of relationships among terms and concepts in those schemes (semantic mappings) and schemas (crosswalks). Thus, the Registry will support the key goals of metadata discovery, reuse, standardization and interoperability locally and globally."@en ;
+                           dcterms:publisher "National Science Digital Library (NSDL)" ;
+                           dcterms:source <http://metadataregistry.org/> ;
+                           dcterms:subject "General"@en ;
+                           dcterms:type "Repository" ;
+                           rdfs:isDefinedBy <https://w3id.org/mod> ;
+                           rdfs:label "Open Metadata Registry"@en ;
+                           dcat:contactPoint [ rdf:type vcard:Kind ;
+                                               vcard:fn "J. Philipps" ;
+                                               vcard:hasEmail <mailto:dih1@cornell.edu>
+                                             ] ;
+                           foaf:homepage <http://metadataregistry.org/> ;
+                           mod:status "production" .
 
 
 ###  https://w3id.org/mod#OpenSKOS
@@ -6517,6 +8258,22 @@ mod:OpenTheso rdf:type owl:NamedIndividual ,
               foaf:homepage <https://opentheso.hypotheses.org/> .
 
 
+###  https://w3id.org/mod#Ortolang
+mod:Ortolang rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalog ;
+             dcterms:description "ORTOLANG (Outils et Ressources pour un Traitement Optimisé de la LANGue)"@en ;
+             dcterms:publisher "French ORTOLANG project, TGIR HumaNum" ;
+             dcterms:subject "General"@en ;
+             dcterms:type "Library" ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "Ortolang"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:hasEmail <mailto:contact@ortolang.fr>
+                               ] ;
+             foaf:homepage <https://www.ortolang.fr/market/terminologies> ;
+             mod:status "production" .
+
+
 ###  https://w3id.org/mod#PersonalizationTask
 mod:PersonalizationTask rdf:type owl:NamedIndividual ,
                                  mod:SemanticArtefactTask ;
@@ -6526,6 +8283,91 @@ mod:PersonalizationTask rdf:type owl:NamedIndividual ,
                                    "Tâche de personnalisation"@fr ,
                                    "Tarea de personalización"@es ;
                         skos:definition "OMV: the ontology is used mainly for providing personalized access to information resources. Individual user preferences w.r.t. particular application settings are formally specified by means of an ontology, which, in conjunction with appropriate reasoning services, can be directly integrated to a personalization component for filtering purposes. The usage of ontologies in personalization tasks might be carried out in various forms, from a direct involvement of the user who manually specifies ontological concepts which optimally describe their preferences, to the ontological modelling of user profiles."@en .
+
+
+###  https://w3id.org/mod#Phaidra-Vocabulary-Server
+mod:Phaidra-Vocabulary-Server rdf:type owl:NamedIndividual ,
+                                       mod:SemanticArtefactCatalog ;
+                              dcterms:description "PHAIDRA is the repository for the permanent secure storage of digital assets at the University of Vienna"@en ;
+                              dcterms:publisher "University Vienna" ;
+                              dcterms:source <https://phaidra.univie.ac.at> ;
+                              dcterms:subject "Library science"@en ;
+                              dcterms:type "Repository" ;
+                              rdfs:isDefinedBy <https://w3id.org/mod> ;
+                              rdfs:label "Phaidra Vocabulary Server"@en ;
+                              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                  vcard:hasEmail <mailto:support.phaidra@univie.ac.at>
+                                                ] ;
+                              foaf:homepage <https://vocab.phaidra.org> ;
+                              mod:catalogueTechnology mod:iQvoc ;
+                              mod:status "production" .
+
+
+###  https://w3id.org/mod#Planteome
+mod:Planteome rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalog ;
+              dcterms:description "The Planteome project database and the online resources will provide researchers tools to search and browse and remote access via APIs for semantic integration in annotation tools and data repositories providing resources for plant traits, phenotypes, diseases, genomes, gene expression and genetic diversity data across a wide range of plant species."@en ;
+              dcterms:publisher "Oregon State University" ;
+              dcterms:source <https://pag.confex.com/pag/xxiv/meetingapp.cgi/Paper/19897> ;
+              dcterms:subject "Agricultural science"@en ;
+              dcterms:type "Repository" ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "Planteome"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:fn "Pankaj Jaiswal"
+                                ] ;
+              foaf:homepage <https://planteome.org/> ;
+              mod:status "production" .
+
+
+###  https://w3id.org/mod#Plataforma-de-servicios-terminologicos
+mod:Plataforma-de-servicios-terminologicos rdf:type owl:NamedIndividual ,
+                                                    mod:SemanticArtefactCatalog ;
+                                           dcterms:description "La Plataforma de servicios terminológicos de la Facultad de Filosofía y Letras es un proyecto de la SEUBE (resolución CD2023-441E-UBA-DCT#FFYL de 11/9/2023) desarrollado con el apoyo académico y profesional del departamento de bibliotecología y la coordinación del profesor Diego Ferreyra."@en ;
+                                           dcterms:publisher "FILO, UBA" ;
+                                           dcterms:source <https://terminologias.filo.uba.ar/contacto.php> ;
+                                           dcterms:subject "Ethnic and cultural"@en ;
+                                           dcterms:type "Repository" ;
+                                           rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                           rdfs:label "Plataforma de servicios terminológicos"@en ;
+                                           dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                               vcard:fn "Diego Ferreyra" ;
+                                                               vcard:hasEmail <mailto:tematres@r020.com.ar>
+                                                             ] ;
+                                           foaf:homepage <https://terminologias.filo.uba.ar/> ;
+                                           mod:catalogueTechnology mod:TemaTres ;
+                                           mod:status "production" .
+
+
+###  https://w3id.org/mod#PoolParty-Vocabulary-Hub
+mod:PoolParty-Vocabulary-Hub rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalog ;
+                             dcterms:description "PoolParty is a semantic technology platform . Get an overview of publicly available SKOS taxonomies and OWL ontologies, as well as RDF schemas. Make directly use of it when testing or working with PoolParty Semantic Suite. The PoolParty Semantic Suite is a comprehensive middleware software. It includes a browser-based taxonomy management, thesaurus management, linked data, ontology management, corpus management, extraction and Semantic MiddleWare Configurator."@en ;
+                             dcterms:publisher "Semantic Web Company" ;
+                             dcterms:source <https://help.poolparty.biz/pp2022r2/en/poolparty-overview.html> ,
+                                            <https://www.poolparty.biz/vocabulary-hub> ;
+                             dcterms:subject "General"@en ;
+                             dcterms:type "Listing" ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "PoolParty Vocabulary Hub"@en ;
+                             foaf:homepage <https://www.poolparty.biz/vocabulary-hub> ;
+                             mod:status "production" .
+
+
+###  https://w3id.org/mod#Prefix-cc
+mod:Prefix-cc rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalog ;
+              dcterms:description "The intention of this service is to simplify a common task in the work of RDF developers: remembering and looking up URI prefixes."@en ;
+              dcterms:publisher "DERI Galway" ;
+              dcterms:source <https://prefix.cc/about> ;
+              dcterms:subject "General"@en ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "Prefix.cc"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:fn "Richard Cyganiak"
+                                ] ;
+              foaf:homepage <https://prefix.cc/> ;
+              mod:status "production" .
 
 
 ###  https://w3id.org/mod#Prez
@@ -6576,6 +8418,61 @@ mod:QueryRewritingTask rdf:type owl:NamedIndividual ,
                        skos:definition "OMV: complementary to the query formulation task, this task applies ontologies to semantically optimize query expressions by means of the domain knowledge (constraints, subsumption relations etc.). The task can be interpreted as a particular kind of information filtering. The task is performed automatically; however, it assumes the availability of patterns describing the transformations at query level."@en .
 
 
+###  https://w3id.org/mod#RDA-registry
+mod:RDA-registry rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalog ;
+                 dcterms:description "The RDA Registry contains vocabularies that represent the Resource Description and Access entities, elements, and controlled terminologies as RDA element sets and RDA value vocabularies in Resource Description Framework (RDF)."@en ;
+                 dcterms:publisher "RDA Steering Committee (RSC)" ;
+                 dcterms:source <https://www.rdaregistry.info/rgAbout/> ;
+                 dcterms:subject "Library science"@en ;
+                 dcterms:type "Repository" ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "RDA registry"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:fn "Renate Behrens"
+                                   ] ;
+                 foaf:homepage <https://www.rdaregistry.info/> ;
+                 mod:status "production" .
+
+
+###  https://w3id.org/mod#Realiter
+mod:Realiter rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalog ;
+             dcterms:description "The Pan-Latin Terminology Network is a network of individuals, institutions and organizations from neo-Latin language countries active in terminology. To promote a harmonized development of the Latin languages, taking into account their common origin and the fact that they resort to verbal lexical formation methods and that they use similar formants."@en ;
+             dcterms:publisher "UNIVERSITÀ CATTOLICA del Sacro Cuore, Milano" ;
+             dcterms:source <http://www.realiter.net/fr/presentazione> ;
+             dcterms:subject "General"@en ;
+             dcterms:type "Listing" ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "Realiter"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:hasEmail <mailto:realiter@unicatt.it>
+                               ] ;
+             foaf:homepage <http://www.realiter.net/fr/> ;
+             mod:status "production" .
+
+
+###  https://w3id.org/mod#Research-Vocabulary-Australia
+mod:Research-Vocabulary-Australia rdf:type owl:NamedIndividual ,
+                                           mod:SemanticArtefactCatalog ;
+                                  dcterms:description "Research Vocabularies Australia helps you find, access, and reuse vocabularies for research. Some vocabularies are hosted by the Australian Research Data Commons (ARDC) and can be accessed directly through Research Vocabularies Australia. Otherwise Research Vocabularies Australia provides a link to the vocabulary owner’s web page. Research Vocabularies Australia also allows you to create and/or publish a vocabulary as well as integrate an existing vocabulary into your own system."@en ;
+                                  dcterms:publisher "ARDC" ;
+                                  dcterms:source <https://vocabs.ardc.edu.au/vocabs/page/about> ;
+                                  dcterms:subject "General"@en ;
+                                  dcterms:type "Repository" ;
+                                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                  rdfs:label "Research Vocabulary Australia"@en ;
+                                  dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                      vcard:fn "Simon Cox"
+                                                    ] ,
+                                                    [ rdf:type vcard:Kind ;
+                                                      vcard:fn "Nicholas Carr"
+                                                    ] ;
+                                  foaf:homepage <https://vocabs.ardc.edu.au/> ;
+                                  mod:catalogueTechnology mod:VocPrez ;
+                                  mod:status "production" .
+
+
 ###  https://w3id.org/mod#SAMOD
 mod:SAMOD rdf:type owl:NamedIndividual ,
                    mod:EngineeringMethodology ;
@@ -6609,6 +8506,61 @@ mod:SKOS-Shuttle rdf:type owl:NamedIndividual ,
                  foaf:homepage <https://semweb.solutions/skosshuttle/> .
 
 
+###  https://w3id.org/mod#SPAR-Ontologies
+mod:SPAR-Ontologies rdf:type owl:NamedIndividual ,
+                             mod:SemanticArtefactCatalog ;
+                    dcterms:description "Semantic Publishing and Referencing (SPAR) ontologies is a suite of ontological modules enabling one to record the scholarly publishing domain using Semantic Web technologies."@en ;
+                    dcterms:publisher "University of Bologna and University of Oxford" ;
+                    dcterms:source <https://sparontologies.github.io/article/spar-iswc2018/> ;
+                    dcterms:subject "Library science"@en ;
+                    dcterms:type "Library" ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "SPAR Ontologies"@en ;
+                    dcat:contactPoint [ rdf:type vcard:Kind ;
+                                        vcard:fn "David Shotton"
+                                      ] ,
+                                      [ rdf:type vcard:Kind ;
+                                        vcard:fn "Silvio Peroni"
+                                      ] ;
+                    foaf:homepage <http://www.sparontologies.net> ;
+                    mod:status "production" .
+
+
+###  https://w3id.org/mod#SSH-FAIR-Vocabulary-Registry
+mod:SSH-FAIR-Vocabulary-Registry rdf:type owl:NamedIndividual ,
+                                          mod:SemanticArtefactCatalog ;
+                                 dcterms:description "The SSH FAIR Vocabulary Registry is a one-stop reference service for vocabularies that are relevant to researchers, developers, data managers or curators in the humanities and social sciences research communities. It aims to support them in finding, (re)using, publishing and adding vocabularies to the registry."@en ;
+                                 dcterms:publisher "CLARIAH" ;
+                                 dcterms:source <https://registry.vocabs.clariah.nl/about/> ;
+                                 dcterms:subject "Social science and humanity"@en ;
+                                 dcterms:type "Library" ;
+                                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                 rdfs:label "SSH FAIR Vocabulary Registry"@en ;
+                                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                     vcard:fn "Lulianna van Der Lek"
+                                                   ] ;
+                                 foaf:homepage <https://registry.vocabs.clariah.nl/> ;
+                                 mod:status "production" .
+
+
+###  https://w3id.org/mod#SSHOC-Vocabulary-Service
+mod:SSHOC-Vocabulary-Service rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalog ;
+                             dcterms:description "This is the SSH Vocabulary Commons SKOSMOS instance. It is used to publish vocabularies that are useful for the broad Social Sciences and Humanities (SSH) that are in need of publication and specially results from SSH collaboration project such as the SSHOC project."@en ;
+                             dcterms:publisher "SSHOC (Social Sciences and Humanities Open Cloud) project, funded by UE" ;
+                             dcterms:source <https://vocabs.sshopencloud.eu/> ;
+                             dcterms:subject "Social science and humanity"@en ;
+                             dcterms:type "Repository" ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "SSHOC Vocabulary Service"@en ;
+                             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                 vcard:fn "Daan Broeder"
+                                               ] ;
+                             foaf:homepage <https://vocabs.sshopencloud.eu/browse/> ;
+                             mod:catalogueTechnology mod:Skosmos ;
+                             mod:status "production" .
+
+
 ###  https://w3id.org/mod#Schema
 mod:Schema rdf:type owl:NamedIndividual ,
                     skos:Concept ,
@@ -6621,6 +8573,23 @@ mod:Schema rdf:type owl:NamedIndividual ,
            skos:definition "MOD: semantic artefact that defines the structure (classes, properties) used to describe data, without the expressivity of an ontology."@en .
 
 
+###  https://w3id.org/mod#SchemaScope
+mod:SchemaScope rdf:type owl:NamedIndividual ,
+                         mod:SemanticArtefactCatalog ;
+                dcterms:description """Research data in every field is described with ontologies, controlled vocabularies, metadata schemas and data standards, maintained by different communities and spread across registries such as OLS, BioPortal, the OBO Foundry, Bioregistry and FAIRsharing. SchemaScope brings them into one catalog, organised by domain, shows how they connect across domains, so you can see what exists, which version is current, how FAIR and well maintained it is, and who already uses it.
+Each resource stays with its maintainers. This catalog links to the canonical homepage, repository, download PURL and ontology browsers; it does not copy or re-license their files."""@en ;
+                dcterms:source <https://www.schemascope.org/about/> ;
+                dcterms:subject "General"@en ;
+                dcterms:type "Library" ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                rdfs:label "SchemaScope"@en ;
+                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                    vcard:fn "Tek Raj Chhetri"
+                                  ] ;
+                foaf:homepage <https://www.schemascope.org/> ;
+                mod:status "beta" .
+
+
 ###  https://w3id.org/mod#SearchTask
 mod:SearchTask rdf:type owl:NamedIndividual ,
                         mod:SemanticArtefactTask ;
@@ -6630,6 +8599,27 @@ mod:SearchTask rdf:type owl:NamedIndividual ,
                           "Tâche de recherche"@fr ,
                           "Tarea de búsqueda"@es ;
                skos:definition "OMV: the task characterizes how ontologies are used to refine common keyword-based search algorithms using domain knowledge in form of subsumption relations. Ontology-driven search is usually performed automatically by means of reasoning services handling particular aspects of an ontology representation language."@en .
+
+
+###  https://w3id.org/mod#SemLookP
+mod:SemLookP rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalog ;
+             dcterms:description "The OntoUML FAIR Data Point is the data discovery for everything in the OntoUML/UFO Catalog project. Here you can find metadata about every model and every distribution materializing it, along with all necessary Information and links to access all collected Information."@en ;
+             dcterms:publisher "ZB MED – German Information Centre for Life Sciences" ;
+             dcterms:source <https://scs-ontouml.eemcs.utwente.nl/> ;
+             dcterms:subject "Biology"@en ;
+             dcterms:type "Repository" ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "SemLookP"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:fn "Julian Schneider"
+                               ] ,
+                               [ rdf:type vcard:Kind ;
+                                 vcard:fn "Roman Baum"
+                               ] ;
+             foaf:homepage <https://semanticlookup.zbmed.de/> ;
+             mod:catalogueTechnology mod:OLS ;
+             mod:status "production" .
 
 
 ###  https://w3id.org/mod#ShowVoc
@@ -6645,6 +8635,24 @@ mod:ShowVoc rdf:type owl:NamedIndividual ,
                                 vcard:fn "Armando Stellato"
                               ] ;
             foaf:homepage <https://showvoc.uniroma2.it/> .
+
+
+###  https://w3id.org/mod#ShowVoc-Catalogue
+mod:ShowVoc-Catalogue rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:description "ShowVoc is a web-based, multilingual, platform for publishing and consulting OWL ontologies, SKOS(/XL) thesauri, Ontolex-lemon lexicons and generic RDF datasets. ShowVoc business and data access layers are realized on top of Semantic Turkey, an open-source platform for Knowledge Acquisition and Management realized by the ART Research Group at the University of Rome Tor Vergata. ShowVoc offers a powerful browsing environment, with facilities for inspecting OWL ontologies, SKOS/SKOS-XL thesauri, OntoLex lexicons and any sort of RDF dataset. Cross-dataset features, such as global search and the translation API benefit from the presence of different datasets in order to realize a multilingual resource for term reference and authoritative term translation"@en ;
+                      dcterms:publisher "ART Group, Tor Vergata University" ;
+                      dcterms:source <https://showvoc.uniroma2.it/> ;
+                      dcterms:subject "General"@en ;
+                      dcterms:type "Repository" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "ShowVoc"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:fn "Armando Stellato"
+                                        ] ;
+                      foaf:homepage <https://showvoc.op.europa.eu/> ;
+                      mod:catalogueTechnology mod:ShowVoc ;
+                      mod:status "production" .
 
 
 ###  https://w3id.org/mod#SkoHub
@@ -6677,6 +8685,40 @@ mod:Skosmos rdf:type owl:NamedIndividual ,
             foaf:homepage <https://skosmos.org/> .
 
 
+###  https://w3id.org/mod#Society-of-American-Archivists-Metadata-Directory
+mod:Society-of-American-Archivists-Metadata-Directory rdf:type owl:NamedIndividual ,
+                                                               mod:SemanticArtefactCatalog ;
+                                                      dcterms:description "The Metadata and Digital Object Section (MDOS), formerly Roundtable, is one of the largest sections within SAA. It promotes discussion, education, and collaboration among archivists who are interested in digital archival objects and the metadata that enables their access, management, and preservation."@en ;
+                                                      dcterms:publisher "Society of american archivists" ;
+                                                      dcterms:source <https://www2.archivists.org/groups/metadata-and-digital-object-section> ;
+                                                      dcterms:subject "General"@en ;
+                                                      dcterms:type "Listing" ;
+                                                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                                      rdfs:label "Society of American Archivists Metadata Directory"@en ;
+                                                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                                          vcard:fn "Society of american archivists"
+                                                                        ] ;
+                                                      foaf:homepage <https://www2.archivists.org/groups/metadata-and-digital-object-section/metadata-samples> ;
+                                                      mod:status "production" .
+
+
+###  https://w3id.org/mod#SocioPortal
+mod:SocioPortal rdf:type owl:NamedIndividual ,
+                         mod:SemanticArtefactCatalog ;
+                dcterms:description "(not yet available)"@en ;
+                dcterms:publisher "CESSDA ERIC" ;
+                dcterms:subject "Social science and humanity"@en ;
+                dcterms:type "Repository" ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                rdfs:label "SocioPortal"@en ;
+                dcat:contactPoint [ rdf:type vcard:Kind ;
+                                    vcard:fn "Darren Bell"
+                                  ] ;
+                foaf:homepage <https://socioportal.org/> ;
+                mod:catalogueTechnology mod:OntoPortal ;
+                mod:status "production" .
+
+
 ###  https://w3id.org/mod#SublimeText
 mod:SublimeText rdf:type owl:NamedIndividual ,
                          mod:SemanticArtefactEngineeringTool ;
@@ -6703,6 +8745,27 @@ mod:THEMAS rdf:type owl:NamedIndividual ,
            foaf:homepage <https://www.ics.forth.gr/isl/themas-thesaurus-management-system> .
 
 
+###  https://w3id.org/mod#TIB-Terminology-Service
+mod:TIB-Terminology-Service rdf:type owl:NamedIndividual ,
+                                     mod:SemanticArtefactCatalog ;
+                            dcterms:description "TIB Terminology Service intends to be your one-stop-shop for terminology search, browsing and look-up. In particular, it enables you to 1) Access the latest versions of the most relevant terminologies from chemistry, engineering, architecture and many more domains. 2)Explore domain knowledge via concept hierarchies, find synonyms or translations of terms, look up definitions and retrieve a concept’s persistent identifier. 3) Use TIB Terminology Service data (JSON) in your own service or application via REST API. 4) Publish your own terminology on TIB Terminology Service."@en ;
+                            dcterms:publisher "TIB – Leibniz Information Centre for Science and Technology and University Library." ;
+                            dcterms:source <https://terminology.tib.eu/ts/about> ;
+                            dcterms:subject "General"@en ;
+                            dcterms:type "Repository" ;
+                            rdfs:isDefinedBy <https://w3id.org/mod> ;
+                            rdfs:label "TIB Terminology Service"@en ;
+                            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                vcard:fn "Oliver Koepler"
+                                              ] ,
+                                              [ rdf:type vcard:Kind ;
+                                                vcard:fn "Felix Engel"
+                                              ] ;
+                            foaf:homepage <https://terminology.tib.eu/ts/> ;
+                            mod:catalogueTechnology mod:OLS ;
+                            mod:status "production" .
+
+
 ###  https://w3id.org/mod#TaskOntology
 mod:TaskOntology rdf:type owl:NamedIndividual ,
                           mod:SemanticArtefactType ;
@@ -6712,6 +8775,25 @@ mod:TaskOntology rdf:type owl:NamedIndividual ,
                             "Ontologie de tâche"@fr ,
                             "Ontología de tarea"@es ;
                  skos:definition "OMV: describes generic types of tasks or activities e.g. selling, selecting"@en .
+
+
+###  https://w3id.org/mod#TechnoPortal
+mod:TechnoPortal rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalog ;
+                 dcterms:publisher "OST" ;
+                 dcterms:subject "Engineer"@en ;
+                 dcterms:type "Repository" ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "TechnoPortal"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:fn "Yuriy Marykovskiy"
+                                   ] ,
+                                   [ rdf:type vcard:Kind ;
+                                     vcard:fn "Jean-Paul Calbimonte"
+                                   ] ;
+                 foaf:homepage <https://technoportal.hevs.ch/> ;
+                 mod:catalogueTechnology mod:OntoPortal ;
+                 mod:status "production" .
 
 
 ###  https://w3id.org/mod#TemaTres
@@ -6728,6 +8810,54 @@ mod:TemaTres rdf:type owl:NamedIndividual ,
              foaf:homepage <https://vocabularyserver.com/web/about> .
 
 
+###  https://w3id.org/mod#TemaTres-Vocabulary-Server
+mod:TemaTres-Vocabulary-Server rdf:type owl:NamedIndividual ,
+                                        mod:SemanticArtefactCatalog ;
+                               dcterms:description "TemaTres is an open source vocabulary server, web application to manage and exploit vocabularies, thesauri, taxonomies and formal representations of knowledge"@en ;
+                               dcterms:subject "General"@en ;
+                               dcterms:type "Repository" ;
+                               rdfs:isDefinedBy <https://w3id.org/mod> ;
+                               rdfs:label "TemaTres Vocabulary Server"@en ;
+                               dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                   vcard:fn "Diego Ferreyra" ;
+                                                   vcard:hasEmail <mailto:tematres@r020.com.ar>
+                                                 ] ;
+                               foaf:homepage <https://vocabularyserver.com/> ;
+                               mod:catalogueTechnology mod:TemaTres ;
+                               mod:status "production" .
+
+
+###  https://w3id.org/mod#Termcat
+mod:Termcat rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "We offer open access to our TERMCAT term records, which cover a comprehensive range of specialist fields and can be explored online using our Cercaterm search tool. Browse all our TERMCAT dictionaries as well as terminology offered by other centres of expertise."@en ;
+            dcterms:publisher "Centre de Terminologia, and Generalitat de Catalunya Departament de Cultura" ;
+            dcterms:source <https://www.termcat.cat/en/services> ;
+            dcterms:subject "General"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Termcat"@en ;
+            foaf:homepage <https://www.termcat.cat/ca> ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#Termportalen
+mod:Termportalen rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalog ;
+                 dcterms:description "Termportalen gives free access to Norwegian terminology in a number of subject fields through one search field. It is possible to search for terms across different domains, termbases or languages. The termbases are grouped into overall domains and you may search for terms in either the whole Termportalen.no, in one specific domain, or in a selection of termbases."@en ;
+                 dcterms:publisher "University of Bergen but funded by the Ministry of Education and Research and the Ministry of Culture and Equality" ;
+                 dcterms:source <https://www.termportalen.no> ;
+                 dcterms:subject "General"@en ;
+                 dcterms:type "Repository" ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "Termportalen"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:hasEmail <mailto:termportalen@uib.no>
+                                   ] ;
+                 foaf:homepage <https://www.termportalen.no/> ;
+                 mod:status "beta" .
+
+
 ###  https://w3id.org/mod#Termweb
 mod:Termweb rdf:type owl:NamedIndividual ,
                      mod:SemanticArtefactCatalogueTechnology ;
@@ -6740,6 +8870,22 @@ mod:Termweb rdf:type owl:NamedIndividual ,
                                 vcard:hasEmail <mailto:info.eu@interverbumtech.com>
                               ] ;
             foaf:homepage <https://www.interverbumtech.com/products-services/termweb/> .
+
+
+###  https://w3id.org/mod#Terra-Vocabulary-Linked-Data-Registry
+mod:Terra-Vocabulary-Linked-Data-Registry rdf:type owl:NamedIndividual ,
+                                                   mod:SemanticArtefactCatalog ;
+                                          dcterms:description "Hosts vocabularies for EaSy Data"@en ;
+                                          dcterms:publisher "CNRS, Data Terra" ;
+                                          dcterms:subject "Earth science"@en ;
+                                          dcterms:type "Repository" ;
+                                          rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                          rdfs:label "Terra Vocabulary Linked Data Registry"@en ;
+                                          dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                              vcard:fn "Hélène Bressan"
+                                                            ] ;
+                                          foaf:homepage <https://terra-vocabulary.org/ncl/DataTerraRepositoryFairIncubator> ;
+                                          mod:status "production" .
 
 
 ###  https://w3id.org/mod#TextEdit
@@ -6760,6 +8906,23 @@ mod:TopBraidComposer rdf:type owl:NamedIndividual ,
                      foaf:homepage <https://www.topquadrant.com/> .
 
 
+###  https://w3id.org/mod#UIO-Vocabularies
+mod:UIO-Vocabularies rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:description """data.ub.uio.no is a platform for controlled subject vocabularies as linked open data.
+
+To support search and navigation, we have installed the Skosmos ontology browser from the National Library of Finland"""@en ;
+                     dcterms:publisher "University of Oslo Library" ;
+                     dcterms:source <https://data.ub.uio.no/skosmos/en/about> ;
+                     dcterms:subject "General"@en ;
+                     dcterms:type "Repository" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "UIO Vocabularies"@en ;
+                     foaf:homepage <https://data.ub.uio.no/skosmos/en/> ;
+                     mod:catalogueTechnology mod:Skosmos ;
+                     mod:status "production" .
+
+
 ###  https://w3id.org/mod#UPON
 mod:UPON rdf:type owl:NamedIndividual ,
                   mod:EngineeringMethodology ;
@@ -6767,6 +8930,20 @@ mod:UPON rdf:type owl:NamedIndividual ,
          dcterms:source <https://doi.org/10.1016/j.is.2008.07.002> ;
          rdfs:isDefinedBy <https://w3id.org/mod> ;
          rdfs:label "UPON (Unified Process for ONtology building)"@en .
+
+
+###  https://w3id.org/mod#Unified-Medical-Language-System
+mod:Unified-Medical-Language-System rdf:type owl:NamedIndividual ,
+                                             mod:SemanticArtefactCatalog ;
+                                    dcterms:description "The UMLS integrates and distributes key terminology, classification and coding standards, and associated resources to promote creation of more effective and interoperable biomedical Information systems and services, including electronic health records"@en ;
+                                    dcterms:publisher "National Library of Medicine" ;
+                                    dcterms:source <https://www.nlm.nih.gov/research/umls/index.html> ;
+                                    dcterms:subject "Medecine and health"@en ;
+                                    dcterms:type "Repository" ;
+                                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                                    rdfs:label "Unified Medical Language System (UMLS)"@en ;
+                                    foaf:homepage <https://www.nlm.nih.gov/research/umls/index.html> ;
+                                    mod:status "production" .
 
 
 ###  https://w3id.org/mod#UpperLevelOntology
@@ -6816,12 +8993,51 @@ mod:Vocab rdf:type owl:NamedIndividual ,
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Vocab"@en ;
           dcat:contactPoint [ rdf:type vcard:Kind ;
-                              vcard:fn "Daniel Garijo"
+                              vcard:fn "María Poveda"
                             ] ,
                             [ rdf:type vcard:Kind ;
-                              vcard:fn "María Poveda"
+                              vcard:fn "Daniel Garijo"
                             ] ;
           foaf:homepage <https://github.com/oeg-upm/vocab.linkeddata.es> .
+
+
+###  https://w3id.org/mod#Vocabs-Data-Stations
+mod:Vocabs-Data-Stations rdf:type owl:NamedIndividual ,
+                                  mod:SemanticArtefactCatalog ;
+                         dcterms:publisher "DANS-KNAW" ;
+                         dcterms:subject "General"@en ;
+                         dcterms:type "Repository" ;
+                         rdfs:isDefinedBy <https://w3id.org/mod> ;
+                         rdfs:label "Vocabs Data Stations"@en ;
+                         dcat:contactPoint [ rdf:type vcard:Kind ;
+                                             vcard:fn "Fjodor van Rijsselberg"
+                                           ] ;
+                         foaf:homepage <https://vocabs.datastations.nl/en/> ;
+                         mod:catalogueTechnology mod:Skosmos ;
+                         mod:status "production" .
+
+
+###  https://w3id.org/mod#Vocabulary-Broker
+mod:Vocabulary-Broker rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:description "One goal of the WDC Vocabulary Broker is to facilitate the access to research data by establishing connections between these different metadata vocabularies by means of Semantic Web technologies. Content online, but not maintained."@en ;
+                      dcterms:publisher "GFZ, Potsdam" ;
+                      dcterms:source <http://wdcosf.fh-potsdam.de/about> ;
+                      dcterms:subject "Astronomy"@en ;
+                      dcterms:type "Repository" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "Vocabulary Broker"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:fn "Günther Neher"
+                                        ] ,
+                                        [ rdf:type vcard:Kind ;
+                                          vcard:fn "Toshihiko Iyemori"
+                                        ] ,
+                                        [ rdf:type vcard:Kind ;
+                                          vcard:fn "Bernd Ritschel"
+                                        ] ;
+                      foaf:homepage <http://wdcosf.fh-potsdam.de/> ;
+                      mod:status "production" .
 
 
 ###  https://w3id.org/mod#WebProtege
@@ -6831,6 +9047,77 @@ mod:WebProtege rdf:type owl:NamedIndividual ,
                rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "WebProtégé"@en ;
                foaf:homepage <https://webprotege.stanford.edu/> .
+
+
+###  https://w3id.org/mod#Wind-Energy-Vocabularies
+mod:Wind-Energy-Vocabularies rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalog ;
+                             dcterms:publisher "DTU Wind" ;
+                             dcterms:subject "Engineer"@en ;
+                             dcterms:type "Repository" ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "Wind Energy Vocabularies"@en ;
+                             foaf:homepage <http://data.windenergy.dtu.dk/ontologies/view/en/> ;
+                             mod:catalogueTechnology mod:Skosmos ;
+                             mod:status "production" .
+
+
+###  https://w3id.org/mod#ZBW-Vocabularies
+mod:ZBW-Vocabularies rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalog ;
+                     dcterms:description """As the publisher of the STW Thesaurus for Economics, the ZBW - Leibniz Information Centre for Economics provides experimental economics terminology and authority web services (econ-ws, formerly stw-ws) for use by humans and by machines. The services primarily aim to support resource lookup and query expansion in the context of Information retrieval applications.
+Parts of the delivered data originate from datasets which were created by third parties and shared through open licenses"""@en ;
+                     dcterms:publisher "ZBW - Leibniz Information Centre for Economics" ;
+                     dcterms:source <https://zbw.eu/beta/econ-ws/about> ;
+                     dcterms:subject "Economics"@en ;
+                     dcterms:type "Repository" ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "ZBW Vocabularies"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:hasEmail <mailto:stw@zbw-online.eu>
+                                       ] ,
+                                       [ rdf:type vcard:Kind ;
+                                         vcard:fn "Andreas Oskar Kempf"
+                                       ] ;
+                     foaf:homepage <https://zbw.eu/beta/skosmos/en/> ;
+                     mod:catalogueTechnology mod:Skosmos ;
+                     mod:status "production" .
+
+
+###  https://w3id.org/mod#ZPID-Vocabularies
+mod:ZPID-Vocabularies rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactCatalog ;
+                      dcterms:description "This site makes available the controlled vocabularies used at Leibniz Institute for Psychology (ZPID) in a semantic SKOS format.End users can view, browse, and search the vocabularies for indexing and Information."@en ;
+                      dcterms:publisher "Leibniz Institute for Psychology (ZPID)" ;
+                      dcterms:source <https://vocabs.leibniz-psychology.org/en/> ;
+                      dcterms:subject "General"@en ;
+                      dcterms:type "Repository" ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "ZPID Vocabularies"@en ;
+                      dcat:contactPoint [ rdf:type vcard:Kind ;
+                                          vcard:fn "Tina Trillitzsch" ;
+                                          vcard:hasEmail <mailto:ttr@leibniz-psychology.org>
+                                        ] ;
+                      foaf:homepage <https://vocabs.leibniz-psychology.org/de/> ;
+                      mod:catalogueTechnology mod:Skosmos ;
+                      mod:status "production" .
+
+
+###  https://w3id.org/mod#eLTER-Vocabularies
+mod:eLTER-Vocabularies rdf:type owl:NamedIndividual ,
+                                mod:SemanticArtefactCatalog ;
+                       dcterms:description "Hosts vocabularies for eLTER"@en ;
+                       dcterms:publisher "eLTER" ;
+                       dcterms:subject "Earth science"@en ;
+                       dcterms:type "Repository" ;
+                       rdfs:isDefinedBy <https://w3id.org/mod> ;
+                       rdfs:label "eLTER Vocabularies"@en ;
+                       dcat:contactPoint [ rdf:type vcard:Kind ;
+                                           vcard:fn "Barbara Magagna"
+                                         ] ;
+                       foaf:homepage <https://vocabs.lter-europe.net> ;
+                       mod:catalogueTechnology mod:Skosmos ;
+                       mod:status "beta" .
 
 
 ###  https://w3id.org/mod#eXtremeDesign
@@ -6855,6 +9142,40 @@ mod:iQvoc rdf:type owl:NamedIndividual ,
                               vcard:hasEmail <mailto:info@innoq.com>
                             ] ;
           foaf:homepage <https://iqvoc.net/> .
+
+
+###  https://w3id.org/mod#md-term
+mod:md-term rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalog ;
+            dcterms:description "md:term is the public interface for accessing the controlled vocabularies at museum-digital. The vocabularies are grouped by language and type: museum-digital is working on vocabularies in German and Hungarian. For each language, a vocabulary is offered for actors, places, tags, and times. Additionally, md:term offers access to some external vocabularies."@en ;
+            dcterms:publisher "MUSEUM-DIGITAL" ;
+            dcterms:source <https://term.museum-digital.de/> ;
+            dcterms:subject "Ethnic and cultural"@en ;
+            dcterms:type "Repository" ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "md:term"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:hasEmail <mailto:info@museum-digital.de>
+                              ] ;
+            foaf:homepage <https://term.museum-digital.de/> ;
+            mod:status "production" .
+
+
+###  https://w3id.org/mod#xTree-public
+mod:xTree-public rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalog ;
+                 dcterms:description "Tree.public is the online access point to vocabularies which are edited in xTree, and intended to be shared within the cultural heritage community. The xTree.public portal is maintained by digiCULT-Verbund eG which is also the maintainer of xTree, a web-based application for the collaborative development of knowledge organization systems such as thesauri, classifications, or terminologies."@en ;
+                 dcterms:publisher "digiCULT-Verbund eG" ;
+                 dcterms:source <http://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=/&startNode=&lang=en&d=n&action=start> ;
+                 dcterms:subject "Ethnic and cultural"@en ;
+                 dcterms:type "Repository" ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "xTree public"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:fn "M. Buero"
+                                   ] ;
+                 foaf:homepage <http://xtree-public.digicult-verbund.de/vocnet/> ;
+                 mod:status "production" .
 
 
 ###  https://www.fairsfair.eu
