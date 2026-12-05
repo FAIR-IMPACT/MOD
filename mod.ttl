@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "587892"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "587900"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -6047,7 +6047,7 @@ foaf: rdf:type owl:NamedIndividual ,
 ###  https://orcid.org/0000-0002-2404-1582
 <https://orcid.org/0000-0002-2404-1582> rdf:type owl:NamedIndividual ,
                                                  foaf:Person ;
-                                        foaf:mbox <mailto:jonquet@lirmm.fr> ;
+                                        foaf:mbox <mailto:clement.jonquet@inrae.fr> ;
                                         foaf:name "Clement Jonquet" .
 
 
