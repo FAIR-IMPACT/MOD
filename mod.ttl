@@ -102,7 +102,7 @@
                                      "Metadonnées pour la Description et la publication d'Ontologies"@fr ,
                                      "Metadatos para la Descripción y Publicación de Ontologías"@es ;
                        dcterms:type mod:TaskOntology ;
-                       pav:createdWith <https://protege.stanford.edu/> ;
+                       pav:createdWith mod:Protege ;
                        pav:curatedBy <https://orcid.org/0000-0002-2404-1582> ,
                                      <https://orcid.org/0000-0003-0463-0854> ,
                                      <https://orcid.org/0000-0003-3499-8262> ;
@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "354593"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "386299"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -699,6 +699,52 @@ mod:SemanticArtefactType
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2026-12-05"^^xsd:date ;
                     pav:derivedFrom         omv:OntologyType .
+
+
+###  https://w3id.org/mod#EngineeringTool
+mod:EngineeringTool rdf:type                owl:Class ;
+                    owl:disjointWith        mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ,
+                                            mod:SemanticArtefactCatalogRecord ,
+                                            mod:SemanticArtefactDistribution ,
+                                            mod:SemanticArtefactService ;
+                    rdfs:label              "Engineering Tool"@en ,
+                                            "Outil d'ingénierie"@fr ,
+                                            "Herramienta de ingeniería"@es ;
+                    dcterms:description     "Software tool or technology used to create, edit, manage or publish semantic artefacts or semantic artefact catalogues."@en ,
+                                            "Outil logiciel ou technologie utilisé pour créer, éditer, gérer ou publier des artefacts sémantiques ou des catalogues d'artefacts sémantiques."@fr ,
+                                            "Herramienta de software o tecnología utilizada para crear, editar, gestionar o publicar artefactos semánticos o catálogos de artefactos semánticos."@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+                    dcterms:issued          "2026-12-05"^^xsd:date .
+
+
+###  https://w3id.org/mod#SemanticArtefactEngineeringTool
+mod:SemanticArtefactEngineeringTool
+                    rdf:type                owl:Class ;
+                    rdfs:subClassOf         mod:EngineeringTool ;
+                    rdfs:label              "Semantic Artefact Engineering Tool"@en ,
+                                            "Outil d'ingénierie d'artefacts sémantiques"@fr ,
+                                            "Herramienta de ingeniería de artefactos semánticos"@es ;
+                    dcterms:description     "Software tool used to create or edit semantic artefacts, e.g., ontology or vocabulary editors, text editors or diagram-to-OWL converters."@en ,
+                                            "Outil logiciel utilisé pour créer ou éditer des artefacts sémantiques, par ex. éditeurs d'ontologies ou de vocabulaires, éditeurs de texte ou convertisseurs de diagrammes en OWL."@fr ,
+                                            "Herramienta de software utilizada para crear o editar artefactos semánticos, p. ej. editores de ontologías o vocabularios, editores de texto o conversores de diagramas a OWL."@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+                    dcterms:issued          "2026-12-05"^^xsd:date ;
+                    pav:derivedFrom         omv:OntologyEngineeringTool .
+
+
+###  https://w3id.org/mod#SemanticArtefactCatalogueTechnology
+mod:SemanticArtefactCatalogueTechnology
+                    rdf:type                owl:Class ;
+                    rdfs:subClassOf         mod:EngineeringTool ;
+                    rdfs:label              "Semantic Artefact Catalogue Technology"@en ,
+                                            "Technologie de catalogue d'artefacts sémantiques"@fr ,
+                                            "Tecnología de catálogo de artefactos semánticos"@es ;
+                    dcterms:description     "Software technology on which a semantic artefact catalogue (repository, library, terminology service, etc.) is built, e.g., OntoPortal, OLS or Skosmos."@en ,
+                                            "Technologie logicielle sur laquelle est construit un catalogue d'artefacts sémantiques (dépôt, bibliothèque, service de terminologies, etc.), par ex. OntoPortal, OLS ou Skosmos."@fr ,
+                                            "Tecnología de software sobre la que se construye un catálogo de artefactos semánticos (repositorio, biblioteca, servicio de terminologías, etc.), p. ej. OntoPortal, OLS o Skosmos."@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+                    dcterms:issued          "2026-12-05"^^xsd:date .
 
 
 #################################################################
@@ -1564,7 +1610,8 @@ dcterms:dateSubmitted
 dcat:contactPoint   rdf:type                owl:ObjectProperty ;
                     rdfs:label              "contact point"@en ,
                                             "contact"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefact ,
+                    dcam:domainIncludes     mod:EngineeringTool ,
+                                            mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
                     rdfs:range              [ rdf:type owl:Class ;
                                               owl:unionOf ( vcard:Kind
@@ -2227,6 +2274,7 @@ pav:createdWith     rdf:type                owl:ObjectProperty ;
                                             "crée avec"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      mod:EngineeringTool ;
                     dcterms:description     "PAV: The software/tool used by the creator (pav:createdBy) when making the digital resource, for instance a word processor or an annotation tool. MOD: The tool used for the creation of an ontology. OMV: Information about the tool used to create the ontology. SCHEMA: The object that helped the agent perform the action. E.g. John wrote a book with a pen."@en ;
                     rdfs:isDefinedBy        pav: ;
                     dcterms:issued          "2014-08-28"^^xsd:date ;
@@ -2241,6 +2289,19 @@ pav:createdWith     rdf:type                owl:ObjectProperty ;
                     prov:wasInfluencedBy    fair:R1.2 ,
                                             mod:FAIRsFAIR-Profile-OPTIONAL ,
                                             mod:MIRO-Guideline-E.2 .
+
+
+###  https://w3id.org/mod#catalogueTechnology
+mod:catalogueTechnology
+                    rdf:type                owl:ObjectProperty ;
+                    rdfs:label              "catalogue technology"@en ,
+                                            "technologie du catalogue"@fr ,
+                                            "tecnología del catálogo"@es ;
+                    rdfs:domain             mod:SemanticArtefactCatalog ;
+                    rdfs:range              mod:SemanticArtefactCatalogueTechnology ;
+                    dcterms:description     "MOD: The software technology on which a semantic artefact catalogue is built (e.g., OntoPortal, OLS, Skosmos)."@en ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+                    dcterms:issued          "2026-12-05"^^xsd:date .
 
 
 ###  http://purl.org/dc/terms/accrualMethod
@@ -4380,6 +4441,12 @@ rdfs:member rdf:type owl:ObjectProperty .
 skos:inScheme rdf:type owl:ObjectProperty .
 
 
+###  http://www.w3.org/2006/vcard/ns#hasEmail
+vcard:hasEmail rdf:type owl:ObjectProperty ;
+               rdfs:isDefinedBy <http://www.w3.org/2006/vcard/ns> ;
+               rdfs:label "has email"@en .
+
+
 ###  http://www.w3.org/ns/prov#qualifiedInfluence
 prov:qualifiedInfluence rdf:type owl:ObjectProperty .
 
@@ -4419,6 +4486,12 @@ pav:contributedOn rdf:type owl:DatatypeProperty .
 
 ###  http://purl.org/pav/importedOn
 pav:importedOn rdf:type owl:DatatypeProperty .
+
+
+###  http://www.w3.org/2006/vcard/ns#fn
+vcard:fn rdf:type owl:DatatypeProperty ;
+         rdfs:isDefinedBy <http://www.w3.org/2006/vcard/ns> ;
+         rdfs:label "formatted name"@en .
 
 
 ###  http://xmlns.com/foaf/0.1/name
@@ -5098,11 +5171,6 @@ foaf: rdf:type owl:NamedIndividual .
                                         foaf:name "Yann Le Franc" .
 
 
-###  https://protege.stanford.edu/
-<https://protege.stanford.edu/> rdf:type owl:NamedIndividual ;
-                                rdfs:label "Protégé" .
-
-
 ###  https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl
 <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> rdf:type owl:NamedIndividual .
 
@@ -5241,6 +5309,29 @@ mod:ApplicationOntology rdf:type owl:NamedIndividual ,
                         skos:definition "OMV: describes some domain in an application-dependent manner"@en .
 
 
+###  https://w3id.org/mod#Centree
+mod:Centree rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalogueTechnology ;
+            dcterms:description "SciBite’s ontology management platform CENtree provides a centralised, enterprise-ready resource for ontology management and transforms the experience of maintaining and releasing ontologies for research-led businesses. CENtree combines ease of use with cutting-edge artificial intelligence techniques to assist users, for example, by suggesting possible relationship connections for a given ontology class."@en ;
+            dcterms:publisher "SciBite" ;
+            dcterms:source <https://scibite.com/platform/centree-ontology-management-platform/> ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Centree"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Simon Jupp"
+                              ] ;
+            foaf:homepage <https://scibite.com/platform/centree-ontology-management-platform/> .
+
+
+###  https://w3id.org/mod#Chowlk
+mod:Chowlk rdf:type owl:NamedIndividual ,
+                    mod:SemanticArtefactEngineeringTool ;
+           dcterms:description "Converter that transforms ontology diagrams drawn in the Chowlk visual notation into OWL code, developed by the Ontology Engineering Group (UPM)."@en ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "Chowlk"@en ;
+           foaf:homepage <https://chowlk.linkeddata.es/> .
+
+
 ###  https://w3id.org/mod#ConfigurationTask
 mod:ConfigurationTask rdf:type owl:NamedIndividual ,
                                mod:SemanticArtefactTask ;
@@ -5263,6 +5354,17 @@ mod:CoreOntology rdf:type owl:NamedIndividual ,
                  skos:definition "OMV: describes the most important concepts in a specific domain"@en .
 
 
+###  https://w3id.org/mod#DataHarmonyTaxonomySuite
+mod:DataHarmonyTaxonomySuite rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalogueTechnology ;
+                             dcterms:description "We are experts in the design and delivery of semantic solutions Founded in 1978 and headquartered in Albuquerque, NM, Access Innovations is a pioneer and the industry leader in making information assets easily and automatically discoverable. Our major advantage is our patented, award-winning Data Harmony software combined with the technical expertise to create information discovery systems that meet unique client needs. Access Innovations has built thousands of controlled vocabularies through more than 2,000 client engagements. We deliver clean, well-formed, metadata-enriched content so our clients can reuse, repurpose, store, and find their knowledge assets. We go beyond the standards to build taxonomies and other data control structures as a solid foundation for your information."@en ;
+                             dcterms:publisher "Access Innovations, Inc." ;
+                             dcterms:source <https://www.accessinn.com/about-us/> ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "Data Harmony Taxonomy Suite"@en ;
+                             foaf:homepage <https://www.accessinn.com/data-harmony-products/> .
+
+
 ###  https://w3id.org/mod#DescriptionLogics
 mod:DescriptionLogics rdf:type owl:NamedIndividual ,
                                mod:KnowledgeRepresentationParadigm ;
@@ -5282,6 +5384,15 @@ mod:DomainOntology rdf:type owl:NamedIndividual ,
                               "Ontologie de domaine"@fr ,
                               "Ontología de dominio"@es ;
                    skos:definition "OMV: describes some domain of the world"@en .
+
+
+###  https://w3id.org/mod#Emacs
+mod:Emacs rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactEngineeringTool ;
+          dcterms:description "Extensible, customizable free text editor (GNU Emacs)."@en ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "Emacs"@en ;
+          foaf:homepage <https://www.gnu.org/software/emacs/> .
 
 
 ###  https://w3id.org/mod#FAIRsFAIR-Profile-MANDATORY
@@ -5321,6 +5432,15 @@ mod:FirstOrderLogic rdf:type owl:NamedIndividual ,
                                "Logique du premier ordre"@fr ,
                                "Lógica de primer orden"@es ;
                     skos:definition "MOD: knowledge represented with first-order logic axioms."@en .
+
+
+###  https://w3id.org/mod#FluentEditor
+mod:FluentEditor rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactEngineeringTool ;
+                 dcterms:description "Ontology editor based on a controlled natural language, developed by Cognitum."@en ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "FluentEditor"@en ;
+                 foaf:homepage <https://www.cognitum.eu/semantics/fluenteditor/> .
 
 
 ###  https://w3id.org/mod#Frames
@@ -5606,15 +5726,135 @@ mod:MediationTask rdf:type owl:NamedIndividual ,
                   skos:definition "OMV: the ontology is built to reduce the ambiguities between communicating human or machine agents. It can act as a normative model which formally and clearly defines the meaning of the terms employed in agent interactions. In the context of programmed agents, the task is envisioned to be performed automatically."@en .
 
 
-###  https://w3id.org/mod#OWL-Ontology
-mod:OWL-Ontology rdf:type owl:NamedIndividual ,
-                          mod:KnowledgeRepresentationParadigm ;
-                 rdfs:comment "Deprecated in MOD 3.4: OWL is a representation language; use mod:DescriptionLogics."@en ;
+###  https://w3id.org/mod#OCLC-TerminologyServices
+mod:OCLC-TerminologyServices rdf:type owl:NamedIndividual ,
+                                      mod:SemanticArtefactCatalogueTechnology ;
+                             dcterms:description "The Terminology Services prototype uses library and web standards to make the terms, relationships, descriptions, and other information in controlled vocabularies available as resources on the web."@en ;
+                             dcterms:publisher "OCLC" ;
+                             dcterms:source <https://www.oclc.org/content/dam/research/activities/termservices/resources/termservices-overview.pdf> ;
+                             rdfs:comment "Retired technology (no longer maintained)."@en ;
+                             rdfs:isDefinedBy <https://w3id.org/mod> ;
+                             rdfs:label "OCLC Terminology Services"@en ;
+                             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                                 vcard:hasEmail <mailto:oclc@oclc.org>
+                                               ] ;
+                             foaf:homepage <http://tspilot.oclc.org/resources/> .
+
+
+###  https://w3id.org/mod#OLS
+mod:OLS rdf:type owl:NamedIndividual ,
+                 mod:SemanticArtefactCatalogueTechnology ;
+        dcterms:description "The Ontology Lookup Service (OLS) is a repository for biomedical ontologies that aims to provide a single point of access to the latest ontology versions. You can browse the ontologies through the website as well as programmatically via the OLS API. OLS is developed and maintained by the Samples, Phenotypes and Ontologies Team (SPOT)  at EMBL-EBI."@en ;
+        dcterms:publisher "EBI" ;
+        dcterms:source <https://www.ebi.ac.uk/ols4> ;
+        doap:repository <https://github.com/EBISPOT/ols4> ;
+        rdfs:isDefinedBy <https://w3id.org/mod> ;
+        rdfs:label "OLS"@en ;
+        dcat:contactPoint [ rdf:type vcard:Kind ;
+                            vcard:fn "Henriette Harmse"
+                          ] ;
+        foaf:homepage <https://github.com/EBISPOT/ols4> .
+
+
+###  https://w3id.org/mod#ONKI-SKOS-Server
+mod:ONKI-SKOS-Server rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactCatalogueTechnology ;
+                     dcterms:description "ONKI SKOS is a server for lightweight vocabularies in SKOS and ontologies in RDFS/OWL format. Using ONKI SKOS, a vocabulary with related AJAX mash-up and Web Service support can be published and used in applications cost-efficiently with very little extra work."@en ;
+                     dcterms:publisher "Aalto University" ;
+                     dcterms:source <https://seco.cs.aalto.fi/services/onkiskos/> ;
+                     doap:repository <https://seco.cs.aalto.fi/services/onkiskos/onki-skos-20121221.zip> ;
+                     rdfs:comment "Retired technology (no longer maintained)."@en ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "ONKI SKOS Server"@en ;
+                     dcat:contactPoint [ rdf:type vcard:Kind ;
+                                         vcard:fn "Jouni Tuominen"
+                                       ] ;
+                     foaf:homepage <https://seco.cs.aalto.fi/services/onkiskos/> .
+
+
+###  https://w3id.org/mod#ORR
+mod:ORR rdf:type owl:NamedIndividual ,
+                 mod:SemanticArtefactCatalogueTechnology ;
+        dcterms:description "Developed by MMI1, the Ontology Registry and Repository (ORR) is a web application and service to create, update, access, and map ontologies and their terms. Funding for the version 3 modifications to the ORR software were provided by the EarthCube X-DOMES Project."@en ;
+        dcterms:source <https://mmisw.org/orrdoc/about/> ;
+        doap:repository <https://github.com/mmisw> ;
+        rdfs:isDefinedBy <https://w3id.org/mod> ;
+        rdfs:label "ORR"@en ;
+        dcat:contactPoint [ rdf:type vcard:Kind ;
+                            vcard:fn "Carlos Rueda" ;
+                            vcard:hasEmail <mailto:carueda@gmail.com>
+                          ] ;
+        foaf:homepage <https://mmisw.org/orrdoc/about/> .
+
+
+###  https://w3id.org/mod#Onto4ALL
+mod:Onto4ALL rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactEngineeringTool ;
+             dcterms:description "Web-based graphical ontology editor designed for all kinds of information users."@en ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "Onto4ALL"@en ;
+             foaf:homepage <https://github.com/Piazzi/Onto4ALL> .
+
+
+###  https://w3id.org/mod#OntoPortal
+mod:OntoPortal rdf:type owl:NamedIndividual ,
+                        mod:SemanticArtefactCatalogueTechnology ;
+               dcterms:description "The OntoPortal Alliance (https://ontoportal.org) is a consortium of several research and infrastructure teams and a company dedicated to promoting the development of ontology repositories—in science and other disciplines—based on the open, collaboratively developed OntoPortal open-source software. Teams in the Alliance develop and maintain several openly accessible ontology repositories and semantic artefact catalogues. These ontology repositories include BioPortal, the primary and historical source of OntoPortal code, but also AgroPortal, EcoPortal, MatPortal and more. The OntoPortal Alliance's original motivation and vision was to reuse outcomes and experiences obtained in the biomedical domain—an area where the use of ontologies has always been important—to serve and advance other scientific disciplines."@en ;
+               dcterms:publisher "OntoPortal Alliance" ;
+               dcterms:source <https://dx.doi.org/10.1007/978-3-031-47243-5_3> ;
+               doap:repository <https://github.com/ontoportal> ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "OntoPortal"@en ;
+               dcat:contactPoint [ rdf:type vcard:Kind ;
+                                   vcard:fn "Clement Jonquet"
+                                 ] ;
+               foaf:homepage <https://ontoportal.org/> .
+
+
+###  https://w3id.org/mod#OntoStudio-X
+mod:OntoStudio-X rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactEngineeringTool ;
+                 dcterms:description "Commercial ontology modelling environment by semafora systems, successor of OntoStudio."@en ;
+                 pav:derivedFrom omv:OntoStudio ;
                  rdfs:isDefinedBy <https://w3id.org/mod> ;
-                 rdfs:label "OWL Ontology"@en ,
-                            "Ontologie OWL"@fr ,
-                            "Ontología OWL"@es ;
-                 owl:deprecated "true"^^xsd:boolean .
+                 rdfs:label "OntoStudio-X"@en ;
+                 foaf:homepage <https://semafora-systems.com/ontobroker-and-ontostudio-x> .
+
+
+###  https://w3id.org/mod#Ontosphere
+mod:Ontosphere rdf:type owl:NamedIndividual ,
+                        mod:SemanticArtefactEngineeringTool ;
+               dcterms:description "Zero-install, browser-based Semantic Web workbench with in-browser OWL 2 DL reasoning."@en ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "Ontosphere"@en ;
+               foaf:homepage <https://github.com/thhanke/ontosphere> .
+
+
+###  https://w3id.org/mod#OpenSKOS
+mod:OpenSKOS rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalogueTechnology ;
+             dcterms:description "OpenSKOS is a CATCHPlus project. It provides API's on SKOS (Simple Knowledge Organization System). You can either join OpenSKOS as a \"tenant\" in a SaaS (Software as a Service) construction, or you can download the source code and run your own instance of this software."@en ;
+             dcterms:publisher "CATCHPlus" ;
+             dcterms:source <http://openskos.org/#what-is-OpenSKOS> ;
+             rdfs:comment "Retired technology (no longer maintained)."@en ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "OpenSKOS"@en ;
+             foaf:homepage <http://openskos.org/> .
+
+
+###  https://w3id.org/mod#OpenTheso
+mod:OpenTheso rdf:type owl:NamedIndividual ,
+                       mod:SemanticArtefactCatalogueTechnology ;
+              dcterms:description "Opentheso is a multilingual and multi-hierarchical thesaurus manager. It complies with ISO 25964-1:2011 and ISO 25964-2:2012 (Information and documentation. Thesaurus and interoperability with other vocabularies). It is distributed as open source under the CeCILL_C license, a free French law license compatible with the GNU GPL license.Created in 2005 at the request of the Federation and Resources on Antiquity (GDS Frantiq), for the management of the Pactols thesaurus, it is today positioned as a generic tool offered in the TGIR Huma-Num service grid. It is developed under the direction of Miled Rousset, head of the Web Semantics and Thesauri (WST) technological platform at the Maison de l’Orient et de la Méditerranée (MOM) and IT director of GDS Frantiq."@en ;
+              dcterms:publisher "MSH-MOM (Maison de l'Orient et de la Méditerranée)" ;
+              dcterms:source <https://opentheso.hypotheses.org/> ;
+              doap:repository <https://github.com/miledrousset/Opentheso2> ;
+              rdfs:isDefinedBy <https://w3id.org/mod> ;
+              rdfs:label "OpenTheso"@en ;
+              dcat:contactPoint [ rdf:type vcard:Kind ;
+                                  vcard:fn "Miled Rousset"
+                                ] ;
+              foaf:homepage <https://opentheso.hypotheses.org/> .
 
 
 ###  https://w3id.org/mod#PersonalizationTask
@@ -5626,6 +5866,32 @@ mod:PersonalizationTask rdf:type owl:NamedIndividual ,
                                    "Tâche de personnalisation"@fr ,
                                    "Tarea de personalización"@es ;
                         skos:definition "OMV: the ontology is used mainly for providing personalized access to information resources. Individual user preferences w.r.t. particular application settings are formally specified by means of an ontology, which, in conjunction with appropriate reasoning services, can be directly integrated to a personalization component for filtering purposes. The usage of ontologies in personalization tasks might be carried out in various forms, from a direct involvement of the user who manually specifies ontological concepts which optimally describe their preferences, to the ontological modelling of user profiles."@en .
+
+
+###  https://w3id.org/mod#Prez
+mod:Prez rdf:type owl:NamedIndividual ,
+                  mod:SemanticArtefactCatalogueTechnology ;
+         dcterms:description "Prez is a data-configurable Linked Data API framework that delivers profiles of Knowledge Graph data according to the Content Negotiation by Profile standard."@en ;
+         dcterms:publisher "KurrawongAI" ;
+         dcterms:source <https://github.com/RDFLib/Prez> ;
+         doap:repository <https://github.com/RDFLib/Prez> ;
+         rdfs:isDefinedBy <https://w3id.org/mod> ;
+         rdfs:label "Prez"@en ;
+         dcat:contactPoint [ rdf:type vcard:Kind ;
+                             vcard:fn "Nicholas Car" ;
+                             vcard:hasEmail <mailto:nick@kurrawong.ai>
+                           ] ;
+         foaf:homepage <https://github.com/RDFLib/Prez> .
+
+
+###  https://w3id.org/mod#Protege
+mod:Protege rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactEngineeringTool ;
+            dcterms:description "Free, open-source desktop ontology editor developed at Stanford University."@en ;
+            pav:derivedFrom <http://omv.ontoware.org/2005/05/ontology#Protégé> ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Protégé"@en ;
+            foaf:homepage <https://protege.stanford.edu/> .
 
 
 ###  https://w3id.org/mod#QueryFormulationTask
@@ -5660,6 +5926,20 @@ mod:SKOS-Model rdf:type owl:NamedIndividual ,
                skos:definition "MOD: knowledge organized as SKOS concepts and concept schemes (thesauri, classifications, taxonomies)."@en .
 
 
+###  https://w3id.org/mod#SKOS-Shuttle
+mod:SKOS-Shuttle rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactCatalogueTechnology ;
+                 dcterms:description "SKOS Shuttle is a Blockchain secured service which enables you to work with (and combine) SKOS thesauri in remote and locally."@en ;
+                 dcterms:publisher "SemWeb Solutions" ;
+                 dcterms:source <https://semweb.solutions/skosshuttle/> ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "SKOS Shuttle"@en ;
+                 dcat:contactPoint [ rdf:type vcard:Kind ;
+                                     vcard:fn "Fabio Ricci"
+                                   ] ;
+                 foaf:homepage <https://semweb.solutions/skosshuttle/> .
+
+
 ###  https://w3id.org/mod#Schema
 mod:Schema rdf:type owl:NamedIndividual ,
                     skos:Concept ,
@@ -5683,6 +5963,77 @@ mod:SearchTask rdf:type owl:NamedIndividual ,
                skos:definition "OMV: the task characterizes how ontologies are used to refine common keyword-based search algorithms using domain knowledge in form of subsumption relations. Ontology-driven search is usually performed automatically by means of reasoning services handling particular aspects of an ontology representation language."@en .
 
 
+###  https://w3id.org/mod#ShowVoc
+mod:ShowVoc rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalogueTechnology ;
+            dcterms:description "ShowVoc is a web-based, multilingual, platform for publishing and consulting OWL ontologies, SKOS(/XL) thesauri, Ontolex-lemon lexicons and generic RDF datasets. ShowVoc business and data access layers are realized on top of Semantic Turkey, an open-source platform for Knowledge Acquisition and Management realized by the ART Research Group at the University of Rome Tor Vergata. ShowVoc offers a powerful browsing environment, with facilities for inspecting OWL ontologies, SKOS/SKOS-XL thesauri, OntoLex lexicons and any sort of RDF dataset. Cross-dataset features, such as global search and the translation API benefit from the presence of different datasets in order to realize a multilingual resource for term reference and authoritative term translation"@en ;
+            dcterms:publisher "ART Group, Tor Vergata University" ;
+            dcterms:source <https://showvoc.uniroma2.it/> ;
+            doap:repository <https://bitbucket.org/art-uniroma2/showvoc/src/master/> ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "ShowVoc"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Armando Stellato"
+                              ] ;
+            foaf:homepage <https://showvoc.uniroma2.it/> .
+
+
+###  https://w3id.org/mod#SkoHub
+mod:SkoHub rdf:type owl:NamedIndividual ,
+                    mod:SemanticArtefactCatalogueTechnology ;
+           dcterms:description "SkoHub enables easy management and publication of SKOS vocabularies, widely used in knowledge organization systems across libraries, archives, and educational institutions. By leveraging our tools, users can quickly transform their vocabularies into machine- and human-readable formats using Git-based workflows."@en ;
+           dcterms:publisher "North-Rhine Westphalian Library Service Centre (hbz)" ;
+           dcterms:source <https://skohub.io/> ;
+           doap:repository <https://github.com/skohub-io> ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "SkoHub"@en ;
+           dcat:contactPoint [ rdf:type vcard:Kind ;
+                               vcard:hasEmail <mailto:skohub@hbz-nrw.de>
+                             ] ;
+           foaf:homepage <https://skohub.io/> .
+
+
+###  https://w3id.org/mod#Skosmos
+mod:Skosmos rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalogueTechnology ;
+            dcterms:description "Open source web-based SKOS browser and publishing tool Features; search and browse vocabularies, alphabetical index, thematic index, structured concept display, visualized concept hierarchy, multilingual user interface, Access to controlled vocabularies for indexing, information retrieval and vocabulary development."@en ;
+            dcterms:publisher "National Library of Finland" ;
+            dcterms:source <https://skosmos.org/> ;
+            doap:repository <https://github.com/NatLibFi/Skosmos> ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Skosmos"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Osma Suominen"
+                              ] ;
+            foaf:homepage <https://skosmos.org/> .
+
+
+###  https://w3id.org/mod#SublimeText
+mod:SublimeText rdf:type owl:NamedIndividual ,
+                         mod:SemanticArtefactEngineeringTool ;
+                dcterms:description "General-purpose text and code editor."@en ;
+                rdfs:isDefinedBy <https://w3id.org/mod> ;
+                rdfs:label "Sublime Text"@en ;
+                foaf:homepage <https://www.sublimetext.com/> .
+
+
+###  https://w3id.org/mod#THEMAS
+mod:THEMAS rdf:type owl:NamedIndividual ,
+                    mod:SemanticArtefactCatalogueTechnology ;
+           dcterms:description "Thesaurus Management System – THEMAS, is an open source Web based system for creating, managing and administering multi-faceted multilingual thesauri according to the principles of ISO 25964-1 and ISO 25964-2 standards."@en ;
+           dcterms:publisher "FORTH" ;
+           dcterms:source <https://projects.ics.forth.gr/isl/cci/demos/brochures/ISL_16.%20THEMAS.pdf> ;
+           doap:repository <https://github.com/isl/THEMAS> ;
+           rdfs:comment "Retired technology (no longer maintained)."@en ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "THEMAS"@en ;
+           dcat:contactPoint [ rdf:type vcard:Kind ;
+                               vcard:fn "Elias Tzortzakakis" ;
+                               vcard:hasEmail <mailto:tzortzak@ics.forth.gr>
+                             ] ;
+           foaf:homepage <https://www.ics.forth.gr/isl/themas-thesaurus-management-system> .
+
+
 ###  https://w3id.org/mod#TaskOntology
 mod:TaskOntology rdf:type owl:NamedIndividual ,
                           mod:SemanticArtefactType ;
@@ -5694,6 +6045,52 @@ mod:TaskOntology rdf:type owl:NamedIndividual ,
                  skos:definition "OMV: describes generic types of tasks or activities e.g. selling, selecting"@en .
 
 
+###  https://w3id.org/mod#TemaTres
+mod:TemaTres rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactCatalogueTechnology ;
+             dcterms:description "TemaTres is an open source vocabulary server, web application to manage and exploit vocabularies, thesauri, taxonomies and formal representations of knowledge"@en ;
+             dcterms:source <https://vocabularyserver.com/web/about> ;
+             doap:repository <https://github.com/tematres/TemaTres-Vocabulary-Server/> ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "TemaTres"@en ;
+             dcat:contactPoint [ rdf:type vcard:Kind ;
+                                 vcard:fn "Diego Ferreyra"
+                               ] ;
+             foaf:homepage <https://vocabularyserver.com/web/about> .
+
+
+###  https://w3id.org/mod#Termweb
+mod:Termweb rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalogueTechnology ;
+            dcterms:description "There are many things that make a great terminology management platform. It must be powerful—with updated processing capabilities that allow it to quickly handle complex data at high volumes. And it should be inherently versatile: full of new features that lets users work the way they want to work, from any location and in any environment. But most of all, it should be user-friendly, so that anyone in your organization can feel comfortable using it. That’s what makes TermWeb 4 the most advanced terminology management software available today."@en ;
+            dcterms:publisher "Interverbum Technology" ;
+            dcterms:source <https://www.interverbumtech.com/products-services/termweb/> ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "Termweb"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:hasEmail <mailto:info.eu@interverbumtech.com>
+                              ] ;
+            foaf:homepage <https://www.interverbumtech.com/products-services/termweb/> .
+
+
+###  https://w3id.org/mod#TextEdit
+mod:TextEdit rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactEngineeringTool ;
+             dcterms:description "Plain text editor shipped with macOS."@en ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "TextEdit"@en ;
+             foaf:homepage <https://support.apple.com/guide/textedit/welcome/mac> .
+
+
+###  https://w3id.org/mod#TopBraidComposer
+mod:TopBraidComposer rdf:type owl:NamedIndividual ,
+                              mod:SemanticArtefactEngineeringTool ;
+                     dcterms:description "Commercial ontology and RDF modelling environment by TopQuadrant (now discontinued, superseded by TopBraid EDG)."@en ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "TopBraid Composer"@en ;
+                     foaf:homepage <https://www.topquadrant.com/> .
+
+
 ###  https://w3id.org/mod#UpperLevelOntology
 mod:UpperLevelOntology rdf:type owl:NamedIndividual ,
                                 mod:SemanticArtefactType ;
@@ -5703,6 +6100,74 @@ mod:UpperLevelOntology rdf:type owl:NamedIndividual ,
                                   "Ontologie de haut niveau"@fr ,
                                   "Ontología de nivel superior"@es ;
                        skos:definition "OMV: describes general, domain-independent concepts e.g. space, time"@en .
+
+
+###  https://w3id.org/mod#VocBench
+mod:VocBench rdf:type owl:NamedIndividual ,
+                      mod:SemanticArtefactEngineeringTool ;
+             dcterms:description "Collaborative web-based editor for OWL ontologies, SKOS(-XL) thesauri, OntoLex-Lemon lexicons and RDF datasets, developed at the University of Rome Tor Vergata."@en ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "VocBench"@en ;
+             foaf:homepage <https://vocbench.uniroma2.it/> .
+
+
+###  https://w3id.org/mod#VocPrez
+mod:VocPrez rdf:type owl:NamedIndividual ,
+                     mod:SemanticArtefactCatalogueTechnology ;
+            dcterms:description "A read-only web delivery system for Simple Knowledge Organization System (SKOS)-formulated RDF vocabularies."@en ;
+            dcterms:publisher "KurrawongAI" ;
+            dcterms:source <https://rdflib.dev/VocPrez/> ;
+            doap:repository <https://github.com/RDFLib/VocPrez/> ;
+            rdfs:comment "Retired technology (no longer maintained)."@en ;
+            rdfs:isDefinedBy <https://w3id.org/mod> ;
+            rdfs:label "VocPrez"@en ;
+            dcat:contactPoint [ rdf:type vcard:Kind ;
+                                vcard:fn "Nicholas Car" ;
+                                vcard:hasEmail <mailto:nick@kurrawong.ai>
+                              ] ;
+            foaf:homepage <https://rdflib.dev/VocPrez/> .
+
+
+###  https://w3id.org/mod#Vocab
+mod:Vocab rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalogueTechnology ;
+          dcterms:description "This repository contains the source code for generating the website published at http://vocab.linkeddata.es If you want to add a new vocabulary to the site you only need to include its URI in the Vocabularies CSV"@en ;
+          dcterms:publisher "Universidad Politécnica de Madrid" ;
+          dcterms:source <https://github.com/oeg-upm/vocab.linkeddata.es> ;
+          doap:repository <https://github.com/oeg-upm/vocab.linkeddata.es> ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "Vocab"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:fn "Daniel Garijo"
+                            ] ,
+                            [ rdf:type vcard:Kind ;
+                              vcard:fn "María Poveda"
+                            ] ;
+          foaf:homepage <https://github.com/oeg-upm/vocab.linkeddata.es> .
+
+
+###  https://w3id.org/mod#WebProtege
+mod:WebProtege rdf:type owl:NamedIndividual ,
+                        mod:SemanticArtefactEngineeringTool ;
+               dcterms:description "Free, open-source collaborative web-based ontology development environment developed at Stanford University."@en ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "WebProtégé"@en ;
+               foaf:homepage <https://webprotege.stanford.edu/> .
+
+
+###  https://w3id.org/mod#iQvoc
+mod:iQvoc rdf:type owl:NamedIndividual ,
+                   mod:SemanticArtefactCatalogueTechnology ;
+          dcterms:description "iQvoc supports vocabularies that are common to many knowledge organisation systems, such as: Thesauri Taxonomies, Classification schemes, Subject heading systems"@en ;
+          dcterms:publisher "innoQ Deutschland GmbH" ;
+          dcterms:source <https://iqvoc.net/> ;
+          doap:repository <https://github.com/innoq/iqvoc> ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "iQvoc"@en ;
+          dcat:contactPoint [ rdf:type vcard:Kind ;
+                              vcard:hasEmail <mailto:info@innoq.com>
+                            ] ;
+          foaf:homepage <https://iqvoc.net/> .
 
 
 ###  https://www.fairsfair.eu
@@ -5730,5 +6195,6 @@ mod:UpperLevelOntology rdf:type owl:NamedIndividual ,
                 mod:FormalityLevel
                 mod:Syntax
                 mod:SemanticArtefactType
+                mod:EngineeringTool
               )
 ] .
