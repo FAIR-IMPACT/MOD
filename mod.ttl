@@ -30,6 +30,7 @@
 @base <https://w3id.org/mod> .
 @prefix nkostype: <http://w3id.org/nkos/nkostype#> .
 @prefix formats: <http://www.w3.org/ns/formats/> .
+@prefix spdx: <http://spdx.org/licenses/> .
 
 <https://w3id.org/mod> rdf:type owl:Ontology ,
                                 mod:SemanticArtefact ,
@@ -84,7 +85,7 @@
                        dcterms:language <http://lexvo.org/id/iso639-1/en> ,
                                         <http://lexvo.org/id/iso639-1/es> ,
                                         <http://lexvo.org/id/iso639-1/fr> ;
-                       dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
+                       dcterms:license spdx:CC-BY-4.0 ;
                        dcterms:modified "2026-12-04" ;
                        dcterms:publisher <https://ror.org/00q2w1j53> ,
                                          <https://ror.org/051escj72> ;
@@ -144,7 +145,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "386299"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "390849"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -4508,6 +4509,12 @@ cc:Work rdf:type owl:Class ;
         rdfs:label "Work"@en-US .
 
 
+###  http://purl.org/dc/terms/LicenseDocument
+dcterms:LicenseDocument rdf:type owl:Class ;
+                        rdfs:isDefinedBy dcterms: ;
+                        rdfs:label "License Document"@en .
+
+
 ###  http://rdfs.org/ns/void#Dataset
 void:Dataset rdf:type owl:Class ;
              rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
@@ -4743,6 +4750,102 @@ vann: rdf:type owl:NamedIndividual .
 
 ###  http://purl.org/vocommons/voaf
 <http://purl.org/vocommons/voaf> rdf:type owl:NamedIndividual .
+
+
+###  http://spdx.org/licenses/CC-BY-3.0
+spdx:CC-BY-3.0 rdf:type dcterms:LicenseDocument ,
+                        owl:NamedIndividual ;
+               rdfs:isDefinedBy spdx: ;
+               rdfs:label "Creative Commons Attribution 3.0 Unported (CC-BY-3.0)"@en ;
+               rdfs:seeAlso <https://spdx.org/licenses/CC-BY-3.0.html> .
+
+
+###  http://spdx.org/licenses/CC-BY-4.0
+spdx:CC-BY-4.0 rdf:type dcterms:LicenseDocument ,
+                        owl:NamedIndividual ;
+               rdfs:isDefinedBy spdx: ;
+               rdfs:label "Creative Commons Attribution 4.0 International (CC-BY-4.0)"@en ;
+               rdfs:seeAlso <https://spdx.org/licenses/CC-BY-4.0.html> .
+
+
+###  http://spdx.org/licenses/CC-BY-NC-4.0
+spdx:CC-BY-NC-4.0 rdf:type dcterms:LicenseDocument ,
+                           owl:NamedIndividual ;
+                  rdfs:isDefinedBy spdx: ;
+                  rdfs:label "Creative Commons Attribution Non Commercial 4.0 International (CC-BY-NC-4.0)"@en ;
+                  rdfs:seeAlso <https://spdx.org/licenses/CC-BY-NC-4.0.html> .
+
+
+###  http://spdx.org/licenses/CC-BY-NC-ND-4.0
+spdx:CC-BY-NC-ND-4.0 rdf:type dcterms:LicenseDocument ,
+                              owl:NamedIndividual ;
+                     rdfs:isDefinedBy spdx: ;
+                     rdfs:label "Creative Commons Attribution Non Commercial No Derivatives 4.0 International (CC-BY-NC-ND-4.0)"@en ;
+                     rdfs:seeAlso <https://spdx.org/licenses/CC-BY-NC-ND-4.0.html> .
+
+
+###  http://spdx.org/licenses/CC-BY-NC-SA-4.0
+spdx:CC-BY-NC-SA-4.0 rdf:type dcterms:LicenseDocument ,
+                              owl:NamedIndividual ;
+                     rdfs:isDefinedBy spdx: ;
+                     rdfs:label "Creative Commons Attribution Non Commercial Share Alike 4.0 International (CC-BY-NC-SA-4.0)"@en ;
+                     rdfs:seeAlso <https://spdx.org/licenses/CC-BY-NC-SA-4.0.html> .
+
+
+###  http://spdx.org/licenses/CC-BY-ND-4.0
+spdx:CC-BY-ND-4.0 rdf:type dcterms:LicenseDocument ,
+                           owl:NamedIndividual ;
+                  rdfs:isDefinedBy spdx: ;
+                  rdfs:label "Creative Commons Attribution No Derivatives 4.0 International (CC-BY-ND-4.0)"@en ;
+                  rdfs:seeAlso <https://spdx.org/licenses/CC-BY-ND-4.0.html> .
+
+
+###  http://spdx.org/licenses/CC-BY-SA-4.0
+spdx:CC-BY-SA-4.0 rdf:type dcterms:LicenseDocument ,
+                           owl:NamedIndividual ;
+                  rdfs:isDefinedBy spdx: ;
+                  rdfs:label "Creative Commons Attribution Share Alike 4.0 International (CC-BY-SA-4.0)"@en ;
+                  rdfs:seeAlso <https://spdx.org/licenses/CC-BY-SA-4.0.html> .
+
+
+###  http://spdx.org/licenses/CC0-1.0
+spdx:CC0-1.0 rdf:type dcterms:LicenseDocument ,
+                      owl:NamedIndividual ;
+             rdfs:isDefinedBy spdx: ;
+             rdfs:label "Creative Commons Zero v1.0 Universal (CC0-1.0)"@en ;
+             rdfs:seeAlso <https://spdx.org/licenses/CC0-1.0.html> .
+
+
+###  http://spdx.org/licenses/ODC-By-1.0
+spdx:ODC-By-1.0 rdf:type dcterms:LicenseDocument ,
+                         owl:NamedIndividual ;
+                rdfs:isDefinedBy spdx: ;
+                rdfs:label "Open Data Commons Attribution License v1.0 (ODC-By-1.0)"@en ;
+                rdfs:seeAlso <https://spdx.org/licenses/ODC-By-1.0.html> .
+
+
+###  http://spdx.org/licenses/ODbL-1.0
+spdx:ODbL-1.0 rdf:type dcterms:LicenseDocument ,
+                       owl:NamedIndividual ;
+              rdfs:isDefinedBy spdx: ;
+              rdfs:label "Open Data Commons Open Database License v1.0 (ODbL-1.0)"@en ;
+              rdfs:seeAlso <https://spdx.org/licenses/ODbL-1.0.html> .
+
+
+###  http://spdx.org/licenses/PDDL-1.0
+spdx:PDDL-1.0 rdf:type dcterms:LicenseDocument ,
+                       owl:NamedIndividual ;
+              rdfs:isDefinedBy spdx: ;
+              rdfs:label "Open Data Commons Public Domain Dedication & License 1.0 (PDDL-1.0)"@en ;
+              rdfs:seeAlso <https://spdx.org/licenses/PDDL-1.0.html> .
+
+
+###  http://spdx.org/licenses/etalab-2.0
+spdx:etalab-2.0 rdf:type dcterms:LicenseDocument ,
+                         owl:NamedIndividual ;
+                rdfs:isDefinedBy spdx: ;
+                rdfs:label "Etalab Open License 2.0 (etalab-2.0)"@en ;
+                rdfs:seeAlso <https://spdx.org/licenses/etalab-2.0.html> .
 
 
 ###  http://usefulinc.com/ns/doap#
