@@ -316,6 +316,24 @@ mod:RepresentationLanguage
                     rdfs:seeAlso            omv:OntologyLanguage .
 
 
+###  https://w3id.org/mod#Status
+mod:Status          rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "alpha"
+                                                          "beta"
+                                                          "production"
+                                                          "retired"
+                                                        )
+                                            ] ;
+                    rdfs:label              "status value"@en ,
+                                            "valeur de statut"@fr ,
+                                            "valor de estado"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:status, taken from the OntoPortal submission status values."@en .
+
+
 #################################################################
 #    End of MOD Datatypes
 #################################################################
@@ -838,7 +856,7 @@ mod:status          rdf:type                owl:DatatypeProperty ;
                                                             mod:SemanticArtefactCatalog
                                                           )
                                             ] ;
-                    rdfs:range              xsd:string ;
+                    rdfs:range              mod:Status ;
                     dcterms:description     "OMV: It specifies the tracking information for the contents of the ontology. Pre-defined values. IDOT: State of a resource (physical location providing access to data or information about the identified entity). This is should be based on a recent manual or automatic check of the resource. Possible values are: 'up', 'down', 'probably up', 'obsolete resource', 'restricted access' and 'unknown'. SCHEMA: The status of a creative work in terms of its stage in a lifecycle. Example terms include Incomplete, Draft, Published, Obsolete. Some organizations define a set of terms for the stages of their publication lifecycle."@en ;
                     rdfs:isDefinedBy        <http://omv.ontoware.org/2005/05/ontology> ;
                     dcterms:issued          "2009-12-24"^^xsd:date ;
