@@ -31,6 +31,7 @@
 @prefix nkostype: <http://w3id.org/nkos/nkostype#> .
 @prefix formats: <http://www.w3.org/ns/formats/> .
 @prefix spdx: <http://spdx.org/licenses/> .
+@prefix accessright: <http://publications.europa.eu/resource/authority/access-right/> .
 
 <https://w3id.org/mod> rdf:type owl:Ontology ,
                                 mod:SemanticArtefact ,
@@ -42,9 +43,7 @@
                        dcterms:abstract "MOD provides a set of properties which can be used by ontology or semantic artefact developers, or by semantic artefact catalogues (e.g., library, registry, repository, portal), to describe and publish semantic artefacts. The enriched description of semantic artefacts, in turn, will help users to search, discover, identify and select semantic artefacts."@en ,
                                         "MOD fournit un ensemble de propriétés pouvant être utilisées par les développeurs d’ontologies, d'artefact sémantique ou les catalogues d'artéfact sémantiques (portails, registre, bibliothèque), pour décrire et publier des artefacts sémantiques. La description enrichie des artefacts sémantiques aidera les utilisateurs à rechercher, découvrir, identifier et sélectionner des artefacts sémantiques."@fr ,
                                         "MOD provee un conjunto de propiedades que pueden usarse por desarroladores de ontologías, o artefactos semánticos, o catálogos de artefactos semánticos (e.g., registros, repositorios, portales), para describir y publicar artefactos semánticos. La descripción enriquecida de artefactos semánticos, a su vez, ayudará a los usuarios a buscar, descubrir, identificar y seleccionar los artefactos semánticos."@es ;
-                       dcterms:accessRights "MOD is licensed under the Creative Commons Attribution 4.0. For details, see here: https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE"@en ,
-                                            "MOD est disponible sous Licence Creative Commons Attribution 4.0. pour plus de details voir https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE"@fr ,
-                                            "MOD está disponible bajo la licencia Creative Commons Attribution 4.0. para obtener más detalles, consulte https://github.com/FAIR-IMPACT/MOD/blob/main/LICENSE"@es ;
+                       dcterms:accessRights accessright:PUBLIC ;
                        dcterms:accrualMethod "When the need for a new property is identified by the developer team, we review classic/standard metadata vocabularies to identify if the desire property already exists. If it exists in several metadata vocabularies we give priority to consistency with previous MOD choices, then W3C Recommendations, then community standards."@en ,
                                              "Lorsqu'un besoin d'une nouvelle propriété est identifié par l'équipe de développeurs, nous passons en revue les vocabulaires de métadonnées classiques / standards pour identifier si la propriété désirée existe déjà. Si elle existe dans plusieurs vocabulaires de métadonnées, nous donnons la priorité à la cohérence avec les choix précédents dans MOD, puis aux recommandations du W3C, puis aux normes de la communauté."@fr ,
                                              "Cuando el equipo de desarrolladores identifica la necesidad de una nueva propiedad, revisamos los vocabularios de metadatos clásicos/estándares para identificar si la propiedad deseada ya existe. Si existe en varios vocabularios de metadatos, damos prioridad a la coherencia con las opciones anteriores del MOD, luego a las recomendaciones del W3C y luego a los estándares de la comunidad."@es ;
@@ -145,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "390849"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "391935"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -4515,6 +4514,12 @@ dcterms:LicenseDocument rdf:type owl:Class ;
                         rdfs:label "License Document"@en .
 
 
+###  http://purl.org/dc/terms/RightsStatement
+dcterms:RightsStatement rdf:type owl:Class ;
+                        rdfs:isDefinedBy dcterms: ;
+                        rdfs:label "Rights Statement"@en .
+
+
 ###  http://rdfs.org/ns/void#Dataset
 void:Dataset rdf:type owl:Class ;
              rdfs:isDefinedBy <http://vocab.deri.ie/void> ;
@@ -4722,6 +4727,33 @@ idot: rdf:type owl:NamedIndividual .
 
 ###  http://omv.ontoware.org/2005/05/ontology#ConfigurationTask
 omv:ConfigurationTask rdf:type owl:NamedIndividual .
+
+
+###  http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC
+accessright:NON_PUBLIC rdf:type dcterms:RightsStatement ,
+                                owl:NamedIndividual ;
+                       rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/access-right> ;
+                       rdfs:label "non-public"@en ,
+                                  "non public"@fr ,
+                                  "no público"@es .
+
+
+###  http://publications.europa.eu/resource/authority/access-right/PUBLIC
+accessright:PUBLIC rdf:type dcterms:RightsStatement ,
+                            owl:NamedIndividual ;
+                   rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/access-right> ;
+                   rdfs:label "public"@en ,
+                              "public"@fr ,
+                              "público"@es .
+
+
+###  http://publications.europa.eu/resource/authority/access-right/RESTRICTED
+accessright:RESTRICTED rdf:type dcterms:RightsStatement ,
+                                owl:NamedIndividual ;
+                       rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/access-right> ;
+                       rdfs:label "restricted"@en ,
+                                  "restreint"@fr ,
+                                  "restringido"@es .
 
 
 ###  http://purl.obolibrary.org/obo/oboformat/spec.html
