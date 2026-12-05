@@ -185,7 +185,7 @@
                        mod:conformsToKnowledgeRepresentationParadigm mod:DescriptionLogics ;
                        mod:createdProperty "http://purl.org/dc/terms/issued"^^xsd:anyURI ;
                        mod:definitionProperty "http://purl.org/dc/terms/description"^^xsd:anyURI ;
-                       mod:designedForTask omv:ConfigurationTask ;
+                       mod:designedForTask mod:ConfigurationTask ;
                        mod:endorsedBy <https://ontoportal.org> ;
                        mod:generalizes <http://kannel.open.ac.uk/ontology> ,
                                        <http://omv.ontoware.org/2005/05/ontology> ,
@@ -6138,10 +6138,10 @@ mod:Vocab rdf:type owl:NamedIndividual ,
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Vocab"@en ;
           dcat:contactPoint [ rdf:type vcard:Kind ;
-                              vcard:fn "Daniel Garijo"
+                              vcard:fn "María Poveda"
                             ] ,
                             [ rdf:type vcard:Kind ;
-                              vcard:fn "María Poveda"
+                              vcard:fn "Daniel Garijo"
                             ] ;
           foaf:homepage <https://github.com/oeg-upm/vocab.linkeddata.es> .
 
