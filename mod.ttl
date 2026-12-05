@@ -101,7 +101,7 @@
                        dcterms:title "Metadata for Ontology Description and publication"@en ,
                                      "Metadonnées pour la Description et la publication d'Ontologies"@fr ,
                                      "Metadatos para la Descripción y Publicación de Ontologías"@es ;
-                       dcterms:type omv:TaskOntology ;
+                       dcterms:type mod:TaskOntology ;
                        pav:createdWith <https://protege.stanford.edu/> ;
                        pav:curatedBy <https://orcid.org/0000-0002-2404-1582> ,
                                      <https://orcid.org/0000-0003-0463-0854> ,
@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "337965"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "354593"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -182,7 +182,7 @@
                        mod:competencyQuestion "How can one systematically and semantically capture the description of an ontology while relying on other existing metadata vocabularies?"@en ,
                                               "Comment capturer de manière standard et sémantique la description d'une ontologie en s'appuyant sur d'autres vocabulaires de métadonnées existants?"@fr ,
                                               "¿Cómo capturar de forma estandarizada y semántica la descripción de una ontología apoyándose en otros vocabularios de metadatos existentes?"@es ;
-                       mod:conformsToKnowledgeRepresentationParadigm mod:OWL-Ontology ;
+                       mod:conformsToKnowledgeRepresentationParadigm mod:DescriptionLogics ;
                        mod:createdProperty "http://purl.org/dc/terms/issued"^^xsd:anyURI ;
                        mod:definitionProperty "http://purl.org/dc/terms/description"^^xsd:anyURI ;
                        mod:designedForTask omv:ConfigurationTask ;
@@ -665,18 +665,40 @@ mod:SemanticArtefactTask
                     rdfs:label              "Semantic Artefact Task"@en ,
                                             "Tâche d'artefact sémantique"@fr ,
                                             "Tarea de artefacto semántico"@es ;
-                    dcterms:description     "(to come)"@en ,
-                                            "(to come)"@fr ,
-                                            "(to come)"@es ;
+                    dcterms:description     "Task a semantic artefact was intended to be used for."@en ,
+                                            "Tâche pour laquelle un artefact sémantique a été conçu."@fr ,
+                                            "Tarea para la que se concibió un artefacto semántico."@es ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2021-12-01"^^xsd:date ;
                     pav:derivedFrom         <https://w3id.org/mod/2.0> ;
                     pav:importedOn          "2021-12-01T00:00:00"^^xsd:dateTime ;
-                    dcterms:modified        "2024-05-31"^^xsd:date ;
+                    dcterms:modified        "2026-12-05"^^xsd:date ;
 
             #OPTIONAL STATEMENTS
                     skos:historyNote        "This class has been adopted from OMV Ontology Metadata Vocabulary, and renamed and redefined in the MOD namespace."@en ;
-                    prov:wasInfluencedBy    <http://omv.ontoware.org/2005/05/ontology> .
+                    prov:wasInfluencedBy    <http://omv.ontoware.org/2005/05/ontology> ;
+
+            #OTHER STATEMENTS
+                    rdfs:seeAlso            omv:OntologyTask .
+
+
+###  https://w3id.org/mod#SemanticArtefactType
+mod:SemanticArtefactType
+                    rdf:type                owl:Class ;
+                    owl:disjointWith        mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ,
+                                            mod:SemanticArtefactCatalogRecord ,
+                                            mod:SemanticArtefactDistribution ,
+                                            mod:SemanticArtefactService ;
+                    rdfs:label              "Semantic Artefact Type"@en ,
+                                            "Type d'artefact sémantique"@fr ,
+                                            "Tipo de artefacto semántico"@es ;
+                    dcterms:description     "Type of semantic artefact according to its generality, following well-known classifications in the ontology engineering literature (application, core, domain, task or upper level ontology)."@en ,
+                                            "Type d'artefact sémantique selon sa généralité, suivant les classifications classiques de la littérature en ingénierie des ontologies (ontologie d'application, noyau, de domaine, de tâche ou de haut niveau)."@fr ,
+                                            "Tipo de artefacto semántico según su generalidad, siguiendo las clasificaciones clásicas de la literatura en ingeniería de ontologías (ontología de aplicación, núcleo, de dominio, de tarea o de nivel superior)."@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+                    dcterms:issued          "2026-12-05"^^xsd:date ;
+                    pav:derivedFrom         omv:OntologyType .
 
 
 #################################################################
@@ -1004,6 +1026,7 @@ dcterms:type        rdf:type                owl:AnnotationProperty ;
                                             "type générique"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      mod:SemanticArtefactType ;
                     dcterms:description     "DCTERMS: The nature or genre of the resource. Recommended practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [[DCMI-TYPE](http://dublincore.org/documents/dcmi-type-vocabulary/)]. To describe the file format, physical medium, or dimensions of the resource, use the property Format. OMV: The nature of the content of the ontology. SCHEMA: An additional type for the item, typically used for adding more specific types from external vocabularies in microdata syntax."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2008-01-14"^^xsd:date ;
@@ -2140,7 +2163,7 @@ vann:example        rdf:type                owl:AnnotationProperty ;
 mod:conformsToKnowledgeRepresentationParadigm
                     rdf:type                owl:ObjectProperty ;
                     rdfs:label              "conforms to knowledge representation paradigm"@en ,
-                                            "paradigme de représentation des connaissances"@fr ;
+                                            "est conforme au paradigme de représentation des connaissances"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
                     rdfs:range              mod:KnowledgeRepresentationParadigm ;
                     dcterms:description     "MOD: A representation formalism that is followed to describe knowledge in an ontology. Examples include description logics, first order logic, etc. OMV: Information about the paradigm model used to create the ontology. DCTERMS: An established standard to which the described resource conforms."@en ;
@@ -5196,6 +5219,71 @@ fair:R1.3 rdf:type owl:NamedIndividual ,
           rdfs:label "FAIR principle: R1.3"@en .
 
 
+###  https://w3id.org/mod#AnnotationTask
+mod:AnnotationTask rdf:type owl:NamedIndividual ,
+                            mod:SemanticArtefactTask ;
+                   pav:derivedFrom omv:AnnotationTask ;
+                   rdfs:isDefinedBy <https://w3id.org/mod> ;
+                   rdfs:label "Annotation task"@en ,
+                              "Tâche d'annotation"@fr ,
+                              "Tarea de anotación"@es ;
+                   skos:definition "OMV: the ontology is used as a controlled vocabulary to annotate Semantic Web resources. This task includes the usage of a semantically rich ontology for representing arbitrarily complex annotation statements on these resources. The task can be performed manually or (semi-)automatically."@en .
+
+
+###  https://w3id.org/mod#ApplicationOntology
+mod:ApplicationOntology rdf:type owl:NamedIndividual ,
+                                 mod:SemanticArtefactType ;
+                        pav:derivedFrom omv:ApplicationOntology ;
+                        rdfs:isDefinedBy <https://w3id.org/mod> ;
+                        rdfs:label "Application ontology"@en ,
+                                   "Ontologie d'application"@fr ,
+                                   "Ontología de aplicación"@es ;
+                        skos:definition "OMV: describes some domain in an application-dependent manner"@en .
+
+
+###  https://w3id.org/mod#ConfigurationTask
+mod:ConfigurationTask rdf:type owl:NamedIndividual ,
+                               mod:SemanticArtefactTask ;
+                      pav:derivedFrom omv:ConfigurationTask ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "Configuration task"@en ,
+                                 "Tâche de configuration"@fr ,
+                                 "Tarea de configuración"@es ;
+                      skos:definition "OMV: the ontology is designed to provide a controlled and unambiguous means to represent valid configuration profiles in application systems. As the aim of the ontology is to support the operationalization of particular system-related processes; this task is performed automatically in that the ontology is processed in an automatic manner by means of reasoners or APIs."@en .
+
+
+###  https://w3id.org/mod#CoreOntology
+mod:CoreOntology rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactType ;
+                 pav:derivedFrom omv:CoreOntology ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "Core ontology"@en ,
+                            "Ontologie noyau"@fr ,
+                            "Ontología núcleo"@es ;
+                 skos:definition "OMV: describes the most important concepts in a specific domain"@en .
+
+
+###  https://w3id.org/mod#DescriptionLogics
+mod:DescriptionLogics rdf:type owl:NamedIndividual ,
+                               mod:KnowledgeRepresentationParadigm ;
+                      pav:derivedFrom omv:DescriptionLogics ;
+                      rdfs:isDefinedBy <https://w3id.org/mod> ;
+                      rdfs:label "Description logics"@en ,
+                                 "Logiques de description"@fr ,
+                                 "Lógicas descriptivas"@es .
+
+
+###  https://w3id.org/mod#DomainOntology
+mod:DomainOntology rdf:type owl:NamedIndividual ,
+                            mod:SemanticArtefactType ;
+                   pav:derivedFrom omv:DomainOntology ;
+                   rdfs:isDefinedBy <https://w3id.org/mod> ;
+                   rdfs:label "Domain ontology"@en ,
+                              "Ontologie de domaine"@fr ,
+                              "Ontología de dominio"@es ;
+                   skos:definition "OMV: describes some domain of the world"@en .
+
+
 ###  https://w3id.org/mod#FAIRsFAIR-Profile-MANDATORY
 mod:FAIRsFAIR-Profile-MANDATORY rdf:type owl:NamedIndividual ,
                                          prov:Entity ;
@@ -5212,6 +5300,69 @@ mod:FAIRsFAIR-Profile-OPTIONAL rdf:type owl:NamedIndividual ,
 mod:FAIRsFAIR-Profile-RECOMMENDED rdf:type owl:NamedIndividual ,
                                            prov:Entity ;
                                   rdfs:label "FAIRsFAIR profile: RECOMMENDED"@en .
+
+
+###  https://w3id.org/mod#FilteringTask
+mod:FilteringTask rdf:type owl:NamedIndividual ,
+                           mod:SemanticArtefactTask ;
+                  pav:derivedFrom omv:FilteringTask ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "Filtering task"@en ,
+                             "Tâche de filtrage"@fr ,
+                             "Tarea de filtrado"@es ;
+                  skos:definition "OMV: the task describes at a very general level how ontologies are applied to refine the solution space of a certain problem, such as information retrieval or personalization. The task is targeted at being performed semi-automatically or automatically."@en .
+
+
+###  https://w3id.org/mod#FirstOrderLogic
+mod:FirstOrderLogic rdf:type owl:NamedIndividual ,
+                             mod:KnowledgeRepresentationParadigm ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "First-order logic"@en ,
+                               "Logique du premier ordre"@fr ,
+                               "Lógica de primer orden"@es ;
+                    skos:definition "MOD: knowledge represented with first-order logic axioms."@en .
+
+
+###  https://w3id.org/mod#Frames
+mod:Frames rdf:type owl:NamedIndividual ,
+                    mod:KnowledgeRepresentationParadigm ;
+           pav:derivedFrom omv:Frames ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "Frames"@en ,
+                      "Frames"@fr ,
+                      "Marcos"@es .
+
+
+###  https://w3id.org/mod#IndexingTask
+mod:IndexingTask rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactTask ;
+                 pav:derivedFrom omv:IndexingTask ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "Indexing task"@en ,
+                            "Tâche d'indexation"@fr ,
+                            "Tarea de indexación"@es ;
+                 skos:definition "OMV: in this scenario, the goal of the ontology is to provide a clearly defined classification and browsing structure for the information items in a repository. Again, the task can be performed manually by domain experts or as part of an application in an automatic or semi-automatic way."@en .
+
+
+###  https://w3id.org/mod#IntegrationTask
+mod:IntegrationTask rdf:type owl:NamedIndividual ,
+                             mod:SemanticArtefactTask ;
+                    pav:derivedFrom omv:IntegrationTask ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "Integration task"@en ,
+                               "Tâche d'intégration"@fr ,
+                               "Tarea de integración"@es ;
+                    skos:definition "OMV: the task characterizes how ontologies provide an integrating environment, an inter-lingua, for information repositories or software tools. In this scenario the ontology is applied (semi-)automatically to merge between heterogeneous data pools in the same or in adjacent domains."@en .
+
+
+###  https://w3id.org/mod#KnowledgeGraph
+mod:KnowledgeGraph rdf:type owl:NamedIndividual ,
+                            mod:KnowledgeRepresentationParadigm ;
+                   rdfs:isDefinedBy <https://w3id.org/mod> ;
+                   rdfs:label "Knowledge graph"@en ,
+                              "Graphe de connaissances"@fr ,
+                              "Grafo de conocimiento"@es ;
+                   skos:definition "MOD: knowledge represented as a graph of interlinked entities and relations, following knowledge graph approaches."@en .
 
 
 ###  https://w3id.org/mod#MIRO-Guideline-A.1
@@ -5433,24 +5584,125 @@ mod:MOD-EngineeringMethodology rdf:type owl:NamedIndividual ,
                                           "Metodología de ingeniería de MOD"@es .
 
 
+###  https://w3id.org/mod#MatchingTask
+mod:MatchingTask rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactTask ;
+                 pav:derivedFrom omv:MatchingTask ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "Matching task"@en ,
+                            "Tâche d'alignement"@fr ,
+                            "Tarea de alineamiento"@es ;
+                 skos:definition "OMV: the goal of matching is to establish links between semantically similar data items in information repositories. In contrast to the integration task, matching does not include the production of a shared final schema/ontology as a result of aggregating the matched source elements to common elements. W.r.t. the automatization level the range varies from manual to fully-automatic execution."@en .
+
+
+###  https://w3id.org/mod#MediationTask
+mod:MediationTask rdf:type owl:NamedIndividual ,
+                           mod:SemanticArtefactTask ;
+                  pav:derivedFrom omv:MediationTask ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "Mediation task"@en ,
+                             "Tâche de médiation"@fr ,
+                             "Tarea de mediación"@es ;
+                  skos:definition "OMV: the ontology is built to reduce the ambiguities between communicating human or machine agents. It can act as a normative model which formally and clearly defines the meaning of the terms employed in agent interactions. In the context of programmed agents, the task is envisioned to be performed automatically."@en .
+
+
 ###  https://w3id.org/mod#OWL-Ontology
 mod:OWL-Ontology rdf:type owl:NamedIndividual ,
                           mod:KnowledgeRepresentationParadigm ;
+                 rdfs:comment "Deprecated in MOD 3.4: OWL is a representation language; use mod:DescriptionLogics."@en ;
                  rdfs:isDefinedBy <https://w3id.org/mod> ;
                  rdfs:label "OWL Ontology"@en ,
                             "Ontologie OWL"@fr ,
-                            "Ontología OWL"@es .
+                            "Ontología OWL"@es ;
+                 owl:deprecated "true"^^xsd:boolean .
+
+
+###  https://w3id.org/mod#PersonalizationTask
+mod:PersonalizationTask rdf:type owl:NamedIndividual ,
+                                 mod:SemanticArtefactTask ;
+                        pav:derivedFrom omv:PersonalizationTask ;
+                        rdfs:isDefinedBy <https://w3id.org/mod> ;
+                        rdfs:label "Personalization task"@en ,
+                                   "Tâche de personnalisation"@fr ,
+                                   "Tarea de personalización"@es ;
+                        skos:definition "OMV: the ontology is used mainly for providing personalized access to information resources. Individual user preferences w.r.t. particular application settings are formally specified by means of an ontology, which, in conjunction with appropriate reasoning services, can be directly integrated to a personalization component for filtering purposes. The usage of ontologies in personalization tasks might be carried out in various forms, from a direct involvement of the user who manually specifies ontological concepts which optimally describe their preferences, to the ontological modelling of user profiles."@en .
+
+
+###  https://w3id.org/mod#QueryFormulationTask
+mod:QueryFormulationTask rdf:type owl:NamedIndividual ,
+                                  mod:SemanticArtefactTask ;
+                         pav:derivedFrom omv:QueryFormulationTask ;
+                         rdfs:isDefinedBy <https://w3id.org/mod> ;
+                         rdfs:label "Query formulation task"@en ,
+                                    "Tâche de formulation de requêtes"@fr ,
+                                    "Tarea de formulación de consultas"@es ;
+                         skos:definition "OMV: the ontology is used in information retrieval settings as a controlled vocabulary for representing user queries. Usually the task is performed automatically in that the concepts of the ontology are listed in a query formulation front-end in order to allow users to specify their queries."@en .
+
+
+###  https://w3id.org/mod#QueryRewritingTask
+mod:QueryRewritingTask rdf:type owl:NamedIndividual ,
+                                mod:SemanticArtefactTask ;
+                       pav:derivedFrom omv:QueryRewritingTask ;
+                       rdfs:isDefinedBy <https://w3id.org/mod> ;
+                       rdfs:label "Query rewriting task"@en ,
+                                  "Tâche de réécriture de requêtes"@fr ,
+                                  "Tarea de reescritura de consultas"@es ;
+                       skos:definition "OMV: complementary to the query formulation task, this task applies ontologies to semantically optimize query expressions by means of the domain knowledge (constraints, subsumption relations etc.). The task can be interpreted as a particular kind of information filtering. The task is performed automatically; however, it assumes the availability of patterns describing the transformations at query level."@en .
+
+
+###  https://w3id.org/mod#SKOS-Model
+mod:SKOS-Model rdf:type owl:NamedIndividual ,
+                        mod:KnowledgeRepresentationParadigm ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "SKOS model"@en ,
+                          "Modèle SKOS"@fr ,
+                          "Modelo SKOS"@es ;
+               skos:definition "MOD: knowledge organized as SKOS concepts and concept schemes (thesauri, classifications, taxonomies)."@en .
 
 
 ###  https://w3id.org/mod#Schema
 mod:Schema rdf:type owl:NamedIndividual ,
                     skos:Concept ,
                     mod:FormalityLevel ;
+           pav:derivedFrom omv:Schema ;
            rdfs:isDefinedBy <https://w3id.org/mod> ;
            rdfs:label "schema"@en ,
                       "schéma"@fr ,
                       "esquema"@es ;
            skos:definition "MOD: semantic artefact that defines the structure (classes, properties) used to describe data, without the expressivity of an ontology."@en .
+
+
+###  https://w3id.org/mod#SearchTask
+mod:SearchTask rdf:type owl:NamedIndividual ,
+                        mod:SemanticArtefactTask ;
+               pav:derivedFrom omv:SearchTask ;
+               rdfs:isDefinedBy <https://w3id.org/mod> ;
+               rdfs:label "Search task"@en ,
+                          "Tâche de recherche"@fr ,
+                          "Tarea de búsqueda"@es ;
+               skos:definition "OMV: the task characterizes how ontologies are used to refine common keyword-based search algorithms using domain knowledge in form of subsumption relations. Ontology-driven search is usually performed automatically by means of reasoning services handling particular aspects of an ontology representation language."@en .
+
+
+###  https://w3id.org/mod#TaskOntology
+mod:TaskOntology rdf:type owl:NamedIndividual ,
+                          mod:SemanticArtefactType ;
+                 pav:derivedFrom omv:TaskOntology ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "Task ontology"@en ,
+                            "Ontologie de tâche"@fr ,
+                            "Ontología de tarea"@es ;
+                 skos:definition "OMV: describes generic types of tasks or activities e.g. selling, selecting"@en .
+
+
+###  https://w3id.org/mod#UpperLevelOntology
+mod:UpperLevelOntology rdf:type owl:NamedIndividual ,
+                                mod:SemanticArtefactType ;
+                       pav:derivedFrom omv:UpperLevelOntology ;
+                       rdfs:isDefinedBy <https://w3id.org/mod> ;
+                       rdfs:label "Upper level ontology"@en ,
+                                  "Ontologie de haut niveau"@fr ,
+                                  "Ontología de nivel superior"@es ;
+                       skos:definition "OMV: describes general, domain-independent concepts e.g. space, time"@en .
 
 
 ###  https://www.fairsfair.eu
@@ -5477,5 +5729,6 @@ mod:Schema rdf:type owl:NamedIndividual ,
                 mod:SemanticArtefactTask
                 mod:FormalityLevel
                 mod:Syntax
+                mod:SemanticArtefactType
               )
 ] .
