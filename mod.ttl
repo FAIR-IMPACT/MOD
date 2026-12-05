@@ -28,6 +28,7 @@
 @prefix schema: <https://schema.org/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @base <https://w3id.org/mod> .
+@prefix nkostype: <http://w3id.org/nkos/nkostype#> .
 
 <https://w3id.org/mod> rdf:type owl:Ontology ,
                                 mod:SemanticArtefact ,
@@ -142,7 +143,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "321846"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "330456"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -208,7 +209,7 @@
                                                <http://www.w3.org/ns/sparql-service-description> ,
                                                foaf: ,
                                                schema: ;
-                       mod:hasFormalityLevel "Vocabulary" ;
+                       mod:hasFormalityLevel nkostype:ontology ;
                        mod:hasRepresentationLanguage "OWL" ;
                        mod:hasSyntax "http://www.w3.org/ns/formats/Turtle"^^xsd:anyURI ;
                        mod:hierarchyProperty "http://www.w3.org/2000/01/rdf-schema#subClassOf"^^xsd:anyURI ;
@@ -272,26 +273,6 @@
 #################################################################
 #    MOD Datatypes
 #################################################################
-
-
-###  https://w3id.org/mod#FormalityLevel
-mod:FormalityLevel  rdf:type                rdfs:Datatype ;
-                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
-                                              owl:oneOf ( "Schema"
-                                                          "Taxonomy"
-                                                          "Terminology"
-                                                          "Thesaurus"
-                                                          "Vocabulary"
-                                                        )
-                                            ] ;
-                    rdfs:label              "formality level"@en ,
-                                            "niveau de formalité"@fr ,
-                                            "nivel de formalidad"@es ;
-                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
-
-            #OTHER STATEMENTS
-                    rdfs:comment            "Enumeration of the values allowed for mod:hasFormalityLevel, taken from the OMV class omv:FormalityLevel."@en ;
-                    rdfs:seeAlso            omv:FormalityLevel .
 
 
 ###  https://w3id.org/mod#RepresentationLanguage
@@ -485,54 +466,6 @@ mod:SemanticArtefactService
                     prov:wasInfluencedBy    <http://www.w3.org/ns/dcat> .
 
 
-###  https://w3id.org/mod#Taxonomy
-mod:Taxonomy        rdf:type                owl:Class ;
-                    rdfs:subClassOf         mod:SemanticArtefact ;
-                    rdfs:label              "Taxonomy"@en ,
-                                            "Taxonomie"@fr ,
-                                            "Taxonomía"@es ;
-                    dcterms:description     "(to come)"@en ,
-                                            "(to come)"@fr ,
-                                            "(to come)"@es ;
-                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
-                    dcterms:issued          "2021-12-01"^^xsd:date ;
-                    pav:derivedFrom         <https://w3id.org/mod/2.0> ;
-                    pav:importedOn          "2021-12-01T00:00:00"^^xsd:dateTime ;
-                    dcterms:modified        "2024-05-31"^^xsd:date .
-
-
-###  https://w3id.org/mod#Terminology
-mod:Terminology     rdf:type                owl:Class ;
-                    rdfs:subClassOf         mod:SemanticArtefact ;
-                    rdfs:label              "Terminology"@en ,
-                                            "Terminologie"@fr ,
-                                            "Terminología"@es ;
-                    dcterms:description     "(to come)"@en ,
-                                            "(to come)"@fr ,
-                                            "(to come)"@es ;
-                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
-                    dcterms:issued          "2021-12-01"^^xsd:date ;
-                    pav:derivedFrom         <https://w3id.org/mod/2.0> ;
-                    pav:importedOn          "2021-12-01T00:00:00"^^xsd:dateTime ;
-                    dcterms:modified        "2024-05-31"^^xsd:date .
-
-
-###  https://w3id.org/mod#Thesaurus
-mod:Thesaurus       rdf:type                owl:Class ;
-                    rdfs:subClassOf         mod:SemanticArtefact ;
-                    rdfs:label              "Thesaurus"@en ,
-                                            "Thésaurus"@fr ,
-                                            "Tesauro"@es ;
-                    dcterms:description     "(to come)"@en ,
-                                            "(to come)"@fr ,
-                                            "(to come)"@es ;
-                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
-                    dcterms:issued          "2021-12-01"^^xsd:date ;
-                    pav:derivedFrom         <https://w3id.org/mod/2.0> ;
-                    pav:importedOn          "2021-12-01T00:00:00"^^xsd:dateTime ;
-                    dcterms:modified        "2024-05-31"^^xsd:date .
-
-
 ###  https://w3id.org/mod#EngineeringMethodology
 mod:EngineeringMethodology
                     rdf:type                owl:Class ;
@@ -636,6 +569,46 @@ mod:KnowledgeRepresentationParadigm
             #OPTIONAL STATEMENTS
                     skos:historyNote        "This class has been adopted from OMV Ontology Metadata Vocabulary, and renamed and redefined in the MOD namespace."@en ;
                     prov:wasInfluencedBy    <http://omv.ontoware.org/2005/05/ontology> .
+
+
+###  https://w3id.org/mod#FormalityLevel
+mod:FormalityLevel  rdf:type                owl:Class ;
+                    rdfs:subClassOf         skos:Concept ;
+                    owl:equivalentClass     [ rdf:type owl:Class ;
+                                              owl:oneOf ( nkostype:categorization_schema
+                                                          nkostype:classification_schema
+                                                          nkostype:dictionary
+                                                          nkostype:gazetteer
+                                                          nkostype:glossary
+                                                          nkostype:list
+                                                          nkostype:name_authority_list
+                                                          nkostype:ontology
+                                                          nkostype:semantic_network
+                                                          nkostype:subject_heading_scheme
+                                                          nkostype:synonym_ring
+                                                          nkostype:taxonomy
+                                                          nkostype:terminology
+                                                          nkostype:thesaurus
+                                                          mod:Schema
+                                                        )
+                                            ] ;
+                    owl:disjointWith        mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ,
+                                            mod:SemanticArtefactCatalogRecord ,
+                                            mod:SemanticArtefactDistribution ,
+                                            mod:SemanticArtefactService ;
+                    rdfs:label              "formality level"@en ,
+                                            "niveau de formalité"@fr ,
+                                            "nivel de formalidad"@es ;
+                    dcterms:description     "Kind of semantic artefact according to its level of formality. Its values are the KOS types of the NKOS KOS Types vocabulary, plus mod:Schema."@en ,
+                                            "Type de l'artefact sémantique selon son niveau de formalisme. Ses valeurs sont les types de KOS du vocabulaire NKOS KOS Types, plus mod:Schema."@fr ,
+                                            "Tipo de artefacto semántico según su nivel de formalidad. Sus valores son los tipos de KOS del vocabulario NKOS KOS Types, más mod:Schema."@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+                    dcterms:modified        "2026-12-05"^^xsd:date ;
+
+            #OTHER STATEMENTS
+                    rdfs:seeAlso            omv:FormalityLevel ,
+                                            <http://w3id.org/nkos/nkostype> .
 
 
 ###  https://w3id.org/mod#SemanticArtefactTask
@@ -916,7 +889,7 @@ mod:hasRepresentationLanguage
 
 ###  https://w3id.org/mod#hasFormalityLevel
 mod:hasFormalityLevel
-                    rdf:type                owl:DatatypeProperty ;
+                    rdf:type                owl:ObjectProperty ;
                     rdfs:label              "has formality level"@en ,
                                             "niveau de formalisme"@fr ;
                     rdfs:domain             mod:SemanticArtefact ;
@@ -4273,6 +4246,10 @@ dcterms:rights rdf:type owl:AnnotationProperty .
 void:subset rdf:type owl:AnnotationProperty .
 
 
+###  http://www.w3.org/2004/02/skos/core#definition
+skos:definition rdf:type owl:AnnotationProperty .
+
+
 ###  http://www.w3.org/2004/02/skos/core#historyNote
 skos:historyNote rdf:type owl:AnnotationProperty .
 
@@ -4331,6 +4308,10 @@ pav:derivedFrom rdf:type owl:ObjectProperty .
 
 ###  http://www.w3.org/2000/01/rdf-schema#member
 rdfs:member rdf:type owl:ObjectProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#inScheme
+skos:inScheme rdf:type owl:ObjectProperty .
 
 
 ###  http://www.w3.org/ns/prov#qualifiedInfluence
@@ -4408,6 +4389,18 @@ doap:Repository rdf:type owl:Class ;
                 rdfs:label "Repository"@en ,
                            "Dépôt"@fr ,
                            "Repositorio"@es .
+
+
+###  http://www.w3.org/2004/02/skos/core#Concept
+skos:Concept rdf:type owl:Class ;
+             rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+             rdfs:label "Concept"@en .
+
+
+###  http://www.w3.org/2004/02/skos/core#ConceptScheme
+skos:ConceptScheme rdf:type owl:Class ;
+                   rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+                   rdfs:label "Concept Scheme"@en .
 
 
 ###  http://www.w3.org/2006/vcard/ns#Kind
@@ -4609,6 +4602,152 @@ doap: rdf:type owl:NamedIndividual .
 
 ###  http://w3id.org/nkos
 <http://w3id.org/nkos> rdf:type owl:NamedIndividual .
+
+
+###  http://w3id.org/nkos/nkostype
+<http://w3id.org/nkos/nkostype> rdf:type owl:NamedIndividual ,
+                                         skos:ConceptScheme ;
+                                rdfs:label "KOS Types Vocabulary"@en .
+
+
+###  http://w3id.org/nkos/nkostype#categorization_schema
+nkostype:categorization_schema rdf:type owl:NamedIndividual ,
+                                        skos:Concept ,
+                                        mod:FormalityLevel ;
+                               rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                               rdfs:label "categorization schema"@en ;
+                               skos:definition "loosely formed grouping scheme"@en ;
+                               skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#classification_schema
+nkostype:classification_schema rdf:type owl:NamedIndividual ,
+                                        skos:Concept ,
+                                        mod:FormalityLevel ;
+                               rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                               rdfs:label "classification schema"@en ;
+                               skos:definition "schedule of concepts and pre-coordinated combinations of concepts, arranged by classification"@en ;
+                               skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#dictionary
+nkostype:dictionary rdf:type owl:NamedIndividual ,
+                             skos:Concept ,
+                             mod:FormalityLevel ;
+                    rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                    rdfs:label "dictionary"@en ;
+                    skos:definition "a reference source containing words usually alphabetically arranged along with information about their forms, pronunciations, functions, etymologies, meanings, and syntactical and idiomatic uses"@en ;
+                    skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#gazetteer
+nkostype:gazetteer rdf:type owl:NamedIndividual ,
+                            skos:Concept ,
+                            mod:FormalityLevel ;
+                   rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                   rdfs:label "gazetteer"@en ;
+                   skos:definition "geospatial dictionary of named and typed places"@en ;
+                   skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#glossary
+nkostype:glossary rdf:type owl:NamedIndividual ,
+                           skos:Concept ,
+                           mod:FormalityLevel ;
+                  rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                  rdfs:label "glossary"@en ;
+                  skos:definition "a collection of textual glosses or of specialized terms with their meanings"@en ;
+                  skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#list
+nkostype:list rdf:type owl:NamedIndividual ,
+                       skos:Concept ,
+                       mod:FormalityLevel ;
+              rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+              rdfs:label "list"@en ;
+              skos:definition "a limited set of terms arranged as a simple alphabetical list or in some other logically evident way; containing no relationships of any kind"@en ;
+              skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#name_authority_list
+nkostype:name_authority_list rdf:type owl:NamedIndividual ,
+                                      skos:Concept ,
+                                      mod:FormalityLevel ;
+                             rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                             rdfs:label "name authority list"@en ;
+                             skos:definition "controlled vocabulary for use in naming particular entities consistently"@en ;
+                             skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#ontology
+nkostype:ontology rdf:type owl:NamedIndividual ,
+                           skos:Concept ,
+                           mod:FormalityLevel ;
+                  rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                  rdfs:label "ontology"@en ;
+                  skos:definition "A formal model that allows knowledge to be represented for a specific domain. An ontology describes the types of things that exist (classes), the relationships between them (properties) and the logical ways those classes and properties can be used together (axioms)"@en ;
+                  skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#semantic_network
+nkostype:semantic_network rdf:type owl:NamedIndividual ,
+                                   skos:Concept ,
+                                   mod:FormalityLevel ;
+                          rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                          rdfs:label "semantic network"@en ;
+                          skos:definition "set of terms representing concepts, modeled as the nodes in a network of variable relationship types"@en ;
+                          skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#subject_heading_scheme
+nkostype:subject_heading_scheme rdf:type owl:NamedIndividual ,
+                                         skos:Concept ,
+                                         mod:FormalityLevel ;
+                                rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                                rdfs:label "subject heading scheme"@en ;
+                                skos:definition "structured vocabulary comprising terms available for subject indexing, plus rules for combining them into pre-coordinated strings of terms where necessary"@en ;
+                                skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#synonym_ring
+nkostype:synonym_ring rdf:type owl:NamedIndividual ,
+                               skos:Concept ,
+                               mod:FormalityLevel ;
+                      rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                      rdfs:label "synonym ring"@en ;
+                      skos:definition "set of synonymous or almost synonymous terms, any of which can be used to refer to a particular concept"@en ;
+                      skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#taxonomy
+nkostype:taxonomy rdf:type owl:NamedIndividual ,
+                           skos:Concept ,
+                           mod:FormalityLevel ;
+                  rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                  rdfs:label "taxonomy"@en ;
+                  skos:definition "scheme of categories and subcategories that can be used to sort and otherwise organize items of knowledge or information"@en ;
+                  skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#terminology
+nkostype:terminology rdf:type owl:NamedIndividual ,
+                              skos:Concept ,
+                              mod:FormalityLevel ;
+                     rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                     rdfs:label "terminology"@en ;
+                     skos:definition "set of designations belonging to one special language [ISO 1087-1:2000, definition 3.5.1]"@en ;
+                     skos:inScheme <http://w3id.org/nkos/nkostype> .
+
+
+###  http://w3id.org/nkos/nkostype#thesaurus
+nkostype:thesaurus rdf:type owl:NamedIndividual ,
+                            skos:Concept ,
+                            mod:FormalityLevel ;
+                   rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
+                   rdfs:label "thesaurus"@en ;
+                   skos:definition "controlled and structured vocabulary in which concepts are represented by terms, organized so that relationships between concepts are made explicit, and preferred terms are accompanied by lead-in entries for synonyms or quasi-synonyms"@en ;
+                   skos:inScheme <http://w3id.org/nkos/nkostype> .
 
 
 ###  http://www.d2kab.org
@@ -5142,6 +5281,17 @@ mod:OWL-Ontology rdf:type owl:NamedIndividual ,
                             "Ontología OWL"@es .
 
 
+###  https://w3id.org/mod#Schema
+mod:Schema rdf:type owl:NamedIndividual ,
+                    skos:Concept ,
+                    mod:FormalityLevel ;
+           rdfs:isDefinedBy <https://w3id.org/mod> ;
+           rdfs:label "schema"@en ,
+                      "schéma"@fr ,
+                      "esquema"@es ;
+           skos:definition "MOD: semantic artefact that defines the structure (classes, properties) used to describe data, without the expressivity of an ontology."@en .
+
+
 ###  https://www.fairsfair.eu
 <https://www.fairsfair.eu> rdf:type owl:NamedIndividual ,
                                     foaf:Project ;
@@ -5164,5 +5314,6 @@ mod:OWL-Ontology rdf:type owl:NamedIndividual ,
                 mod:Group
                 mod:KnowledgeRepresentationParadigm
                 mod:SemanticArtefactTask
+                mod:FormalityLevel
               )
 ] .
