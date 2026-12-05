@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "337621"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "337965"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -286,6 +286,10 @@ mod:RepresentationLanguage
                                                           "OWL-Full"
                                                           "OWL-Lite"
                                                           "RDF-S"
+                                                          "SKOS"
+                                                          "OBO"
+                                                          "UMLS"
+                                                          "TDv5"
                                                         )
                                             ] ;
                     rdfs:label              "representation language"@en ,
@@ -294,7 +298,7 @@ mod:RepresentationLanguage
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
 
             #OTHER STATEMENTS
-                    rdfs:comment            "Enumeration of the values allowed for mod:hasRepresentationLanguage, taken from the OMV class omv:OntologyLanguage."@en ;
+                    rdfs:comment            "Enumeration of the values allowed for mod:hasRepresentationLanguage, taken from the OMV class omv:OntologyLanguage, completed with the ontology languages used by OntoPortal (SKOS, OBO, UMLS) and TDv5."@en ;
                     rdfs:seeAlso            omv:OntologyLanguage .
 
 
