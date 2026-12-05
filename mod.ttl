@@ -33,6 +33,7 @@
 @prefix spdx: <http://spdx.org/licenses/> .
 @prefix accessright: <http://publications.europa.eu/resource/authority/access-right/> .
 @prefix freq: <http://purl.org/cld/freq/> .
+@prefix lexvo: <http://lexvo.org/id/iso639-1/> .
 
 <https://w3id.org/mod> rdf:type owl:Ontology ,
                                 mod:SemanticArtefact ,
@@ -80,9 +81,9 @@
                                               <https://doi.org/10.1007/s13740-018-0091-5> ,
                                               <https://doi.org/10.1371/journal.pcbi.1009041> ,
                                               <https://doi.org/10.5771/0943-7444-2020-2-138> ;
-                       dcterms:language <http://lexvo.org/id/iso639-1/en> ,
-                                        <http://lexvo.org/id/iso639-1/es> ,
-                                        <http://lexvo.org/id/iso639-1/fr> ;
+                       dcterms:language lexvo:en ,
+                                        lexvo:es ,
+                                        lexvo:fr ;
                        dcterms:license spdx:CC-BY-4.0 ;
                        dcterms:modified "2026-12-04" ;
                        dcterms:publisher <https://ror.org/00q2w1j53> ,
@@ -143,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "401594"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "411705"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -1050,7 +1051,7 @@ dcterms:language    rdf:type                owl:AnnotationProperty ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
                     dcam:rangeIncludes      dcterms:LinguisticSystem ;
-                    dcterms:description     "DCTERMS: A language of the resource. Recommended practice is to use either a non-literal value representing a language from a controlled vocabulary such as ISO 639-2 or ISO 639-3, or a literal value consisting of an IETF Best Current Practice 47 [[IETF-BCP47](https://tools.ietf.org/html/bcp47)] language tag. OMV: The language of the content of the ontology, i.e. English, French, etc. DOAP: ISO language code a project has been translated into."@en ;
+                    dcterms:description     "DCTERMS: A language of the resource. Recommended practice is to use either a non-literal value representing a language from a controlled vocabulary such as ISO 639-2 or ISO 639-3, or a literal value consisting of an IETF Best Current Practice 47 [[IETF-BCP47](https://tools.ietf.org/html/bcp47)] language tag. OMV: The language of the content of the ontology, i.e. English, French, etc. DOAP: ISO language code a project has been translated into. MOD: Use Lexvo ISO 639-1 IRIs (http://lexvo.org/id/iso639-1/xx), e.g., lexvo:en; for a regional variant, the BCP 47 tag is appended (e.g., lexvo:pt-BR)."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2008-01-14"^^xsd:date ;
                     dcterms:relation        omv:naturalLanguage ,
@@ -4519,6 +4520,12 @@ dcterms:LicenseDocument rdf:type owl:Class ;
                         rdfs:label "License Document"@en .
 
 
+###  http://purl.org/dc/terms/LinguisticSystem
+dcterms:LinguisticSystem rdf:type owl:Class ;
+                         rdfs:isDefinedBy dcterms: ;
+                         rdfs:label "Linguistic System"@en .
+
+
 ###  http://purl.org/dc/terms/RightsStatement
 dcterms:RightsStatement rdf:type owl:Class ;
                         rdfs:isDefinedBy dcterms: ;
@@ -4724,6 +4731,321 @@ idot: rdf:type owl:NamedIndividual .
 
 ###  http://kannel.open.ac.uk/ontology
 <http://kannel.open.ac.uk/ontology> rdf:type owl:NamedIndividual .
+
+
+###  http://lexvo.org/id/iso639-1/ar
+lexvo:ar rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Arabic"@en ,
+                    "arabe"@fr ,
+                    "árabe"@es .
+
+
+###  http://lexvo.org/id/iso639-1/bg
+lexvo:bg rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Bulgarian"@en ,
+                    "bulgare"@fr ,
+                    "búlgaro"@es .
+
+
+###  http://lexvo.org/id/iso639-1/ca
+lexvo:ca rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Catalan"@en ,
+                    "catalan"@fr ,
+                    "catalán"@es .
+
+
+###  http://lexvo.org/id/iso639-1/cs
+lexvo:cs rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Czech"@en ,
+                    "tchèque"@fr ,
+                    "checo"@es .
+
+
+###  http://lexvo.org/id/iso639-1/da
+lexvo:da rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Danish"@en ,
+                    "danois"@fr ,
+                    "danés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/de
+lexvo:de rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "German"@en ,
+                    "allemand"@fr ,
+                    "alemán"@es .
+
+
+###  http://lexvo.org/id/iso639-1/el
+lexvo:el rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Greek"@en ,
+                    "grec"@fr ,
+                    "griego"@es .
+
+
+###  http://lexvo.org/id/iso639-1/en
+lexvo:en rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "English"@en ,
+                    "anglais"@fr ,
+                    "inglés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/es
+lexvo:es rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Spanish"@en ,
+                    "espagnol"@fr ,
+                    "español"@es .
+
+
+###  http://lexvo.org/id/iso639-1/et
+lexvo:et rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Estonian"@en ,
+                    "estonien"@fr ,
+                    "estonio"@es .
+
+
+###  http://lexvo.org/id/iso639-1/fi
+lexvo:fi rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Finnish"@en ,
+                    "finnois"@fr ,
+                    "finés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/fr
+lexvo:fr rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "French"@en ,
+                    "français"@fr ,
+                    "francés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/ga
+lexvo:ga rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Irish"@en ,
+                    "irlandais"@fr ,
+                    "irlandés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/hi
+lexvo:hi rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Hindi"@en ,
+                    "hindi"@fr ,
+                    "hindi"@es .
+
+
+###  http://lexvo.org/id/iso639-1/hr
+lexvo:hr rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Croatian"@en ,
+                    "croate"@fr ,
+                    "croata"@es .
+
+
+###  http://lexvo.org/id/iso639-1/hu
+lexvo:hu rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Hungarian"@en ,
+                    "hongrois"@fr ,
+                    "húngaro"@es .
+
+
+###  http://lexvo.org/id/iso639-1/it
+lexvo:it rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Italian"@en ,
+                    "italien"@fr ,
+                    "italiano"@es .
+
+
+###  http://lexvo.org/id/iso639-1/ja
+lexvo:ja rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Japanese"@en ,
+                    "japonais"@fr ,
+                    "japonés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/ko
+lexvo:ko rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Korean"@en ,
+                    "coréen"@fr ,
+                    "coreano"@es .
+
+
+###  http://lexvo.org/id/iso639-1/lt
+lexvo:lt rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Lithuanian"@en ,
+                    "lituanien"@fr ,
+                    "lituano"@es .
+
+
+###  http://lexvo.org/id/iso639-1/lv
+lexvo:lv rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Latvian"@en ,
+                    "letton"@fr ,
+                    "letón"@es .
+
+
+###  http://lexvo.org/id/iso639-1/mt
+lexvo:mt rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Maltese"@en ,
+                    "maltais"@fr ,
+                    "maltés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/nl
+lexvo:nl rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Dutch"@en ,
+                    "néerlandais"@fr ,
+                    "neerlandés"@es .
+
+
+###  http://lexvo.org/id/iso639-1/no
+lexvo:no rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Norwegian"@en ,
+                    "norvégien"@fr ,
+                    "noruego"@es .
+
+
+###  http://lexvo.org/id/iso639-1/pl
+lexvo:pl rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Polish"@en ,
+                    "polonais"@fr ,
+                    "polaco"@es .
+
+
+###  http://lexvo.org/id/iso639-1/pt
+lexvo:pt rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Portuguese"@en ,
+                    "portugais"@fr ,
+                    "portugués"@es .
+
+
+###  http://lexvo.org/id/iso639-1/pt-BR
+lexvo:pt-BR rdf:type dcterms:LinguisticSystem ,
+                     owl:NamedIndividual ;
+            rdfs:isDefinedBy <http://lexvo.org/> ;
+            rdfs:label "Brazilian Portuguese"@en ,
+                       "portugais du Brésil"@fr ,
+                       "portugués de Brasil"@es .
+
+
+###  http://lexvo.org/id/iso639-1/ro
+lexvo:ro rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Romanian"@en ,
+                    "roumain"@fr ,
+                    "rumano"@es .
+
+
+###  http://lexvo.org/id/iso639-1/ru
+lexvo:ru rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Russian"@en ,
+                    "russe"@fr ,
+                    "ruso"@es .
+
+
+###  http://lexvo.org/id/iso639-1/sk
+lexvo:sk rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Slovak"@en ,
+                    "slovaque"@fr ,
+                    "eslovaco"@es .
+
+
+###  http://lexvo.org/id/iso639-1/sl
+lexvo:sl rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Slovenian"@en ,
+                    "slovène"@fr ,
+                    "esloveno"@es .
+
+
+###  http://lexvo.org/id/iso639-1/sv
+lexvo:sv rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Swedish"@en ,
+                    "suédois"@fr ,
+                    "sueco"@es .
+
+
+###  http://lexvo.org/id/iso639-1/sw
+lexvo:sw rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Swahili"@en ,
+                    "swahili"@fr ,
+                    "suajili"@es .
+
+
+###  http://lexvo.org/id/iso639-1/uk
+lexvo:uk rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Ukrainian"@en ,
+                    "ukrainien"@fr ,
+                    "ucraniano"@es .
+
+
+###  http://lexvo.org/id/iso639-1/zh
+lexvo:zh rdf:type dcterms:LinguisticSystem ,
+                  owl:NamedIndividual ;
+         rdfs:isDefinedBy <http://lexvo.org/> ;
+         rdfs:label "Chinese"@en ,
+                    "chinois"@fr ,
+                    "chino"@es .
 
 
 ###  http://omv.ontoware.org/2005/05/ontology
