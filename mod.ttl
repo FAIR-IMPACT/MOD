@@ -142,7 +142,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "321945"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "321846"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -781,9 +781,7 @@ mod:URI             rdf:type                owl:DatatypeProperty ;
 ###  http://www.w3.org/2002/07/owl#versionIRI
 owl:versionIRI      rdfs:label              "version IRI"@en ,
                                             "IRI de la version"@fr ;
-                    rdfs:domain             owl:Ontology ;
                     dcam:domainIncludes     mod:SemanticArtefact ;
-                    rdfs:range              owl:Ontology ;
                     dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "OWL: The property that identifies the version IRI of an ontology."@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/2002/07/owl> ;
@@ -897,7 +895,7 @@ owl:deprecated      rdf:type                owl:AnnotationProperty ;
 mod:hasRepresentationLanguage
                     rdf:type                owl:DatatypeProperty ;
                     rdfs:label              "has representation language"@en ,
-                                            "langage de représentation"@fr ;
+                                            "a pour langage de représentation"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
                     rdfs:range              mod:RepresentationLanguage ;
                     dcterms:description     "MOD: A language that is used to create an ontology. OMV: The ontology language."@en ;
@@ -2125,7 +2123,7 @@ vann:example        rdf:type                owl:AnnotationProperty ;
 ###  https://w3id.org/mod#conformsToKnowledgeRepresentationParadigm
 mod:conformsToKnowledgeRepresentationParadigm
                     rdf:type                owl:ObjectProperty ;
-                    rdfs:label              "knowledge representation paradigm"@en ,
+                    rdfs:label              "conforms to knowledge representation paradigm"@en ,
                                             "paradigme de représentation des connaissances"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
                     rdfs:range              mod:KnowledgeRepresentationParadigm ;
