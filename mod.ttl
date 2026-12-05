@@ -696,7 +696,8 @@ mod:acronym         rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "acronym"@en ,
                                             "acronyme"@fr ,
                                             "acrónimo"@es ;
-                    rdfs:domain             mod:SemanticArtefact ;
+                    dcam:domainIncludes     mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ;
                     rdfs:range              xsd:string ;
                     dcterms:description     "MOD: Short acronym label, often used as an identifier within some ontology platforms such as BioPortal or OBO Foundry. OMV: A short name by which an ontology is formally known."@en ;
                     rdfs:isDefinedBy        <http://omv.ontoware.org/2005/05/ontology> ;
@@ -1381,7 +1382,8 @@ dcterms:created     rdf:type                owl:AnnotationProperty ;
                                             dcterms:date ;
                     rdfs:label              "creation date"@en ,
                                             "date de création"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefactCatalog ,
+                    dcam:domainIncludes     mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ,
                                             mod:SemanticArtefactCatalogRecord ,
                                             mod:SemanticArtefactDistribution ;
                     rdfs:range              rdfs:Literal ;
@@ -1412,7 +1414,8 @@ dcterms:modified    rdf:type                owl:AnnotationProperty ;
                                             dcterms:date ;
                     rdfs:label              "modification date"@en ,
                                             "date de modification"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefactCatalog ,
+                    dcam:domainIncludes     mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ,
                                             mod:SemanticArtefactCatalogRecord ,
                                             mod:SemanticArtefactDistribution ;
                     rdfs:range              rdfs:Literal ;
