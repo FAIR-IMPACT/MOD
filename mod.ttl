@@ -1020,7 +1020,8 @@ dcterms:license     rdf:type                owl:AnnotationProperty ;
                                             "licence"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
-                    dcam:rangeIncludes      dcterms:LicenseDocument ;
+                    dcam:rangeIncludes      dcterms:LicenseDocument ,
+                                            rdfs:Resource ;
                     dcterms:description     "DCTERMS: A legal document giving official permission to do something with the resource. Recommended practice is to identify the license document with a URI. If this is not possible or feasible, a literal value that identifies the license may be provided. DCTERMS:rights Information about rights held in and over the resource. OMV: Underlying license model. SCHEMA: A license document that applies to this content, typically indicated by URL."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2004-06-14"^^xsd:date ;
@@ -1883,7 +1884,7 @@ mod:analytics       rdf:type                owl:AnnotationProperty ;
 
 
 ###  http://usefulinc.com/ns/doap#repository
-doap:repository     rdf:type                owl:ObjectProperty ;
+doap:repository     rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "repository"@en ,
                                             "entrepôt"@fr ;
                     rdfs:domain             doap:Project ;
@@ -3358,7 +3359,7 @@ void:propertyPartition
 
 
 ###  http://purl.org/dc/terms/hasVersion
-dcterms:hasVersion  rdf:type                owl:ObjectProperty ;
+dcterms:hasVersion  rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "has version"@en ,
                                             "a pour version"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ;
@@ -3505,11 +3506,9 @@ schema:associatedMedia
 
 
 ###  http://xmlns.com/foaf/0.1/depiction
-foaf:depiction      rdf:type                owl:ObjectProperty ;
-                    owl:inverseOf           foaf:depicts ;
+foaf:depiction      rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "depiction"@en ,
                                             "représentation"@fr ;
-                    rdfs:domain             owl:Thing ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
                     rdfs:range              foaf:Image ;
@@ -3526,11 +3525,9 @@ foaf:depiction      rdf:type                owl:ObjectProperty ;
 
 
 ###  http://xmlns.com/foaf/0.1/logo
-foaf:logo           rdf:type                owl:InverseFunctionalProperty ,
-                                            owl:ObjectProperty ;
+foaf:logo           rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "logo"@en ,
                                             "logo"@fr ;
-                    rdfs:domain             owl:Thing ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
                     rdfs:range              owl:Thing ;
