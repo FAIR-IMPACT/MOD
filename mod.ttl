@@ -143,7 +143,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "397118"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "401594"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -481,9 +481,9 @@ mod:EngineeringMethodology
                     rdfs:label              "Semantic Artefact Engineering Methodology"@en ,
                                             "Méthodologie d’ingénierie des artefacts sémantiques"@fr ,
                                             "Metodología de ingeniería de artefactos semánticos"@es ;
-                    dcterms:description     "(to come)"@en ,
-                                            "(to come)"@fr ,
-                                            "(to come)"@es ;
+                    dcterms:description     "Methodology, or set of principles, followed to design, develop and maintain a semantic artefact."@en ,
+                                            "Méthodologie, ou ensemble de principes, suivie pour concevoir, développer et maintenir un artefact sémantique."@fr ,
+                                            "Metodología, o conjunto de principios, seguida para diseñar, desarrollar y mantener un artefacto semántico."@es ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2021-12-01"^^xsd:date ;
                     pav:derivedFrom         <https://w3id.org/mod/2.0> ;
@@ -5647,6 +5647,15 @@ mod:CoreOntology rdf:type owl:NamedIndividual ,
                  skos:definition "OMV: describes the most important concepts in a specific domain"@en .
 
 
+###  https://w3id.org/mod#DILIGENT
+mod:DILIGENT rdf:type owl:NamedIndividual ,
+                      mod:EngineeringMethodology ;
+             dcterms:description "Methodology for distributed, loosely-controlled and evolving engineering of ontologies, based on argumentation among stakeholders."@en ;
+             dcterms:source <https://doi.org/10.1007/978-3-540-92673-3_7> ;
+             rdfs:isDefinedBy <https://w3id.org/mod> ;
+             rdfs:label "DILIGENT"@en .
+
+
 ###  https://w3id.org/mod#DataHarmonyTaxonomySuite
 mod:DataHarmonyTaxonomySuite rdf:type owl:NamedIndividual ,
                                       mod:SemanticArtefactCatalogueTechnology ;
@@ -5776,6 +5785,24 @@ mod:KnowledgeGraph rdf:type owl:NamedIndividual ,
                               "Graphe de connaissances"@fr ,
                               "Grafo de conocimiento"@es ;
                    skos:definition "MOD: knowledge represented as a graph of interlinked entities and relations, following knowledge graph approaches."@en .
+
+
+###  https://w3id.org/mod#LOT-Methodology
+mod:LOT-Methodology rdf:type owl:NamedIndividual ,
+                             mod:EngineeringMethodology ;
+                    dcterms:description "Industrial methodology for developing ontologies and vocabularies, inspired by agile software development and focused on the reuse of terms from existing ontologies."@en ;
+                    rdfs:isDefinedBy <https://w3id.org/mod> ;
+                    rdfs:label "LOT (Linked Open Terms)"@en ;
+                    foaf:homepage <https://lot.linkeddata.es/> .
+
+
+###  https://w3id.org/mod#METHONTOLOGY
+mod:METHONTOLOGY rdf:type owl:NamedIndividual ,
+                          mod:EngineeringMethodology ;
+                 dcterms:description "Methodology for building ontologies from scratch, defining the ontology development process and life cycle based on evolving prototypes."@en ;
+                 dcterms:source <https://aaai.org/papers/0005-ss97-06-005-methontology-from-ontological-art-towards-ontological-engineering/> ;
+                 rdfs:isDefinedBy <https://w3id.org/mod> ;
+                 rdfs:label "METHONTOLOGY"@en .
 
 
 ###  https://w3id.org/mod#MIRO-Guideline-A.1
@@ -6019,6 +6046,24 @@ mod:MediationTask rdf:type owl:NamedIndividual ,
                   skos:definition "OMV: the ontology is built to reduce the ambiguities between communicating human or machine agents. It can act as a normative model which formally and clearly defines the meaning of the terms employed in agent interactions. In the context of programmed agents, the task is envisioned to be performed automatically."@en .
 
 
+###  https://w3id.org/mod#NeOn-Methodology
+mod:NeOn-Methodology rdf:type owl:NamedIndividual ,
+                              mod:EngineeringMethodology ;
+                     dcterms:description "Scenario-based methodology for building networks of ontologies, emphasizing the reuse and re-engineering of knowledge resources, developed in the NeOn project."@en ;
+                     dcterms:source <https://doi.org/10.1007/978-3-642-24794-1_2> ;
+                     rdfs:isDefinedBy <https://w3id.org/mod> ;
+                     rdfs:label "NeOn Methodology"@en .
+
+
+###  https://w3id.org/mod#OBO-FoundryPrinciples
+mod:OBO-FoundryPrinciples rdf:type owl:NamedIndividual ,
+                                   mod:EngineeringMethodology ;
+                          dcterms:description "Set of shared principles for developing interoperable ontologies in the biological and biomedical domains."@en ;
+                          rdfs:isDefinedBy <https://w3id.org/mod> ;
+                          rdfs:label "OBO Foundry principles"@en ;
+                          foaf:homepage <https://obofoundry.org/principles/fp-000-summary.html> .
+
+
 ###  https://w3id.org/mod#OCLC-TerminologyServices
 mod:OCLC-TerminologyServices rdf:type owl:NamedIndividual ,
                                       mod:SemanticArtefactCatalogueTechnology ;
@@ -6209,6 +6254,15 @@ mod:QueryRewritingTask rdf:type owl:NamedIndividual ,
                        skos:definition "OMV: complementary to the query formulation task, this task applies ontologies to semantically optimize query expressions by means of the domain knowledge (constraints, subsumption relations etc.). The task can be interpreted as a particular kind of information filtering. The task is performed automatically; however, it assumes the availability of patterns describing the transformations at query level."@en .
 
 
+###  https://w3id.org/mod#SAMOD
+mod:SAMOD rdf:type owl:NamedIndividual ,
+                   mod:EngineeringMethodology ;
+          dcterms:description "Agile, test-driven methodology for ontology development based on small iterative steps (test case, modelet, merge and refactoring)."@en ;
+          rdfs:isDefinedBy <https://w3id.org/mod> ;
+          rdfs:label "SAMOD (Simplified Agile Methodology for Ontology Development)"@en ;
+          foaf:homepage <https://essepuntato.it/samod/> .
+
+
 ###  https://w3id.org/mod#SKOS-Model
 mod:SKOS-Model rdf:type owl:NamedIndividual ,
                         mod:KnowledgeRepresentationParadigm ;
@@ -6384,6 +6438,15 @@ mod:TopBraidComposer rdf:type owl:NamedIndividual ,
                      foaf:homepage <https://www.topquadrant.com/> .
 
 
+###  https://w3id.org/mod#UPON
+mod:UPON rdf:type owl:NamedIndividual ,
+                  mod:EngineeringMethodology ;
+         dcterms:description "Use-case driven, iterative and incremental methodology for ontology building derived from the Unified Software Development Process."@en ;
+         dcterms:source <https://doi.org/10.1016/j.is.2008.07.002> ;
+         rdfs:isDefinedBy <https://w3id.org/mod> ;
+         rdfs:label "UPON (Unified Process for ONtology building)"@en .
+
+
 ###  https://w3id.org/mod#UpperLevelOntology
 mod:UpperLevelOntology rdf:type owl:NamedIndividual ,
                                 mod:SemanticArtefactType ;
@@ -6446,6 +6509,15 @@ mod:WebProtege rdf:type owl:NamedIndividual ,
                rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "WebProtégé"@en ;
                foaf:homepage <https://webprotege.stanford.edu/> .
+
+
+###  https://w3id.org/mod#eXtremeDesign
+mod:eXtremeDesign rdf:type owl:NamedIndividual ,
+                           mod:EngineeringMethodology ;
+                  dcterms:description "Agile, collaborative ontology design methodology based on the reuse of ontology design patterns."@en ;
+                  rdfs:isDefinedBy <https://w3id.org/mod> ;
+                  rdfs:label "eXtreme Design (XD)"@en ;
+                  foaf:homepage <http://ontologydesignpatterns.org/> .
 
 
 ###  https://w3id.org/mod#iQvoc
