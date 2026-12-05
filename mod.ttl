@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "569016"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "581690"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -178,7 +178,7 @@
                                          <https://orcid.org/0000-0003-3499-8262> ;
                        mod:URI "https://w3id.org/mod"^^xsd:anyURI ;
                        mod:acronym "MOD" ;
-                       mod:authorProperty "http://purl.org/pav/importedBy"^^xsd:anyURI ;
+                       mod:authorProperty "http://purl.org/dc/terms/creator"^^xsd:anyURI ;
                        mod:classesWithMoreThan25Children "0"^^xsd:integer ;
                        mod:classesWithNoLabel "0"^^xsd:integer ;
                        mod:comesFromTheSameDomain <http://omv.ontoware.org/2005/05/ontology> ,
@@ -246,7 +246,7 @@
                                        <http://www.w3.org/ns/sparql-service-description> ,
                                        foaf: ,
                                        schema: ;
-                       mod:modifiedProperty "http://purl.org/pav/importedOn"^^xsd:anyURI ;
+                       mod:modifiedProperty "http://purl.org/dc/terms/modified"^^xsd:anyURI ;
                        mod:numberOfAgents "15"^^xsd:integer ;
                        mod:numberOfAxioms "2549"^^xsd:integer ;
                        mod:numberOfClasses "42"^^xsd:integer ;
@@ -285,6 +285,153 @@
 #################################################################
 #    MOD Datatypes
 #################################################################
+
+
+###  https://w3id.org/mod#AuthorPropertyValue
+mod:AuthorPropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://purl.org/dc/elements/1.1/creator"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/creator"^^xsd:anyURI
+                                                          "http://schema.org/author"^^xsd:anyURI
+                                                          "http://www.w3.org/ns/prov#wasAttributedTo"^^xsd:anyURI
+                                                          "http://purl.org/pav/authoredBy"^^xsd:anyURI
+                                                          "http://purl.org/pav/createdBy"^^xsd:anyURI
+                                                          "http://xmlns.com/foaf/0.1/maker"^^xsd:anyURI
+                                                          "http://purl.obolibrary.org/obo/IAO_0000117"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "author property value"@en ,
+                                            "valeur de propriété d'auteur"@fr ,
+                                            "valor de propiedad de autor"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:authorProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
+
+
+###  https://w3id.org/mod#CreatedPropertyValue
+mod:CreatedPropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://purl.org/dc/terms/created"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/issued"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/date"^^xsd:anyURI
+                                                          "http://purl.org/dc/elements/1.1/date"^^xsd:anyURI
+                                                          "http://purl.org/pav/authoredOn"^^xsd:anyURI
+                                                          "http://purl.org/pav/contributedOn"^^xsd:anyURI
+                                                          "http://purl.org/pav/createdOn"^^xsd:anyURI
+                                                          "http://schema.org/dateCreated"^^xsd:anyURI
+                                                          "http://www.w3.org/ns/prov#generatedAtTime"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "creation date property value"@en ,
+                                            "valeur de propriété de date de création"@fr ,
+                                            "valor de propiedad de fecha de creación"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:createdProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
+
+
+###  https://w3id.org/mod#DefinitionPropertyValue
+mod:DefinitionPropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://www.w3.org/2004/02/skos/core#definition"^^xsd:anyURI
+                                                          "http://www.w3.org/2000/01/rdf-schema#comment"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/description"^^xsd:anyURI
+                                                          "http://purl.org/dc/elements/1.1/description"^^xsd:anyURI
+                                                          "http://schema.org/description"^^xsd:anyURI
+                                                          "http://www.geneontology.org/formats/oboInOwl#hasDefinition"^^xsd:anyURI
+                                                          "http://purl.obolibrary.org/obo/IAO_0000115"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "definition property value"@en ,
+                                            "valeur de propriété de définition"@fr ,
+                                            "valor de propiedad de definición"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:definitionProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
+
+
+###  https://w3id.org/mod#HierarchyPropertyValue
+mod:HierarchyPropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://www.w3.org/2000/01/rdf-schema#subClassOf"^^xsd:anyURI
+                                                          "http://www.w3.org/2004/02/skos/core#broader"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "hierarchy property value"@en ,
+                                            "valeur de propriété de hiérarchie"@fr ,
+                                            "valor de propiedad de jerarquía"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:hierarchyProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
+
+
+###  https://w3id.org/mod#ModifiedPropertyValue
+mod:ModifiedPropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://purl.org/dc/terms/modified"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/issued"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/date"^^xsd:anyURI
+                                                          "http://purl.org/dc/elements/1.1/date"^^xsd:anyURI
+                                                          "http://purl.org/pav/authoredOn"^^xsd:anyURI
+                                                          "http://purl.org/pav/contributedOn"^^xsd:anyURI
+                                                          "http://purl.org/pav/lastUpdateOn"^^xsd:anyURI
+                                                          "http://schema.org/dateModified"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "modification date property value"@en ,
+                                            "valeur de propriété de date de modification"@fr ,
+                                            "valor de propiedad de fecha de modificación"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:modifiedProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
+
+
+###  https://w3id.org/mod#ObsoletePropertyValue
+mod:ObsoletePropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://www.w3.org/2002/07/owl#deprecated"^^xsd:anyURI
+                                                          "http://identifiers.org/idot/obsolete"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "obsolete property value"@en ,
+                                            "valeur de propriété d'obsolescence"@fr ,
+                                            "valor de propiedad de obsolescencia"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:obsoleteProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
+
+
+###  https://w3id.org/mod#PrefLabelPropertyValue
+mod:PrefLabelPropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://www.w3.org/2004/02/skos/core#prefLabel"^^xsd:anyURI
+                                                          "http://www.w3.org/2000/01/rdf-schema#label"^^xsd:anyURI
+                                                          "http://schema.org/name"^^xsd:anyURI
+                                                          "http://xmlns.com/foaf/0.1/name"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/title"^^xsd:anyURI
+                                                          "http://purl.org/dc/elements/1.1/title"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "preferred label property value"@en ,
+                                            "valeur de propriété de nom préféré"@fr ,
+                                            "valor de propiedad de etiqueta preferida"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:prefLabelProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
 
 
 ###  https://w3id.org/mod#RepresentationLanguage
@@ -348,6 +495,29 @@ mod:Status          rdf:type                rdfs:Datatype ;
 
             #OTHER STATEMENTS
                     rdfs:comment            "Enumeration of the values allowed for mod:status, taken from the OntoPortal submission status values."@en .
+
+
+###  https://w3id.org/mod#SynonymPropertyValue
+mod:SynonymPropertyValue
+                    rdf:type                rdfs:Datatype ;
+                    owl:equivalentClass     [ rdf:type rdfs:Datatype ;
+                                              owl:oneOf ( "http://www.w3.org/2004/02/skos/core#altLabel"^^xsd:anyURI
+                                                          "http://purl.org/dc/terms/alternative"^^xsd:anyURI
+                                                          "http://schema.org/alternateName"^^xsd:anyURI
+                                                          "http://www.geneontology.org/formats/oboInOwl#hasSynonym"^^xsd:anyURI
+                                                          "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"^^xsd:anyURI
+                                                          "http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"^^xsd:anyURI
+                                                          "http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym"^^xsd:anyURI
+                                                          "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"^^xsd:anyURI
+                                                        )
+                                            ] ;
+                    rdfs:label              "synonym property value"@en ,
+                                            "valeur de propriété de synonyme"@fr ,
+                                            "valor de propiedad de sinónimo"@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+
+            #OTHER STATEMENTS
+                    rdfs:comment            "Enumeration of the values allowed for mod:synonymProperty, taken from the OntoPortal submission metadata values (corrected), plus values used in AgroPortal."@en .
 
 
 #################################################################
@@ -2535,7 +2705,7 @@ mod:prefLabelProperty
                     rdfs:label              "object preferred label property"@en ,
                                             "propriété de nom préféré des objets"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:PrefLabelPropertyValue ;
                     dcterms:description     "MOD: Property used to specify object's preferred label."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
@@ -2553,7 +2723,7 @@ mod:synonymProperty rdf:type                owl:DatatypeProperty ;
                     rdfs:label              "object synonym property"@en ,
                                             "propriété de synonyme des objets"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:SynonymPropertyValue ;
                     dcterms:description     "MOD: Property used to specify object's synonym."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
@@ -2574,7 +2744,7 @@ mod:definitionProperty
                     rdfs:label              "object definition property"@en ,
                                             "propriété de définition des objets"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:DefinitionPropertyValue ;
                     dcterms:description     "MOD: Property used to specify object's definition."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
@@ -2592,7 +2762,7 @@ mod:authorProperty  rdf:type                owl:DatatypeProperty ;
                     rdfs:label              "object author property"@en ,
                                             "propriété d'auteur des objets"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:AuthorPropertyValue ;
                     dcterms:description     "MOD: Property used to specify object's author."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
@@ -2610,7 +2780,7 @@ mod:obsoleteProperty
                     rdfs:label              "object obsolete property"@en ,
                                             "propriété d'obsolescence des objets"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:ObsoletePropertyValue ;
                     dcterms:description     "MOD: Property used to specify obsolete object."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
@@ -2627,7 +2797,7 @@ mod:createdProperty rdf:type                owl:DatatypeProperty ;
                     rdfs:label              "object creation date property"@en ,
                                             "propriété de date de création des objets"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:CreatedPropertyValue ;
                     dcterms:description     "MOD: Property used to specify the date of creation of a class or another object in the ontology."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2024-05-30"^^xsd:date ;
@@ -2645,7 +2815,7 @@ mod:modifiedProperty
                     rdfs:label              "object modification date property"@en ,
                                             "propriété de date de modification des objets"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:ModifiedPropertyValue ;
                     dcterms:description     "MOD: Property used to specify the date of modification of a class or another object in the ontology."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2024-05-30"^^xsd:date ;
@@ -2663,7 +2833,7 @@ mod:hierarchyProperty
                     rdfs:label              "transitive hierarchy property"@en ,
                                             "propriété de hiérarchie transitive"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:HierarchyPropertyValue ;
                     dcterms:description     "MOD: Property used to specify the hierarchy (e.g. rdfs:subClassOf or skos:broader)."@en ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2018-08-02"^^xsd:date ;
@@ -6358,10 +6528,10 @@ mod:Crop-Ontology rdf:type owl:NamedIndividual ,
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "Crop Ontology"@en ;
                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                      vcard:fn "Marie-Angélique Laporte"
+                                      vcard:fn "Elizabeth Arnaud"
                                     ] ,
                                     [ rdf:type vcard:Kind ;
-                                      vcard:fn "Elizabeth Arnaud"
+                                      vcard:fn "Marie-Angélique Laporte"
                                     ] ;
                   foaf:homepage <https://cropontology.org> ;
                   mod:status "production" .
@@ -6690,10 +6860,10 @@ mod:FAIRsharing rdf:type owl:NamedIndividual ,
                 rdfs:isDefinedBy <https://w3id.org/mod> ;
                 rdfs:label "FAIRsharing"@en ;
                 dcat:contactPoint [ rdf:type vcard:Kind ;
-                                    vcard:fn "Allyson Lister"
+                                    vcard:fn "Susanna Sansone"
                                   ] ,
                                   [ rdf:type vcard:Kind ;
-                                    vcard:fn "Susanna Sansone"
+                                    vcard:fn "Allyson Lister"
                                   ] ;
                 foaf:homepage <https://fairsharing.org/> ;
                 mod:status "production" .
@@ -7070,10 +7240,10 @@ mod:LD4P-Authority-Lookup-Service rdf:type owl:NamedIndividual ,
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "LD4P Authority Lookup Service"@en ;
                                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Dave Eichmann"
+                                                      vcard:fn "Lynette Rayle"
                                                     ] ,
                                                     [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Lynette Rayle"
+                                                      vcard:fn "Dave Eichmann"
                                                     ] ;
                                   foaf:homepage <https://lookup.ld4l.org/> ;
                                   mod:status "production" .
@@ -7136,10 +7306,10 @@ mod:Legivoc rdf:type owl:NamedIndividual ,
             rdfs:isDefinedBy <https://w3id.org/mod> ;
             rdfs:label "Legivoc"@en ;
             dcat:contactPoint [ rdf:type vcard:Kind ;
-                                vcard:fn "Xavier Pradel"
+                                vcard:fn "Hughes-Jehan Vibert"
                               ] ,
                               [ rdf:type vcard:Kind ;
-                                vcard:fn "Hughes-Jehan Vibert"
+                                vcard:fn "Xavier Pradel"
                               ] ;
             foaf:homepage <https://legivoc.org> ;
             mod:status "production" .
@@ -7204,10 +7374,10 @@ mod:Linked-Open-Vocabularies rdf:type owl:NamedIndividual ,
                              rdfs:isDefinedBy <https://w3id.org/mod> ;
                              rdfs:label "Linked Open Vocabularies (LOV)"@en ;
                              dcat:contactPoint [ rdf:type vcard:Kind ;
-                                                 vcard:fn "Ghislain Atemezing"
+                                                 vcard:fn "María Poveda"
                                                ] ,
                                                [ rdf:type vcard:Kind ;
-                                                 vcard:fn "María Poveda"
+                                                 vcard:fn "Ghislain Atemezing"
                                                ] ;
                              foaf:homepage <https://lov.linkeddata.e> ;
                              mod:status "production" .
@@ -7258,10 +7428,10 @@ mod:LovPortal rdf:type owl:NamedIndividual ,
               rdfs:isDefinedBy <https://w3id.org/mod> ;
               rdfs:label "LovPortal"@en ;
               dcat:contactPoint [ rdf:type vcard:Kind ;
-                                  vcard:fn "Clement Jonquet"
+                                  vcard:hasEmail <mailto:lovportal-support@lirmm.fr>
                                 ] ,
                                 [ rdf:type vcard:Kind ;
-                                  vcard:hasEmail <mailto:lovportal-support@lirmm.fr>
+                                  vcard:fn "Clement Jonquet"
                                 ] ;
               foaf:homepage <https://lovportal.lirmm.fr/> ;
               mod:catalogueTechnology mod:OntoPortal ;
@@ -7763,10 +7933,10 @@ mod:NFDI4Chem-Terminology-Service rdf:type owl:NamedIndividual ,
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "NFDI4Chem Terminology Service"@en ;
                                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Oliver Koepler"
+                                                      vcard:fn "Philip Strömert"
                                                     ] ,
                                                     [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Philip Strömert"
+                                                      vcard:fn "Oliver Koepler"
                                                     ] ;
                                   foaf:homepage <https://terminology.nfdi4chem.de/ts/> ;
                                   mod:catalogueTechnology mod:OLS ;
@@ -8485,10 +8655,10 @@ mod:Research-Vocabulary-Australia rdf:type owl:NamedIndividual ,
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "Research Vocabulary Australia"@en ;
                                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Nicholas Carr"
+                                                      vcard:fn "Simon Cox"
                                                     ] ,
                                                     [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Simon Cox"
+                                                      vcard:fn "Nicholas Carr"
                                                     ] ;
                                   foaf:homepage <https://vocabs.ardc.edu.au/> ;
                                   mod:catalogueTechnology mod:VocPrez ;
@@ -8539,10 +8709,10 @@ mod:SPAR-Ontologies rdf:type owl:NamedIndividual ,
                     rdfs:isDefinedBy <https://w3id.org/mod> ;
                     rdfs:label "SPAR Ontologies"@en ;
                     dcat:contactPoint [ rdf:type vcard:Kind ;
-                                        vcard:fn "David Shotton"
+                                        vcard:fn "Silvio Peroni"
                                       ] ,
                                       [ rdf:type vcard:Kind ;
-                                        vcard:fn "Silvio Peroni"
+                                        vcard:fn "David Shotton"
                                       ] ;
                     foaf:homepage <http://www.sparontologies.net> ;
                     mod:status "production" .
@@ -8634,10 +8804,10 @@ mod:SemLookP rdf:type owl:NamedIndividual ,
              rdfs:isDefinedBy <https://w3id.org/mod> ;
              rdfs:label "SemLookP"@en ;
              dcat:contactPoint [ rdf:type vcard:Kind ;
-                                 vcard:fn "Julian Schneider"
+                                 vcard:fn "Roman Baum"
                                ] ,
                                [ rdf:type vcard:Kind ;
-                                 vcard:fn "Roman Baum"
+                                 vcard:fn "Julian Schneider"
                                ] ;
              foaf:homepage <https://semanticlookup.zbmed.de/> ;
              mod:catalogueTechnology mod:OLS ;
@@ -9015,10 +9185,10 @@ mod:Vocab rdf:type owl:NamedIndividual ,
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Vocab"@en ;
           dcat:contactPoint [ rdf:type vcard:Kind ;
-                              vcard:fn "Daniel Garijo"
+                              vcard:fn "María Poveda"
                             ] ,
                             [ rdf:type vcard:Kind ;
-                              vcard:fn "María Poveda"
+                              vcard:fn "Daniel Garijo"
                             ] ;
           foaf:homepage <https://github.com/oeg-upm/vocab.linkeddata.es> .
 
@@ -9050,13 +9220,13 @@ mod:Vocabulary-Broker rdf:type owl:NamedIndividual ,
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "Vocabulary Broker"@en ;
                       dcat:contactPoint [ rdf:type vcard:Kind ;
-                                          vcard:fn "Bernd Ritschel"
+                                          vcard:fn "Günther Neher"
                                         ] ,
                                         [ rdf:type vcard:Kind ;
                                           vcard:fn "Toshihiko Iyemori"
                                         ] ,
                                         [ rdf:type vcard:Kind ;
-                                          vcard:fn "Günther Neher"
+                                          vcard:fn "Bernd Ritschel"
                                         ] ;
                       foaf:homepage <http://wdcosf.fh-potsdam.de/> ;
                       mod:status "production" .
