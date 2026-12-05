@@ -59,18 +59,18 @@
                                         "MOD s'adresse en priorité aux dévelopeurs d'ontologies (ou de ressource/artefact sémantiques) ainsi qu'au dévelopeurs de catalogues d'artéfacts sémantiques."@fr ,
                                         "MOD se dirige principalmente a desarrolladores de ontologías (o recursos/artefactos semánticos) y a proveedores de catálogos de artefactos semánticos."@es ;
                        dcterms:bibliographicCitation <https://dx.doi.org/10.1007/978-3-319-70863-8_17> ;
-                       dcterms:contributor "Alejandra Gonzalez-Beltran (https://orcid.org/0000-0003-3499-8262)" ,
-                                           "Anne Toulet (https://orcid.org/0000-0003-0463-0854)" ,
-                                           "Antony Wilson (https://orcid.org/0000-0001-7336-4823)" ,
-                                           "Luiz Bonino (https://orcid.org/0000-0002-1164-1351)" ,
-                                           "Udaya Varadarajan (https://orcid.org/0000-0002-4936-0272)" ,
-                                           "Yann Le Franc (https://orcid.org/0000-0003-4631-418X)" ;
+                       dcterms:contributor <https://orcid.org/0000-0001-7336-4823> ,
+                                           <https://orcid.org/0000-0002-1164-1351> ,
+                                           <https://orcid.org/0000-0002-4936-0272> ,
+                                           <https://orcid.org/0000-0003-0463-0854> ,
+                                           <https://orcid.org/0000-0003-3499-8262> ,
+                                           <https://orcid.org/0000-0003-4631-418X> ;
                        dcterms:coverage "Ontologies or semantic resources/artefacts in general (thesaurus, terminologies, vocabularies, etc.)"@en ,
                                         "Les ontologies ou les ressources/artefacts sémantiques en général (thésaurus, terminologies, vocabulaires, etc.)"@fr ,
                                         "Ontologías o recursos/artefactos semánticos en general (tesauro, terminologías, vocabularios, etc.)"@es ;
                        dcterms:created "2015-08-05" ;
-                       dcterms:creator "Biswanath Dutta (https://orcid.org/0000-0003-3059-8202)" ,
-                                       "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
+                       dcterms:creator <https://orcid.org/0000-0002-2404-1582> ,
+                                       <https://orcid.org/0000-0003-3059-8202> ;
                        dcterms:description "MOD (Metadata for Ontology Description and publication) is a project to define a standard way to capture metadata descriptions for ontologies or semantic resources/artefacts in general (thesaurus, terminologies, vocabularies, etc.). The MOD OWL file can be used to create knowledge bases consisting of metadata records of semantic artefacts as instances. MOD can also be used to define specific profiles for recommended metadata properties (e.g., H2020 project FAIRsFAIR semantic artefact minimum metadata profile). Users can go through MOD and pick the required properties to describe their semantic artefacts."@en ,
                                            "MOD (Metadonnées pour la Description et la publication d'Ontologie) est un projet visant à définir un moyen standard pour capturer des descriptions de métadonnées pour les ontologies ou les ressources/artefacts sémantiques en général (thésaurus, terminologies, vocabulaires, etc.). Le fichier MOD OWL peut être utilisé pour créer des bases de connaissances composées d’instances d’artefacts sémantiques décrits avec MOD. Le vocabulaire MOD peut également être utilisé pour définir des profils de métadonnées (e.g., le profil de métadonnées minimale pour les artefacts sémantiques du projet H2020 FAIRsFAIR). Les utilisateurs peuvent consulter la spécification et récupérer les propriétés requises pour décrire leur artefacts sémantiques."@fr ,
                                            "MOD (Metadatos para la Descripción y Publicación de Ontologías) es un proyecto para definir un manera estándar de capturar las descripciones de metadatos para ontologías o recursos/artefactos semánticos en general (tesauros, terminologías, vocabularios, etc.). El archivo MOD se puede usar para crear bases de conocimiento consistentes en registros de metadatos de artefactos semánticos como instancias. El vocabulario MOD puede utilizarse también para definir perfiles específicos para las propiedades de metadatos recomendadas (e.g. el perfil de metadatos mínimo del projecto H2020 FAIRsFAIR). Los usuarios pueden recorrer MOD y elegir las propiedades requeridas para describir su artefactos semánticos."@es ;
@@ -84,8 +84,8 @@
                                         <http://lexvo.org/id/iso639-1/fr> ;
                        dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
                        dcterms:modified "2026-12-04" ;
-                       dcterms:publisher "Indian Statistical Institute, Bangalore Centre, India (https://www.isibang.ac.in)" ,
-                                         "LIRMM, University of Montpellier, France (http://www.lirmm.fr)" ;
+                       dcterms:publisher <https://ror.org/00q2w1j53> ,
+                                         <https://ror.org/051escj72> ;
                        dcterms:relation <http://www.w3.org/ns/dcat> ,
                                         "MOD uses or relates to each of these vocabularies: ADMS,CC,DCAT,DC,DCT,DOAP,DOOR,FOAF,IDOT,OBOINOWL,OMV,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOAF,VOID."@en ,
                                         "MOD utilise ou se repose sur chacun des vocabulaires suivants : ADMS,CC,DCAT,DC,DCT,DOAP,DOOR,FOAF,IDOT,OBOINOWL,OMV,OWL,NKOS,PAV,PROV,RDFS,SCHEMA,SD,SKOS,VANN,VOAF,VOID."@fr ,
@@ -142,7 +142,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "321070"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "321945"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -161,8 +161,8 @@
                        schema:award "Published at MTSR 2017"@en ,
                                     "Publiée a MTSR 2017"@fr ;
                        schema:funding "French ANR: ANR-10-LABX-20, ANR-11-BINF-0002, ANR-19-DATA-0019, European Union: No 701771, No 831558, No 101057344."@en ;
-                       schema:translator "Alejandra Gonzalez-Beltran (https://orcid.org/0000-0003-3499-8262)" ,
-                                         "Clement Jonquet (https://orcid.org/0000-0002-2404-1582)" ;
+                       schema:translator <https://orcid.org/0000-0002-2404-1582> ,
+                                         <https://orcid.org/0000-0003-3499-8262> ;
                        mod:URI "https://w3id.org/mod"^^xsd:anyURI ;
                        mod:acronym "MOD" ;
                        mod:authorProperty "http://purl.org/pav/importedBy"^^xsd:anyURI ;
@@ -1103,7 +1103,7 @@ dcterms:rightsHolder
                                             "détenteur des droits"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
-                    dcam:rangeIncludes      dcterms:Agent ;
+                    dcam:rangeIncludes      foaf:Agent ;
                     dcterms:description     "DCTERMS: A person or organization owning or managing rights over the resource. MOD: The person who can be contacted to enquire about an ontology. SCHEMA: The party holding the legal copyright to the CreativeWork. DCAT: Relevant contact information for the cataloged resource. Use of vCard is recommended."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2004-06-14"^^xsd:date ;
@@ -1555,7 +1555,7 @@ dcterms:creator     rdf:type                owl:AnnotationProperty ;
                                             "créateur"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
-                    dcam:rangeIncludes      dcterms:Agent ;
+                    dcam:rangeIncludes      foaf:Agent ;
                     dcterms:description     "OMV: Main responsible for the creation of the ontology. DCTERMS: An entity primarily responsible for making the resource. FOAF: An agent that made this thing. PROV: Attribution is the ascribing of an entity to an agent. PAV:authoredBy: An agent that originated or gave existence to the work that is expressed by the digital resource. PAV:createdBy: An agent primary responsible for making the digital artifact or resource representation. DOAP: Maintainer of a project, a project leader. SCHEMA:author: The author of this content or rating. SCHEMA:creator: The creator/author of this CreativeWork. This is the same as the Author property for CreativeWork. DCAT: The entity responsible for producing the resource."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2008-01-14"^^xsd:date ;
@@ -1583,7 +1583,7 @@ dcterms:contributor rdf:type                owl:AnnotationProperty ;
                                             "contributeur"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
-                    dcam:rangeIncludes      dcterms:Agent ;
+                    dcam:rangeIncludes      foaf:Agent ;
                     dcterms:description     "DCTERMS: An entity responsible for making contributions to the resource. OMV: Contributors to the creation of the ontology. PAV: The resource was contributed to by the given agent. SCHEMA: A secondary contributor to the CreativeWork or Event. DOAP: Project contributor."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2008-01-14"^^xsd:date ;
@@ -1659,7 +1659,7 @@ dcterms:publisher   rdf:type                owl:AnnotationProperty ;
                                             "éditeur"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
-                    dcam:rangeIncludes      dcterms:Agent ;
+                    dcam:rangeIncludes      foaf:Agent ;
                     dcterms:description     "DCTERMS: An entity responsible for making the resource available. SCHEMA:publisher: The publisher of creative work. SCHEMA:sourceOrganization: The Organization on whose behalf the creator was working. SCHEMA:provider The service provider, service operator, or service performer; the goods producer. Another party (a seller) may offer those services or goods on behalf of the provider. A provider may also serve as the seller. ADMS: The name of the agency that issued the identifier. DCAT: The entity responsible for making the item available."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2008-01-14"^^xsd:date ;
@@ -1684,6 +1684,7 @@ foaf:fundedBy       rdf:type                owl:ObjectProperty ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
                     rdfs:range              owl:Thing ;
+                    dcam:rangeIncludes      foaf:Organization ;
                     dcterms:description     "MOD: An ontology that is sponsored by and developed under a project. FOAF: An organization funding a project or person. SCHEMA: A person or organization that supports (sponsors) something through some kind of financial contribution."@en ;
                     rdfs:isDefinedBy        foaf: ;
                     dcterms:issued          "2014-01-14"^^xsd:date ;
@@ -1691,24 +1692,6 @@ foaf:fundedBy       rdf:type                owl:ObjectProperty ;
                                             schema:funder ;
                     pav:derivedFrom         <https://w3id.org/mod/1.0> ;
                     pav:importedOn          "2015-08-05T00:00:00"^^xsd:dateTime ;
-
-            #OPTIONAL STATEMENTS
-                    prov:wasInfluencedBy    fair:R1.2 .
-
-
-###  https://schema.org/funding
-schema:funding      rdf:type                owl:AnnotationProperty ;
-                    rdfs:label              "funding"@en ,
-                                            "financement"@fr ;
-                    dcam:domainIncludes     mod:SemanticArtefact ,
-                                            mod:SemanticArtefactCatalog ;
-                    dcterms:description     "SCHEMA: A Grant that directly or indirectly provide funding or sponsorship for this item."@en ;
-                    rdfs:isDefinedBy        schema: ;
-                    dcterms:issued          "2022-03-17"^^xsd:date ;
-                    dcterms:relation        <http://www.isibang.ac.in/ns/mod/1.0/sponsoredBy> ,
-                                            schema:funder ;
-                    pav:derivedFrom         <https://w3id.org/mod/3.1> ;
-                    pav:importedOn          "2024-06-02T00:00:00"^^xsd:dateTime ;
 
             #OPTIONAL STATEMENTS
                     prov:wasInfluencedBy    fair:R1.2 .
@@ -2372,6 +2355,26 @@ prov:wasInvalidatedBy
 
             #OTHER STATEMENTS
                     prov:inverse            prov:invalidated .
+
+
+###  https://schema.org/funding
+schema:funding      rdf:type                owl:AnnotationProperty ;
+                    rdfs:label              "funding"@en ,
+                                            "financement"@fr ;
+                    dcam:domainIncludes     mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      rdfs:Literal ,
+                                            schema:Grant ;
+                    dcterms:description     "SCHEMA: A Grant that directly or indirectly provide funding or sponsorship for this item."@en ;
+                    rdfs:isDefinedBy        schema: ;
+                    dcterms:issued          "2022-03-17"^^xsd:date ;
+                    dcterms:relation        <http://www.isibang.ac.in/ns/mod/1.0/sponsoredBy> ,
+                                            schema:funder ;
+                    pav:derivedFrom         <https://w3id.org/mod/3.1> ;
+                    pav:importedOn          "2024-06-02T00:00:00"^^xsd:dateTime ;
+
+            #OPTIONAL STATEMENTS
+                    prov:wasInfluencedBy    fair:R1.2 .
 
 
 ###  https://w3id.org/mod#fairAssessment
@@ -4724,11 +4727,29 @@ foaf: rdf:type owl:NamedIndividual .
                                     "Alianza OntoPortal"@es .
 
 
+###  https://orcid.org/0000-0001-7336-4823
+<https://orcid.org/0000-0001-7336-4823> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:name "Antony Wilson" .
+
+
+###  https://orcid.org/0000-0002-1164-1351
+<https://orcid.org/0000-0002-1164-1351> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:name "Luiz Bonino" .
+
+
 ###  https://orcid.org/0000-0002-2404-1582
 <https://orcid.org/0000-0002-2404-1582> rdf:type owl:NamedIndividual ,
                                                  foaf:Person ;
                                         foaf:mbox <mailto:jonquet@lirmm.fr> ;
                                         foaf:name "Clement Jonquet" .
+
+
+###  https://orcid.org/0000-0002-4936-0272
+<https://orcid.org/0000-0002-4936-0272> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:name "Udaya Varadarajan" .
 
 
 ###  https://orcid.org/0000-0003-0463-0854
@@ -4748,6 +4769,12 @@ foaf: rdf:type owl:NamedIndividual .
 <https://orcid.org/0000-0003-3499-8262> rdf:type owl:NamedIndividual ,
                                                  foaf:Person ;
                                         foaf:name "Alejandra Gonzalez-Beltran" .
+
+
+###  https://orcid.org/0000-0003-4631-418X
+<https://orcid.org/0000-0003-4631-418X> rdf:type owl:NamedIndividual ,
+                                                 foaf:Person ;
+                                        foaf:name "Yann Le Franc" .
 
 
 ###  https://protege.stanford.edu/
