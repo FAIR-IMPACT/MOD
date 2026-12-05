@@ -29,6 +29,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @base <https://w3id.org/mod> .
 @prefix nkostype: <http://w3id.org/nkos/nkostype#> .
+@prefix formats: <http://www.w3.org/ns/formats/> .
 
 <https://w3id.org/mod> rdf:type owl:Ontology ,
                                 mod:SemanticArtefact ,
@@ -143,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "330456"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "337621"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -211,7 +212,7 @@
                                                schema: ;
                        mod:hasFormalityLevel nkostype:ontology ;
                        mod:hasRepresentationLanguage "OWL" ;
-                       mod:hasSyntax "http://www.w3.org/ns/formats/Turtle"^^xsd:anyURI ;
+                       mod:hasSyntax formats:Turtle ;
                        mod:hierarchyProperty "http://www.w3.org/2000/01/rdf-schema#subClassOf"^^xsd:anyURI ;
                        mod:knownUsage "MOD is used for instance in AgroPortal (https://agroportal.eu) to provide equivalences in AgroPortal's ontology metadata model."@en ,
                                       "MOD est utilisée par exemple dans AgroPortal (https://agroportal.eu) pour fournir des equivalences au sein du modèle de métadonnées d'ontologies."@fr ,
@@ -611,6 +612,44 @@ mod:FormalityLevel  rdf:type                owl:Class ;
                                             <http://w3id.org/nkos/nkostype> .
 
 
+###  https://w3id.org/mod#Syntax
+mod:Syntax          rdf:type                owl:Class ;
+                    rdfs:subClassOf         formats:Format ;
+                    owl:equivalentClass     [ rdf:type owl:Class ;
+                                              owl:oneOf ( formats:RDF_XML
+                                                          formats:Turtle
+                                                          formats:N3
+                                                          formats:N-Triples
+                                                          formats:N-Quads
+                                                          formats:TriG
+                                                          formats:JSON-LD
+                                                          formats:RDF_JSON
+                                                          formats:RDFa
+                                                          formats:OWL_XML
+                                                          formats:OWL_Functional
+                                                          formats:OWL_Manchester
+                                                          formats:RIF_XML
+                                                          <http://purl.obolibrary.org/obo/oboformat/spec.html>
+                                                        )
+                                            ] ;
+                    owl:disjointWith        mod:SemanticArtefact ,
+                                            mod:SemanticArtefactCatalog ,
+                                            mod:SemanticArtefactCatalogRecord ,
+                                            mod:SemanticArtefactDistribution ,
+                                            mod:SemanticArtefactService ;
+                    rdfs:label              "syntax"@en ,
+                                            "syntaxe"@fr ,
+                                            "sintaxis"@es ;
+                    dcterms:description     "Syntax (serialisation format) of a semantic artefact distribution. Its values are formats of the W3C Unique URIs for File Formats vocabulary used for semantic artefacts, plus the OBO format, as used by OntoPortal."@en ,
+                                            "Syntaxe (format de sérialisation) d'une distribution d'artefact sémantique. Ses valeurs sont les formats du vocabulaire W3C Unique URIs for File Formats utilisés pour les artefacts sémantiques, plus le format OBO, comme dans OntoPortal."@fr ,
+                                            "Sintaxis (formato de serialización) de una distribución de artefacto semántico. Sus valores son los formatos del vocabulario W3C Unique URIs for File Formats usados para artefactos semánticos, más el formato OBO, como en OntoPortal."@es ;
+                    rdfs:isDefinedBy        <https://w3id.org/mod> ;
+                    dcterms:issued          "2026-12-05"^^xsd:date ;
+
+            #OTHER STATEMENTS
+                    rdfs:seeAlso            formats: .
+
+
 ###  https://w3id.org/mod#SemanticArtefactTask
 mod:SemanticArtefactTask
                     rdf:type                owl:Class ;
@@ -910,11 +949,11 @@ mod:hasFormalityLevel
 
 
 ###  https://w3id.org/mod#hasSyntax
-mod:hasSyntax       rdf:type                owl:DatatypeProperty ;
-                    rdfs:label              "syntax"@en ,
-                                            "syntaxe"@fr ;
+mod:hasSyntax       rdf:type                owl:ObjectProperty ;
+                    rdfs:label              "has syntax"@en ,
+                                            "a pour syntaxe"@fr ;
                     rdfs:domain             mod:SemanticArtefactDistribution ;
-                    rdfs:range              xsd:anyURI ;
+                    rdfs:range              mod:Syntax ;
                     dcterms:description     "MOD: The syntax followed in the creation of an ontology. OMV: The presentation syntax for the ontology langage. SCHEMA: Media type typically expressed using a MIME format (see IANA site and MDN reference), e.g. application/zip for a SoftwareApplication binary, audio/mpeg for .mp3 etc."@en ;
                     rdfs:isDefinedBy        <http://omv.ontoware.org/2005/05/ontology> ;
                     dcterms:issued          "2009-12-24"^^xsd:date ;
@@ -4474,6 +4513,12 @@ dcat:Resource rdf:type owl:Class ;
                          "Recurso catalogado"@es .
 
 
+###  http://www.w3.org/ns/formats/Format
+formats:Format rdf:type owl:Class ;
+               rdfs:isDefinedBy formats: ;
+               rdfs:label "Format"@en .
+
+
 ###  http://www.w3.org/ns/odrl/2/Asset
 odrl:Asset rdf:type owl:Class ;
            rdfs:isDefinedBy odrl: ;
@@ -4570,6 +4615,14 @@ idot: rdf:type owl:NamedIndividual .
 
 ###  http://omv.ontoware.org/2005/05/ontology#ConfigurationTask
 omv:ConfigurationTask rdf:type owl:NamedIndividual .
+
+
+###  http://purl.obolibrary.org/obo/oboformat/spec.html
+<http://purl.obolibrary.org/obo/oboformat/spec.html> rdf:type owl:NamedIndividual ,
+                                                              formats:Format ,
+                                                              mod:Syntax ;
+                                                     rdfs:comment "OBO flat file format (IRI of its specification, as used by OntoPortal)."@en ;
+                                                     rdfs:label "OBO"@en .
 
 
 ###  http://purl.org/dc/elements/1.1/
@@ -4790,6 +4843,110 @@ nkostype:thesaurus rdf:type owl:NamedIndividual ,
 
 ###  http://www.w3.org/ns/dcat
 <http://www.w3.org/ns/dcat> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/formats/JSON-LD
+formats:JSON-LD rdf:type owl:NamedIndividual ,
+                         formats:Format ,
+                         mod:Syntax ;
+                rdfs:isDefinedBy formats: ;
+                rdfs:label "JSON-LD"@en .
+
+
+###  http://www.w3.org/ns/formats/N-Quads
+formats:N-Quads rdf:type owl:NamedIndividual ,
+                         formats:Format ,
+                         mod:Syntax ;
+                rdfs:isDefinedBy formats: ;
+                rdfs:label "N-Quads"@en .
+
+
+###  http://www.w3.org/ns/formats/N-Triples
+formats:N-Triples rdf:type owl:NamedIndividual ,
+                           formats:Format ,
+                           mod:Syntax ;
+                  rdfs:isDefinedBy formats: ;
+                  rdfs:label "N-Triples"@en .
+
+
+###  http://www.w3.org/ns/formats/N3
+formats:N3 rdf:type owl:NamedIndividual ,
+                    formats:Format ,
+                    mod:Syntax ;
+           rdfs:isDefinedBy formats: ;
+           rdfs:label "N3"@en .
+
+
+###  http://www.w3.org/ns/formats/OWL_Functional
+formats:OWL_Functional rdf:type owl:NamedIndividual ,
+                                formats:Format ,
+                                mod:Syntax ;
+                       rdfs:isDefinedBy formats: ;
+                       rdfs:label "OWL Functional Syntax"@en .
+
+
+###  http://www.w3.org/ns/formats/OWL_Manchester
+formats:OWL_Manchester rdf:type owl:NamedIndividual ,
+                                formats:Format ,
+                                mod:Syntax ;
+                       rdfs:isDefinedBy formats: ;
+                       rdfs:label "OWL Manchester Syntax"@en .
+
+
+###  http://www.w3.org/ns/formats/OWL_XML
+formats:OWL_XML rdf:type owl:NamedIndividual ,
+                         formats:Format ,
+                         mod:Syntax ;
+                rdfs:isDefinedBy formats: ;
+                rdfs:label "OWL XML Serialization"@en .
+
+
+###  http://www.w3.org/ns/formats/RDF_JSON
+formats:RDF_JSON rdf:type owl:NamedIndividual ,
+                          formats:Format ,
+                          mod:Syntax ;
+                 rdfs:isDefinedBy formats: ;
+                 rdfs:label "RDF/JSON"@en .
+
+
+###  http://www.w3.org/ns/formats/RDF_XML
+formats:RDF_XML rdf:type owl:NamedIndividual ,
+                         formats:Format ,
+                         mod:Syntax ;
+                rdfs:isDefinedBy formats: ;
+                rdfs:label "RDF/XML"@en .
+
+
+###  http://www.w3.org/ns/formats/RDFa
+formats:RDFa rdf:type owl:NamedIndividual ,
+                      formats:Format ,
+                      mod:Syntax ;
+             rdfs:isDefinedBy formats: ;
+             rdfs:label "RDFa"@en .
+
+
+###  http://www.w3.org/ns/formats/RIF_XML
+formats:RIF_XML rdf:type owl:NamedIndividual ,
+                         formats:Format ,
+                         mod:Syntax ;
+                rdfs:isDefinedBy formats: ;
+                rdfs:label "RIF XML Syntax"@en .
+
+
+###  http://www.w3.org/ns/formats/TriG
+formats:TriG rdf:type owl:NamedIndividual ,
+                      formats:Format ,
+                      mod:Syntax ;
+             rdfs:isDefinedBy formats: ;
+             rdfs:label "TriG"@en .
+
+
+###  http://www.w3.org/ns/formats/Turtle
+formats:Turtle rdf:type owl:NamedIndividual ,
+                        formats:Format ,
+                        mod:Syntax ;
+               rdfs:isDefinedBy formats: ;
+               rdfs:label "Turtle"@en .
 
 
 ###  http://www.w3.org/ns/prov-o#
@@ -5315,5 +5472,6 @@ mod:Schema rdf:type owl:NamedIndividual ,
                 mod:KnowledgeRepresentationParadigm
                 mod:SemanticArtefactTask
                 mod:FormalityLevel
+                mod:Syntax
               )
 ] .
