@@ -1,0 +1,26 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix : <> .
+<https://w3id.org/mod/3.4> a prov:Entity;
+	 dc:title "Metadata for Ontology Description and publication";
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-2404-1582>;
+	 dc:creator <https://orcid.org/0000-0002-2404-1582>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0003-3059-8202>;
+	 dc:creator <https://orcid.org/0000-0003-3059-8202>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0001-7336-4823>;
+	 dc:contributor <https://orcid.org/0000-0001-7336-4823>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-1164-1351>;
+	 dc:contributor <https://orcid.org/0000-0002-1164-1351>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-4936-0272>;
+	 dc:contributor <https://orcid.org/0000-0002-4936-0272>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0003-0463-0854>;
+	 dc:contributor <https://orcid.org/0000-0003-0463-0854>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0003-3499-8262>;
+	 dc:contributor <https://orcid.org/0000-0003-3499-8262>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0003-4631-418X>;
+	 dc:contributor <https://orcid.org/0000-0003-4631-418X>;
+	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:wasRevisionOf <https://w3id.org/mod/3.3>;
+	 prov:wasGeneratedAt "2026-12-05";
+.
