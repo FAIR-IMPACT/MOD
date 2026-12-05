@@ -4616,7 +4616,6 @@ nkostype:categorization_schema rdf:type owl:NamedIndividual ,
                                         mod:FormalityLevel ;
                                rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
                                rdfs:label "categorization schema"@en ;
-                               skos:definition "schedule of concepts and pre-coordinated combinations of concepts, arranged by classification"@en ;
                                skos:inScheme <http://w3id.org/nkos/nkostype> .
 
 
@@ -4626,6 +4625,7 @@ nkostype:classification_schema rdf:type owl:NamedIndividual ,
                                         mod:FormalityLevel ;
                                rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
                                rdfs:label "classification schema"@en ;
+                               skos:definition "schedule of concepts and pre-coordinated combinations of concepts, arranged by classification"@en ;
                                skos:inScheme <http://w3id.org/nkos/nkostype> .
 
 
