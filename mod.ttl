@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "567762"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "569016"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -163,6 +163,17 @@
                        schema:award "Published at MTSR 2017"@en ,
                                     "Publiée a MTSR 2017"@fr ;
                        schema:funding "French ANR: ANR-10-LABX-20, ANR-11-BINF-0002, ANR-19-DATA-0019, European Union: No 701771, No 831558, No 101057344."@en ;
+                       schema:includedInDataCatalog mod:AgroPortal ,
+                                                    mod:BiodivPortal ,
+                                                    mod:CHPortal ,
+                                                    mod:EarthPortal ,
+                                                    mod:EcoPortal ,
+                                                    mod:HSPortal ,
+                                                    mod:LovPortal ,
+                                                    mod:OntoPortal-Astro ,
+                                                    mod:OntoPortal-EDS ,
+                                                    mod:SocioPortal ,
+                                                    mod:TechnoPortal ;
                        schema:translator <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3499-8262> ;
                        mod:URI "https://w3id.org/mod"^^xsd:anyURI ;
@@ -6022,10 +6033,10 @@ mod:AgroPortal rdf:type owl:NamedIndividual ,
                rdfs:isDefinedBy <https://w3id.org/mod> ;
                rdfs:label "AgroPortal"@en ;
                dcat:contactPoint [ rdf:type vcard:Kind ;
-                                   vcard:fn "Clement Jonquet"
+                                   vcard:hasEmail <mailto:agroportal-support@lirmm.fr>
                                  ] ,
                                  [ rdf:type vcard:Kind ;
-                                   vcard:hasEmail <mailto:agroportal-support@lirmm.fr>
+                                   vcard:fn "Clement Jonquet"
                                  ] ;
                foaf:homepage <https://agroportal.eu/> ;
                mod:catalogueTechnology mod:OntoPortal ;
@@ -6133,10 +6144,10 @@ mod:BARTOC-Skosmos rdf:type owl:NamedIndividual ,
                    rdfs:isDefinedBy <https://w3id.org/mod> ;
                    rdfs:label "BARTOC Skosmos"@en ;
                    dcat:contactPoint [ rdf:type vcard:Kind ;
-                                       vcard:fn "Andreas Ledl"
+                                       vcard:fn "Jonas Waeber"
                                      ] ,
                                      [ rdf:type vcard:Kind ;
-                                       vcard:fn "Jonas Waeber"
+                                       vcard:fn "Andreas Ledl"
                                      ] ;
                    foaf:homepage <https://skosmos.bartoc.org/en/> ;
                    mod:catalogueTechnology mod:Skosmos ;
@@ -6207,11 +6218,12 @@ mod:CHPortal rdf:type owl:NamedIndividual ,
              rdfs:isDefinedBy <https://w3id.org/mod> ;
              rdfs:label "CHPortal"@en ;
              dcat:contactPoint [ rdf:type vcard:Kind ;
-                                 vcard:fn "Louise Parkin"
+                                 vcard:fn "Beatrice Markhoff"
                                ] ,
                                [ rdf:type vcard:Kind ;
-                                 vcard:fn "Beatrice Markhoff"
+                                 vcard:fn "Louise Parkin"
                                ] ;
+             foaf:homepage <https://chportal.culturalheritagecloud.eu/> ;
              mod:catalogueTechnology mod:OntoPortal ;
              mod:status "production" .
 
@@ -6228,10 +6240,10 @@ Note: CLAVAS seems to have used OpenSKOS too in the past: https://dev.clarin.nl/
            rdfs:isDefinedBy <https://w3id.org/mod> ;
            rdfs:label "CLAVAS"@en ;
            dcat:contactPoint [ rdf:type vcard:Kind ;
-                               vcard:hasEmail <mailto:helpdesk@clarin.nl>
+                               vcard:fn "Hennie Brugman"
                              ] ,
                              [ rdf:type vcard:Kind ;
-                               vcard:fn "Hennie Brugman"
+                               vcard:hasEmail <mailto:helpdesk@clarin.nl>
                              ] ;
            foaf:homepage <https://vocabularies.clarin.eu/clavas/> ;
            mod:catalogueTechnology mod:Skosmos ;
@@ -6346,10 +6358,10 @@ mod:Crop-Ontology rdf:type owl:NamedIndividual ,
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "Crop Ontology"@en ;
                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                      vcard:fn "Elizabeth Arnaud"
+                                      vcard:fn "Marie-Angélique Laporte"
                                     ] ,
                                     [ rdf:type vcard:Kind ;
-                                      vcard:fn "Marie-Angélique Laporte"
+                                      vcard:fn "Elizabeth Arnaud"
                                     ] ;
                   foaf:homepage <https://cropontology.org> ;
                   mod:status "production" .
@@ -6908,10 +6920,10 @@ mod:Heritage-Data rdf:type owl:NamedIndividual ,
                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                   rdfs:label "Heritage Data"@en ;
                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                      vcard:fn "Ceri Binding"
+                                      vcard:fn "Doug Tudhope"
                                     ] ,
                                     [ rdf:type vcard:Kind ;
-                                      vcard:fn "Doug Tudhope"
+                                      vcard:fn "Ceri Binding"
                                     ] ;
                   foaf:homepage <https://www.heritagedata.org/blog/> ;
                   mod:status "production" .
@@ -7058,10 +7070,10 @@ mod:LD4P-Authority-Lookup-Service rdf:type owl:NamedIndividual ,
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "LD4P Authority Lookup Service"@en ;
                                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Lynette Rayle"
+                                                      vcard:fn "Dave Eichmann"
                                                     ] ,
                                                     [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Dave Eichmann"
+                                                      vcard:fn "Lynette Rayle"
                                                     ] ;
                                   foaf:homepage <https://lookup.ld4l.org/> ;
                                   mod:status "production" .
@@ -7124,10 +7136,10 @@ mod:Legivoc rdf:type owl:NamedIndividual ,
             rdfs:isDefinedBy <https://w3id.org/mod> ;
             rdfs:label "Legivoc"@en ;
             dcat:contactPoint [ rdf:type vcard:Kind ;
-                                vcard:fn "Hughes-Jehan Vibert"
+                                vcard:fn "Xavier Pradel"
                               ] ,
                               [ rdf:type vcard:Kind ;
-                                vcard:fn "Xavier Pradel"
+                                vcard:fn "Hughes-Jehan Vibert"
                               ] ;
             foaf:homepage <https://legivoc.org> ;
             mod:status "production" .
@@ -7712,10 +7724,10 @@ mod:ND-OpenTheso rdf:type owl:NamedIndividual ,
                  rdfs:isDefinedBy <https://w3id.org/mod> ;
                  rdfs:label "ND OpenTheso"@en ;
                  dcat:contactPoint [ rdf:type vcard:Kind ;
-                                     vcard:fn "Anais Guillem"
+                                     vcard:hasEmail <mailto:cogrid@huma-num.fr>
                                    ] ,
                                    [ rdf:type vcard:Kind ;
-                                     vcard:hasEmail <mailto:cogrid@huma-num.fr>
+                                     vcard:fn "Anais Guillem"
                                    ] ;
                  foaf:homepage <https://frollo.notre-dame.science/> ;
                  mod:catalogueTechnology mod:OpenTheso ;
@@ -7751,10 +7763,10 @@ mod:NFDI4Chem-Terminology-Service rdf:type owl:NamedIndividual ,
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "NFDI4Chem Terminology Service"@en ;
                                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Philip Strömert"
+                                                      vcard:fn "Oliver Koepler"
                                                     ] ,
                                                     [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Oliver Koepler"
+                                                      vcard:fn "Philip Strömert"
                                                     ] ;
                                   foaf:homepage <https://terminology.nfdi4chem.de/ts/> ;
                                   mod:catalogueTechnology mod:OLS ;
@@ -8076,13 +8088,13 @@ mod:Onomy rdf:type owl:NamedIndividual ,
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Onomy"@en ;
           dcat:contactPoint [ rdf:type vcard:Kind ;
-                              vcard:fn "John Bell"
+                              vcard:hasEmail <mailto:onomy@dartmouth.edu>
                             ] ,
                             [ rdf:type vcard:Kind ;
                               vcard:fn "Research Computing"
                             ] ,
                             [ rdf:type vcard:Kind ;
-                              vcard:hasEmail <mailto:onomy@dartmouth.edu>
+                              vcard:fn "John Bell"
                             ] ;
           foaf:homepage <http://onomy.org> ;
           mod:status "production" .
@@ -8144,6 +8156,16 @@ mod:OntoPortal-Astro rdf:type owl:NamedIndividual ,
                      foaf:homepage <https://ontoportal-astro.eu/> ;
                      mod:catalogueTechnology mod:OntoPortal ;
                      mod:status "production" .
+
+
+###  https://w3id.org/mod#OntoPortal-EDS
+mod:OntoPortal-EDS rdf:type owl:NamedIndividual ,
+                            mod:SemanticArtefactCatalog ;
+                   dcterms:type "Repository" ;
+                   rdfs:isDefinedBy <https://w3id.org/mod> ;
+                   rdfs:label "OntoPortal-EDS"@en ;
+                   mod:catalogueTechnology mod:OntoPortal ;
+                   mod:status "alpha" .
 
 
 ###  https://w3id.org/mod#OntoStudio-X
@@ -8463,10 +8485,10 @@ mod:Research-Vocabulary-Australia rdf:type owl:NamedIndividual ,
                                   rdfs:isDefinedBy <https://w3id.org/mod> ;
                                   rdfs:label "Research Vocabulary Australia"@en ;
                                   dcat:contactPoint [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Simon Cox"
+                                                      vcard:fn "Nicholas Carr"
                                                     ] ,
                                                     [ rdf:type vcard:Kind ;
-                                                      vcard:fn "Nicholas Carr"
+                                                      vcard:fn "Simon Cox"
                                                     ] ;
                                   foaf:homepage <https://vocabs.ardc.edu.au/> ;
                                   mod:catalogueTechnology mod:VocPrez ;
@@ -8993,10 +9015,10 @@ mod:Vocab rdf:type owl:NamedIndividual ,
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Vocab"@en ;
           dcat:contactPoint [ rdf:type vcard:Kind ;
-                              vcard:fn "María Poveda"
+                              vcard:fn "Daniel Garijo"
                             ] ,
                             [ rdf:type vcard:Kind ;
-                              vcard:fn "Daniel Garijo"
+                              vcard:fn "María Poveda"
                             ] ;
           foaf:homepage <https://github.com/oeg-upm/vocab.linkeddata.es> .
 
@@ -9028,13 +9050,13 @@ mod:Vocabulary-Broker rdf:type owl:NamedIndividual ,
                       rdfs:isDefinedBy <https://w3id.org/mod> ;
                       rdfs:label "Vocabulary Broker"@en ;
                       dcat:contactPoint [ rdf:type vcard:Kind ;
-                                          vcard:fn "Günther Neher"
+                                          vcard:fn "Bernd Ritschel"
                                         ] ,
                                         [ rdf:type vcard:Kind ;
                                           vcard:fn "Toshihiko Iyemori"
                                         ] ,
                                         [ rdf:type vcard:Kind ;
-                                          vcard:fn "Bernd Ritschel"
+                                          vcard:fn "Günther Neher"
                                         ] ;
                       foaf:homepage <http://wdcosf.fh-potsdam.de/> ;
                       mod:status "production" .
