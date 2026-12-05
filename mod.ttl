@@ -32,6 +32,7 @@
 @prefix formats: <http://www.w3.org/ns/formats/> .
 @prefix spdx: <http://spdx.org/licenses/> .
 @prefix accessright: <http://publications.europa.eu/resource/authority/access-right/> .
+@prefix freq: <http://purl.org/cld/freq/> .
 
 <https://w3id.org/mod> rdf:type owl:Ontology ,
                                 mod:SemanticArtefact ,
@@ -47,9 +48,7 @@
                        dcterms:accrualMethod "When the need for a new property is identified by the developer team, we review classic/standard metadata vocabularies to identify if the desire property already exists. If it exists in several metadata vocabularies we give priority to consistency with previous MOD choices, then W3C Recommendations, then community standards."@en ,
                                              "Lorsqu'un besoin d'une nouvelle propriété est identifié par l'équipe de développeurs, nous passons en revue les vocabulaires de métadonnées classiques / standards pour identifier si la propriété désirée existe déjà. Si elle existe dans plusieurs vocabulaires de métadonnées, nous donnons la priorité à la cohérence avec les choix précédents dans MOD, puis aux recommandations du W3C, puis aux normes de la communauté."@fr ,
                                              "Cuando el equipo de desarrolladores identifica la necesidad de una nueva propiedad, revisamos los vocabularios de metadatos clásicos/estándares para identificar si la propiedad deseada ya existe. Si existe en varios vocabularios de metadatos, damos prioridad a la coherencia con las opciones anteriores del MOD, luego a las recomendaciones del W3C y luego a los estándares de la comunidad."@es ;
-                       dcterms:accrualPeriodicity "New properties are added on demand with no specific periodicity."@en ,
-                                                  "Les nouvelles propriétés sont ajoutées à la demande sans périodicité particulière."@fr ,
-                                                  "Se añaden nuevas propiedades a demanda sin una periodicidad específica."@es ;
+                       dcterms:accrualPeriodicity freq:irregular ;
                        dcterms:accrualPolicy "Editorial choice of the developer team."@en ,
                                              "Choix éditorial de l'équipe de développeurs."@fr ,
                                              "Elección editorial del equipo desarrollador."@es ;
@@ -144,7 +143,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "391935"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "397113"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -4508,6 +4507,12 @@ cc:Work rdf:type owl:Class ;
         rdfs:label "Work"@en-US .
 
 
+###  http://purl.org/dc/terms/Frequency
+dcterms:Frequency rdf:type owl:Class ;
+                  rdfs:isDefinedBy dcterms: ;
+                  rdfs:label "Frequency"@en .
+
+
 ###  http://purl.org/dc/terms/LicenseDocument
 dcterms:LicenseDocument rdf:type owl:Class ;
                         rdfs:isDefinedBy dcterms: ;
@@ -4762,6 +4767,159 @@ accessright:RESTRICTED rdf:type dcterms:RightsStatement ,
                                                               mod:Syntax ;
                                                      rdfs:comment "OBO flat file format (IRI of its specification, as used by OntoPortal)."@en ;
                                                      rdfs:label "OBO"@en .
+
+
+###  http://purl.org/cld/freq/annual
+freq:annual rdf:type dcterms:Frequency ,
+                     owl:NamedIndividual ;
+            rdfs:isDefinedBy freq: ;
+            rdfs:label "Annual"@en ,
+                       "Annuel"@fr ,
+                       "Anual"@es .
+
+
+###  http://purl.org/cld/freq/biennial
+freq:biennial rdf:type dcterms:Frequency ,
+                       owl:NamedIndividual ;
+              rdfs:isDefinedBy freq: ;
+              rdfs:label "Biennial"@en ,
+                         "Biennal"@fr ,
+                         "Bienal"@es .
+
+
+###  http://purl.org/cld/freq/bimonthly
+freq:bimonthly rdf:type dcterms:Frequency ,
+                        owl:NamedIndividual ;
+               rdfs:isDefinedBy freq: ;
+               rdfs:label "Bimonthly"@en ,
+                          "Bimestriel"@fr ,
+                          "Bimestral"@es .
+
+
+###  http://purl.org/cld/freq/biweekly
+freq:biweekly rdf:type dcterms:Frequency ,
+                       owl:NamedIndividual ;
+              rdfs:isDefinedBy freq: ;
+              rdfs:label "Biweekly"@en ,
+                         "Toutes les deux semaines"@fr ,
+                         "Cada dos semanas"@es .
+
+
+###  http://purl.org/cld/freq/continuous
+freq:continuous rdf:type dcterms:Frequency ,
+                         owl:NamedIndividual ;
+                rdfs:isDefinedBy freq: ;
+                rdfs:label "Continuous"@en ,
+                           "Continu"@fr ,
+                           "Continuo"@es .
+
+
+###  http://purl.org/cld/freq/daily
+freq:daily rdf:type dcterms:Frequency ,
+                    owl:NamedIndividual ;
+           rdfs:isDefinedBy freq: ;
+           rdfs:label "Daily"@en ,
+                      "Quotidien"@fr ,
+                      "Diario"@es .
+
+
+###  http://purl.org/cld/freq/irregular
+freq:irregular rdf:type dcterms:Frequency ,
+                        owl:NamedIndividual ;
+               rdfs:isDefinedBy freq: ;
+               rdfs:label "Irregular"@en ,
+                          "Irrégulier"@fr ,
+                          "Irregular"@es .
+
+
+###  http://purl.org/cld/freq/monthly
+freq:monthly rdf:type dcterms:Frequency ,
+                      owl:NamedIndividual ;
+             rdfs:isDefinedBy freq: ;
+             rdfs:label "Monthly"@en ,
+                        "Mensuel"@fr ,
+                        "Mensual"@es .
+
+
+###  http://purl.org/cld/freq/quarterly
+freq:quarterly rdf:type dcterms:Frequency ,
+                        owl:NamedIndividual ;
+               rdfs:isDefinedBy freq: ;
+               rdfs:label "Quarterly"@en ,
+                          "Trimestriel"@fr ,
+                          "Trimestral"@es .
+
+
+###  http://purl.org/cld/freq/semiannual
+freq:semiannual rdf:type dcterms:Frequency ,
+                         owl:NamedIndividual ;
+                rdfs:isDefinedBy freq: ;
+                rdfs:label "Semiannual"@en ,
+                           "Semestriel"@fr ,
+                           "Semestral"@es .
+
+
+###  http://purl.org/cld/freq/semimonthly
+freq:semimonthly rdf:type dcterms:Frequency ,
+                          owl:NamedIndividual ;
+                 rdfs:isDefinedBy freq: ;
+                 rdfs:label "Semimonthly"@en ,
+                            "Bimensuel"@fr ,
+                            "Quincenal"@es .
+
+
+###  http://purl.org/cld/freq/semiweekly
+freq:semiweekly rdf:type dcterms:Frequency ,
+                         owl:NamedIndividual ;
+                rdfs:isDefinedBy freq: ;
+                rdfs:label "Semiweekly"@en ,
+                           "Deux fois par semaine"@fr ,
+                           "Dos veces por semana"@es .
+
+
+###  http://purl.org/cld/freq/threeTimesAMonth
+freq:threeTimesAMonth rdf:type dcterms:Frequency ,
+                               owl:NamedIndividual ;
+                      rdfs:isDefinedBy freq: ;
+                      rdfs:label "Three times a month"@en ,
+                                 "Trois fois par mois"@fr ,
+                                 "Tres veces al mes"@es .
+
+
+###  http://purl.org/cld/freq/threeTimesAWeek
+freq:threeTimesAWeek rdf:type dcterms:Frequency ,
+                              owl:NamedIndividual ;
+                     rdfs:isDefinedBy freq: ;
+                     rdfs:label "Three times a week"@en ,
+                                "Trois fois par semaine"@fr ,
+                                "Tres veces por semana"@es .
+
+
+###  http://purl.org/cld/freq/threeTimesAYear
+freq:threeTimesAYear rdf:type dcterms:Frequency ,
+                              owl:NamedIndividual ;
+                     rdfs:isDefinedBy freq: ;
+                     rdfs:label "Three times a year"@en ,
+                                "Trois fois par an"@fr ,
+                                "Tres veces al año"@es .
+
+
+###  http://purl.org/cld/freq/triennial
+freq:triennial rdf:type dcterms:Frequency ,
+                        owl:NamedIndividual ;
+               rdfs:isDefinedBy freq: ;
+               rdfs:label "Triennial"@en ,
+                          "Triennal"@fr ,
+                          "Trienal"@es .
+
+
+###  http://purl.org/cld/freq/weekly
+freq:weekly rdf:type dcterms:Frequency ,
+                     owl:NamedIndividual ;
+            rdfs:isDefinedBy freq: ;
+            rdfs:label "Weekly"@en ,
+                       "Hebdomadaire"@fr ,
+                       "Semanal"@es .
 
 
 ###  http://purl.org/dc/elements/1.1/
@@ -6273,10 +6431,10 @@ mod:Vocab rdf:type owl:NamedIndividual ,
           rdfs:isDefinedBy <https://w3id.org/mod> ;
           rdfs:label "Vocab"@en ;
           dcat:contactPoint [ rdf:type vcard:Kind ;
-                              vcard:fn "María Poveda"
+                              vcard:fn "Daniel Garijo"
                             ] ,
                             [ rdf:type vcard:Kind ;
-                              vcard:fn "Daniel Garijo"
+                              vcard:fn "María Poveda"
                             ] ;
           foaf:homepage <https://github.com/oeg-upm/vocab.linkeddata.es> .
 
