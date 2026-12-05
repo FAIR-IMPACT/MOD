@@ -142,7 +142,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "286Ko" ;
+                       dcat:byteSize "321070"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -880,7 +880,7 @@ owl:deprecated      rdf:type                owl:AnnotationProperty ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ,
                                             mod:SemanticArtefactDistribution ;
-                    rdfs:range              rdfs:Resource ;
+                    rdfs:range              xsd:boolean ;
                     dcterms:description     "OWL: The annotation property that indicates that a given entity has been deprecated. IDOT: Indicates if the current dataset is obsolete (not provided any more to the public community). Value can either be 'true' or 'false' (xsd:boolean). The statement is usually omitted if 'false'."@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/2002/07/owl> ;
                     dcterms:issued          "2004-02-10"^^xsd:date ;
@@ -1612,6 +1612,7 @@ pav:curatedBy       rdf:type                owl:ObjectProperty ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ,
                                             mod:SemanticArtefactCatalogRecord ;
+                    dcam:rangeIncludes      foaf:Agent ;
                     dcterms:description     "PAV: Specifies an agent specialist responsible for shaping the expression in an appropriate format. Often the primary agent responsible for ensuring the quality of the representation. MOD: A curator who restructures the previously authored content and shapes it to be appropriate for the intended representation (e.g. by normalizing the fields for being represented in a spreadsheet). SCHEMA: A maintainer of a Dataset, software package (SoftwareApplication), or other Project. A maintainer is a Person or Organization that manages contributions to, and/or publication of, some (typically complex) artifact. It is common for distributions of software and data to be based on 'upstream' sources."@en ;
                     rdfs:isDefinedBy        pav: ;
                     dcterms:issued          "2014-08-28"^^xsd:date ;
@@ -1634,6 +1635,7 @@ schema:translator   rdf:type                owl:AnnotationProperty ;
                                             "traducteur"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      foaf:Agent ;
                     dcterms:description     "SCHEMA: Organization or person who adapts a creative work to different languages, regional differences and technical requirements of a target market, or that translates during some event."@en ;
                     rdfs:isDefinedBy        schema: ;
                     dcterms:issued          "2012-04-21"^^xsd:date ;
@@ -2739,6 +2741,7 @@ schema:includedInDataCatalog
                     rdfs:label              "indexed or included in catalog or repository"@en ,
                                             "indexé ou inclus dans un catalogue ou un entrepôt"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ;
+                    dcam:rangeIncludes      mod:SemanticArtefactCatalog ;
                     dcterms:description     "SCHEMA: A data catalog which contains this dataset."@en ;
                     rdfs:isDefinedBy        schema: ;
                     dcterms:issued          "2016-05-04"^^xsd:date ;
@@ -2812,6 +2815,7 @@ dcterms:isPartOf    rdf:type                owl:AnnotationProperty ;
                                             "est partie (une vue) de"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "DCTERMS: A related resource in which the described resource is physically or logically included. MOD: Shall be used to identify a subset or a view of an ontology. DOOR: An ontology is included in another if its model is contained in the one of the other ontology. SCHEMA: Indicates an item or CreativeWork that this item, or CreativeWork (in some sense), is part of."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2000-07-11"^^xsd:date ;
@@ -2834,6 +2838,7 @@ dcterms:hasPart     rdf:type                owl:AnnotationProperty ;
                                             "a pour partie (vue)"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ,
                                             mod:SemanticArtefactCatalog ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "DCTERMS: A related resource that is included either physically or logically in the described resource. SCHEMA: Indicates an item or CreativeWork that is part of this item, or CreativeWork (in some sense). ADMS: Links to a sample of an Asset (which is itself an Asset)."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2000-07-11"^^xsd:date ;
@@ -3384,6 +3389,7 @@ dcterms:hasVersion  rdf:type                owl:AnnotationProperty ;
                     rdfs:label              "has version"@en ,
                                             "a pour version"@fr ;
                     dcam:domainIncludes     mod:SemanticArtefact ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "DCTERMS: a related resource that is a version, edition, or adaptation of the described resource. MOD: A related ontology that is a version, edition, or adaptation of the described ontology. PAV: This resource has a more specific, versioned resource."@en ;
                     rdfs:isDefinedBy        dcterms: ;
                     dcterms:issued          "2000-07-11"^^xsd:date ;
@@ -3470,6 +3476,7 @@ dcat:themeTaxonomy  rdf:type                owl:ObjectProperty ;
                     rdfs:domain             dcat:Catalog ;
                     dcam:domainIncludes     mod:SemanticArtefactCatalog ;
                     rdfs:range              owl:Thing ;
+                    dcam:rangeIncludes      mod:SemanticArtefact ;
                     dcterms:description     "DCAT: A knowledge organization system (KOS) used to classify catalog's datasets and services."@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/ns/dcat> ;
                     dcterms:issued          "2014-01-16"^^xsd:date ;
@@ -3793,7 +3800,7 @@ dcat:byteSize       rdf:type                owl:DatatypeProperty ;
                     rdfs:label              "byte size"@en ,
                                             "taille en octets"@fr ;
                     rdfs:domain             dcat:Distribution ;
-                    rdfs:range              rdfs:Literal ;
+                    rdfs:range              xsd:nonNegativeInteger ;
                     dcterms:description     "DCAT: The size of a distribution in bytes. MOD: The byte size of an ontology. SCHEMA: File size in (mega/kilo)bytes."@en ;
                     rdfs:isDefinedBy        <http://www.w3.org/ns/dcat> ;
                     dcterms:issued          "2014-01-16"^^xsd:date ;
