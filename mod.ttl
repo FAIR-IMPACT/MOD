@@ -144,7 +144,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "587908"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "587892"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -573,6 +573,9 @@ mod:SemanticArtefact
                                             "Una especificación de una conceptualización que puede ser representada a distintos niveles de formalización (incluyendo listas controladas, tesaurus y ontologías."@es ;
                     rdfs:isDefinedBy        <https://w3id.org/mod> ;
                     dcterms:issued          "2021-12-01"^^xsd:date ;
+                    dcterms:relation        door:Ontology ,
+                                            omv:Ontology ,
+                                            voaf:Vocabulary ;
                     pav:derivedFrom         <https://w3id.org/mod/2.0> ;
                     pav:importedOn          "2021-12-01T00:00:00"^^xsd:dateTime ;
                     dcterms:modified        "2024-05-31"^^xsd:date ;
@@ -3309,7 +3312,7 @@ mod:similar         rdf:type                owl:ObjectProperty ;
                     dcterms:description     "VOAF: Used to assert that two vocabularies are similar in scope and objectives, independently of the fact that they otherwise refer to each other. DOOR: Represents the meaning of 'how an ontology overlap/cover parts of the same area of interest of another ontology.'"@en ;
                     rdfs:isDefinedBy        <http://purl.org/vocommons/voaf> ;
                     dcterms:issued          "2013-05-23"^^xsd:date ;
-                    dcterms:relation        <http://kannel.open.ac.uk/ontology/similarTo> ,
+                    dcterms:relation        door:similarTo ,
                                             voaf:similar ;
                     pav:derivedFrom         <https://w3id.org/mod/1.4> ;
                     pav:importedOn          "2018-08-02T00:00:00"^^xsd:dateTime ;
@@ -3331,7 +3334,7 @@ mod:comesFromTheSameDomain
                     dcterms:description     "DOOR: If the two ontologies come from the same domain (without any other details)."@en ;
                     rdfs:isDefinedBy        <http://kannel.open.ac.uk/ontology> ;
                     dcterms:issued          "2009-10-06"^^xsd:date ;
-                    dcterms:relation        <http://kannel.open.ac.uk/ontology/comesFromTheSameDomain> ;
+                    dcterms:relation        door:comesFromTheSameDomain ;
                     pav:derivedFrom         <https://w3id.org/mod/1.4> ;
                     pav:importedOn          "2018-08-02T00:00:00"^^xsd:dateTime ;
 
@@ -3405,14 +3408,14 @@ owl:incompatibleWith
 ###  https://w3id.org/mod#hasDisparateModelling
 mod:hasDisparateModelling
                     rdf:type                owl:ObjectProperty ;
-                    rdfs:subPropertyOf      door:disagreesWith ,
-                                            mod:semanticArtefactRelation ;
+                    rdfs:subPropertyOf      mod:semanticArtefactRelation ;
                     rdfs:label              "disparate modelling with"@en ,
                                             "différences de modélisation avec"@fr ;
                     dcterms:description     "DOOR: Disagreements related to the conceptualization of the ontologies. Two ontologies are considered to have disparate modeling if they represent corresponding entities in different ways, e.g.  as an instance in one case and a class in the other."@en ;
                     rdfs:isDefinedBy        <http://kannel.open.ac.uk/ontology> ;
                     dcterms:issued          "2009-10-06"^^xsd:date ;
-                    dcterms:relation        <http://kannel.open.ac.uk/ontology/hasDisparateModelling> ;
+                    dcterms:relation        door:disagreesWith ,
+                                            door:hasDisparateModelling ;
                     pav:derivedFrom         <https://w3id.org/mod/1.4> ;
                     pav:importedOn          "2018-08-02T00:00:00"^^xsd:dateTime ;
 
@@ -4617,10 +4620,6 @@ xsd:date rdf:type rdfs:Datatype .
 #################################################################
 #    Other object properties
 #################################################################
-
-###  http://kannel.open.ac.uk/ontology#disagreesWith
-door:disagreesWith rdf:type owl:ObjectProperty .
-
 
 ###  http://purl.org/pav/contributedBy
 pav:contributedBy rdf:type owl:ObjectProperty .
