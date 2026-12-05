@@ -143,7 +143,7 @@
                        owl:versionInfo "3.3.0" ;
                        skos:hiddenLabel "MOD-Ontology"@en ;
                        dcat:accessURL <https://github.com/FAIR-IMPACT/MOD/blob/main/mod.ttl> ;
-                       dcat:byteSize "330371"^^xsd:nonNegativeInteger ;
+                       dcat:byteSize "330456"^^xsd:nonNegativeInteger ;
                        dcat:contactPoint <https://orcid.org/0000-0002-2404-1582> ,
                                          <https://orcid.org/0000-0003-3059-8202> ;
                        dcat:downloadURL <https://raw.githubusercontent.com/FAIR-IMPACT/MOD/main/mod.ttl> ;
@@ -4616,6 +4616,7 @@ nkostype:categorization_schema rdf:type owl:NamedIndividual ,
                                         mod:FormalityLevel ;
                                rdfs:isDefinedBy <http://w3id.org/nkos/nkostype> ;
                                rdfs:label "categorization schema"@en ;
+                               skos:definition "loosely formed grouping scheme"@en ;
                                skos:inScheme <http://w3id.org/nkos/nkostype> .
 
 
